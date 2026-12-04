@@ -16432,89 +16432,125 @@
         ```
         ```
         Gubo: The mirror you seemed to love so dearly.
-        กุโบะ: กระจกที่นายดูจะรักมาก สุดหัวใจนั้นน่ะ <*ถึงนี้,พักกินข้าวเย็น>
+        กุโบะ: กระจกที่นายดูจะรักมาก สุดหัวใจนั้นน่ะ
         ```
         ```
         Gubo: Don't forget to eat your meals and supplements every day.
-        กุโบะ: 
+        กุโบะ: แต่ก็อย่าลืมกินข้าวแล้วก็อาหารเสริม ทุกวันด้วยล่ะ
         ```
 
         ---
 
-        ```
-        Yi Sang: There was no one left to gaze at the mirror and enjoy its sight, and it ceased to be a tool of amusement...
-        ```
-        ```
-        Yi Sang: Yet I still held on to it, for a reason...
-        ```
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
+        * เสียงในหัว
+
+            ```
+            There was no one left to gaze at the mirror and enjoy its sight, and it ceased to be a tool of amusement...
+            ถึงแม้ว่าจะไม่—มีใครมาจ้องมองที่กระจกและเพลิดเพลินไปกับมัน หรือไม่อาจ จะสร้างความสุขได้อีก
+            ```
+            ```
+            Yet I still held on to it, for a reason...
+            ถึงอย่างนั้นฉัน ก็ยังกอดมันไว้แน่นด้วยเหตุผลบางอย่าง...
+            ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sang Yi: You wouldn't talk to even Gubo these days. You've been grasping at the mirror all day long.
+        ซังยี่: เดี๋ยวนี้นายไม่แม้แต่จะคุยกับกุโบะแล้วนะ นายเอาแต่จ้องมองมาที่กระจกทั้งวัน
         ```
         ```
         Sang Yi: He just stared at your back before leaving. The expression on his face wasn't so good.
+        ซังยี่: เขาทำได้แต่จ้องมองหลังนายก่อนที่จะออกไป สีหน้าก็ไม่ดีเท่าไหร่ 
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: It concerns me not. I would much rather face you and talk to you.
+        ยี่ซัง: ช่างมันไปเถอะ ก็ฉัน อยากที่มองหน้านายแล้วคุยกับนายมากกว่านี้
         ```
         ```
         Yi Sang: When I turn away, I would like you to do the same.
+        ยี่ซัง: และตอนที่ฉันหันออกไป ฉันก็อยากที่จะให้นายทำแบบเดียวกัน
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sang Yi: Yi Sang, Gubo genuinely cares about you. You know that, right?
+        ซังยี่: ยี่ซัง กุโบะเป็นห่วงนายมากเลยนะ นายรู้ใช่ไหม?
         ```
         ```
         Sang Yi: I'm pretty sure you're the biggest reason he decided to join the League before it fell apart.
+        ซังยี่: ฉันค่อนข้างมั่นใจว่านายเป็นสาเหตุหลักที่เขาเข้าร่วมกับสมาพันธ์ ก่อนที่มันจะล้มสลาย
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: That is untrue. The one Gubo cares for the most... would be himself.
+        ยี่ซัง: นั่นไม่จริงเลย คนเดียวที่กุโบะห่วงมากที่สุด... คงเป็นตัวเขาเอง
         ```
         ```
         Yi Sang: He simply happened to chance upon me while looking for things to make him stand out.
+        ยี่ซํง: เขาก็แค่เจอฉันโดยบังเอิญในขณะที่ตัวเอง กำลังตามหาสิ่งที่จะทำให้เขาโดดเด่น
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sang Yi: Then... let him do that. You can be under the limelight as long as you're standing next to him.
+        ซังยี่: ถ้างั้น... ก็ปล่อยให้เขาทำแบบนั้นสิ นายจะได้อยู่ใต้แสงไฟ ตราบใดที่นายยืนเคียงข้างเขา
         ```
         ```
         Sang Yi: Right now, N Corp's director has been trying to form a new League of Nine with you, Gubo, and Aseah.
+        ซังยี่: ตอนนี้กรรมการของเอ็นคอร์ป กำลังพยายามที่จะก่อตั้งลีกออฟไนน์อีกครั้ง กับนายกุโบะแล้วก็อะซีอาห์ <*ถึงนี้,นอน>
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: I cannot bring myself to call that organization the League when its roots are entirely different. It has simply borrowed the name that will have to be returned one day.
+        ยี่ซัง: 
         ```
         ```
         Yi Sang: ...How go the affairs in the world outside? With your wings, you can be anywhere you'd like.
+        ยี่ซัง: 
         ```
 
         ---
 
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Sang Yi: The outside... Haah. It's the same, tiring stuff. The world always flows along the same current.
+        ซังยี่: 
         ```
         ```
         Sang Yi: Isn't that the truth? The League used to be bound with such strong solidarity, but now it has disbanded...
+        ซังยี่: 
         ```
         ```
         Sang Yi: There's no point in feeling joy or despair over every passing moment.
+        ซังยี่: 
         ```
         ```
         Sang Yi: So I want you to stay here with me. Be someone I can talk with.
+        ซังยี่: 
         ```
 
     ---

@@ -16247,104 +16247,147 @@
 
         ```
         Impulsive K Corp. Executive: Ever since Ms. Stephanette began struggling to even speak due to her age... I started extracting the tears in her stead.
-        ผู้บริหารเคคอร์ปผู้หุนหันพลันแล่น: ตั้งแต่ที่คุณสเตฟาเน็ตต์ เริ่มที่จะพูดไม่ได้จากสภาพร่างกายเธอที่อายุเพิ่มมากขึ้น... ฉันก็เริ่มที่จะเก็บน้ำตาแทนเธอ <*ถีงนี้,กินข้าวเที่ยง>
+        ผู้บริหารเคคอร์ปผู้หุนหันพลันแล่น: ตั้งแต่ที่คุณสเตฟาเน็ตต์ เริ่มที่จะพูดไม่ได้จากสภาพร่างกายเธอที่อายุเพิ่มมากขึ้น... ฉันก็เริ่มที่จะเก็บน้ำตาแทนเธอ
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="PrudishExecutive" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Prudish K Corp. Executive: What... Having your men buy and read those 'gut-wrenching and heartwarming stories' out loud? I saw the tear production going down, too.
-        ผู้บริหารบริษัทเคคอร์ปผู้เคร่งครัดในศีลธรรม:
+        ผู้บริหารบริษัทเคคอร์ปผู้เคร่งครัดในศีลธรรม: งั้นหรอ... นี้ ขอถามอะไรหน่อยได้ไหม ว่ากะอีแค่การส่งคน ไปซื้อ'นิทานเรียกน้ำตาสุดซึ้ง'กลับมาแล้วเล่าให้มันฟัง จะทำให้เธอเป็นผู้เหมาะสมแล้วหรือไง? ได้ข่าวว่าเดือนล่าสุดเองคุณภาพก็ตกต่ำลงไม่ใช่เหรอ?
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="ImpulsiveExecutive" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Impulsive K Corp. Executive: ...Are you serious?
+        ผู้บริหารเคคอร์ปผู้หุนหันพลันแล่น: ...หิหือ *ไม่พอใจ* *เสียงผ้าสบัด* นี้แกเอาจริงใช่ไหม? 
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="PrudishExecutive" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Prudish K Corp. Executive: Kah... W-Wait.
+        ผู้บริหารเคคอร์ปผู้เคร่งครัดในศีลธรรม: อ้ะอะ... เดี๋ยวสิ *เสียงของเครื่องจักรบางอย่างที่บี้ศรีษะของผู้บริหารปากร้าย*
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="ImpulsiveExecutive" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Impulsive K Corp. Executive: This is what happens when you run your mouth rashly. You knew my temper and still decided to play with fire?
+        ผู้บริหารเคคอร์ปผู้หุนหันพลันแล่น: นี้คือสิ่งที่แกต้องโดนเวลาพูดอะไรไม่คิดหน้าคิดหลัง ก็รู้อยู่แล้วว่าฉันอารมณ์ร้อน แต่ก็ยังจะมาเล่นกับไฟอีกหรอ?
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="PrudishExecutive" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Prudish K Corp. Executive: Hngh... The board of directors won't... let you get away with this...
+        ผู้บริหารเคคอร์ปผู้เคร่งครัดในศีลธรรม: อึก เอ่อเห้อหือ... บอร์ดบริหารจะไม่มีทางปล่อยแก... ให้ลอยนวล ไปแน่...   
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="ImpulsiveExecutive" width="100" style="display: block; margin: 0 auto;
 
         ```
         Impulsive K Corp. Executive: I'll make sure that you're finished before that happens.
+        ผู้บริหารเคคอร์ปผู้หุนหันพลันแล่น: ฉันจะทำให้แน่ใจ ว่าแกจะสิ้นใจก่อนที่มันจะเป็นแบบนั้น
         ```
 
         ---
 
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;
+
         ```
-        Alfonso: ……
+        Alfonso: ......
+        อัลฟอนโซ: หิหะหือ *ขำในลำคอ*
         ```
         ```
         Alfonso: Ah, our dear Ms. Stephanette... You were so kind even after you've gone.
+        อัลฟอนโซ: อ้า คุณสเตฟาเน็ตต์ที่รักของเรา... คุณช่างใจดีเหลือเกินแม้หลังจากที่คุณตายไปแล้ว
         ```
         ```
         Alfonso: The tears don't have to be by noble means after all.
+        อัลฟอนโซ: น้ำตาพวกนี้ไม่จำเป็นจะต้องมีอยู่เพื่อเป้าหมายอันสูงส่งเลยด้วยซ้ำ
         ```
         ```
         Alfonso: Everyone, I believe I've found the answer.
+        อัลฟอนโซ: ทุกคน ฉันเชื่อว่าฉันหาคำตอบได้แล้ว
         ```
         ```
         Alfonso: To take the seat of the chief executive, there's only one simple thing to do: ensure the prosperity of K Corp.
+        อัลฟอนโซ: เพื่อที่จะได้เก้าอี้ผู้บริหารคนต่อไป มีเพียงสิ่งเดียวที่ต้องทำ: ปกป้องความเจริญของเคคอร์ป
         ```
         ```
         Alfonso: All that's left now is for the board of directors to cast their votes.
+        อัลฟอนโซ: สิ่งที่เหลืออยู่ตอนนี้ มีแต่เหล่าบอร์ดกรรมการที่ต้องโหวต
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;
 
         ```
         Don Quixote: Stop them this instant...! It appalls me greatly to think that one must suffer everlasting sights of despair in captivity for the many...
+        ดอน กิโฆเต้: หยุดเดี๋ยวนี้...! มันทำให้ข้าตกใจยิ่งนัก ที่ต้องนึกภาพว่าเจ้านั่นจะต้องทนทรมาณกับความสิ้นหวังเพื่อผู้อื่น... 
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;>
 
         ```
         Faust: Your pleas won't reach them. This one didn't come from Yi Sang... It's a fragmented scene concerning the tears.
+        เฟาสท์: คำขอเธอส่งไม่ถึงพวกเขาหรอก สิ่งนี้ไม่ได้มาจากยี่ซัง... เป็นเพียงเศษของเหตุการณ์ที่เกิดเกี่ยวกับน้ำตานั้น
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;>
 
         ```
         Dongrang: Ah, in case you aren't familiar, that one Singularity has saved countless lives.
+        ดงรัง: อ้ะ เผื่อเธอยังไม่คุ้นล่ะก็ ก็เจ้าซิงกูราลิตี้ตัวนั้น ที่เคยช่วยคนนับไม่ถ้วนไงล่ะ
         ```
         ```
         Dongrang: It was like someone fulfilled my old dream I couldn't make true.
+        ดงรัง: มันเหมือนกับ ว่ามีใครมาเติมเต็มฝันเก่าของฉัน ที่ฉันไม่อาจที่จะทำให้มันสำเร็จได้ 
         ```
 
         ---
 
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;
+
         ```
-        Rodion: ……
+        Rodion: ......
+        โรเดียน: เห้อ *ถอนหายใจ*
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;
 
         ```
         Dongrang: If, say, I were in that vat... I would have gladly given up everything I had. Every single thing, with no exception.
+        ดงรัง: ถ้าสมมติว่าฉันต้องอยู่ที่นั่นต่อไปอีกสักนิดล่ะก็... ฉันคงจะยอมแพ้และทิ้ง ทุกสิ่งที่ฉันมีลงธังขยะ โดยไม่มีข้อยกเว้น  
         ```
         ```
         Dongrang: So all we can do is just... look at it with gratitude and respect.
+        ดงรัง: เพราะงั้นสิ่งที่เราทำก็มีแต่... มองไปที่มัน ด้วยความปลื้มปิติและเครพมัน จากใจจริง
         ```
         ```
         Dongrang: Like looking up at the stars in my hometown.
+        ดงรัง: เหมือนกับ การแหงนมองดาวที่บ้านเกิดฉัน
         ```
 
     ---

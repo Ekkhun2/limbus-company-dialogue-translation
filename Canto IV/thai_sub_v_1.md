@@ -16297,7 +16297,7 @@
 
         ---
 
-        <img src="../images/None_Extra.png" alt="ImpulsiveExecutive" width="100" style="display: block; margin: 0 auto;
+        <img src="../images/None_Extra.png" alt="ImpulsiveExecutive" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Impulsive K Corp. Executive: I'll make sure that you're finished before that happens.
@@ -16306,7 +16306,7 @@
 
         ---
 
-        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Alfonso: ......
@@ -16335,7 +16335,7 @@
 
         ---
 
-        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: Stop them this instant...! It appalls me greatly to think that one must suffer everlasting sights of despair in captivity for the many...
@@ -16344,7 +16344,7 @@
 
         ---
 
-        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;>
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: Your pleas won't reach them. This one didn't come from Yi Sang... It's a fragmented scene concerning the tears.
@@ -16353,7 +16353,7 @@
 
         ---
 
-        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;>
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dongrang: Ah, in case you aren't familiar, that one Singularity has saved countless lives.
@@ -16366,7 +16366,7 @@
 
         ---
 
-        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rodion: ......
@@ -16375,7 +16375,7 @@
 
         ---
 
-        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dongrang: If, say, I were in that vat... I would have gladly given up everything I had. Every single thing, with no exception.
@@ -16388,6 +16388,133 @@
         ```
         Dongrang: Like looking up at the stars in my hometown.
         ดงรัง: เหมือนกับ การแหงนมองดาวที่บ้านเกิดฉัน
+        ```
+
+    ---
+
+    * **Episode: 50 | ตอนที่ 50**
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+        
+        * เสียงในห้ว
+
+            ```
+            An overlong silence shrouded the passage of time.
+            ความเงียบงันที่ยาวเกินไป ปกคลุมทางเดินแห่งเวลา
+            ```
+            ```
+            All my time during it was a mere adjunct.
+            ตลอดมามันก็เป็นแค่ส่วนเสริม
+            ```
+            ```
+            In the square wholly painted white, only two visitors came to see me.
+            ในจัตุรัสที่ถูกละเลงไปทั่วด้วยสีขาว มีเพียงแขกแค่สองคน ที่มาหาฉัน
+            ```
+
+        ---
+
+        **Location: N Corp. Cubic Room | ห้องลูกบาศก์ในเอ็นคอร์ป**
+
+        ---
+
+            ```
+            To supplement... One visited in the square within the square, and the other visited in the square within the square within the square.
+            เพื่อเป็นการเสริม... คนหนึ่งมาหาฉันในจัตุรัสซ้อนจัตุรัสอีกทีหนึ่ง และอีกคนก็มาหาฉันในจัตุรัสที่ถูกซ้อนในจัตุรัสซ้อนจัตุรัสกันอีกสามรอบ
+            ``` 
+
+        ---
+
+        <img src="../images/Gubo.png" alt="Gubo" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Gubo: You're free to do your research here.
+        กุโบะ: นี้ยี่ซัง นายทำงานวิจัยของนายที่นี้ได้
+        ```
+        ```
+        Gubo: The mirror you seemed to love so dearly.
+        กุโบะ: กระจกที่นายดูจะรักมาก สุดหัวใจนั้นน่ะ <*ถึงนี้,พักกินข้าวเย็น>
+        ```
+        ```
+        Gubo: Don't forget to eat your meals and supplements every day.
+        กุโบะ: 
+        ```
+
+        ---
+
+        ```
+        Yi Sang: There was no one left to gaze at the mirror and enjoy its sight, and it ceased to be a tool of amusement...
+        ```
+        ```
+        Yi Sang: Yet I still held on to it, for a reason...
+        ```
+
+        ---
+
+        ```
+        Sang Yi: You wouldn't talk to even Gubo these days. You've been grasping at the mirror all day long.
+        ```
+        ```
+        Sang Yi: He just stared at your back before leaving. The expression on his face wasn't so good.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: It concerns me not. I would much rather face you and talk to you.
+        ```
+        ```
+        Yi Sang: When I turn away, I would like you to do the same.
+        ```
+
+        ---
+
+        ```
+        Sang Yi: Yi Sang, Gubo genuinely cares about you. You know that, right?
+        ```
+        ```
+        Sang Yi: I'm pretty sure you're the biggest reason he decided to join the League before it fell apart.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: That is untrue. The one Gubo cares for the most... would be himself.
+        ```
+        ```
+        Yi Sang: He simply happened to chance upon me while looking for things to make him stand out.
+        ```
+
+        ---
+
+        ```
+        Sang Yi: Then... let him do that. You can be under the limelight as long as you're standing next to him.
+        ```
+        ```
+        Sang Yi: Right now, N Corp's director has been trying to form a new League of Nine with you, Gubo, and Aseah.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: I cannot bring myself to call that organization the League when its roots are entirely different. It has simply borrowed the name that will have to be returned one day.
+        ```
+        ```
+        Yi Sang: ...How go the affairs in the world outside? With your wings, you can be anywhere you'd like.
+        ```
+
+        ---
+
+        ```
+        Sang Yi: The outside... Haah. It's the same, tiring stuff. The world always flows along the same current.
+        ```
+        ```
+        Sang Yi: Isn't that the truth? The League used to be bound with such strong solidarity, but now it has disbanded...
+        ```
+        ```
+        Sang Yi: There's no point in feeling joy or despair over every passing moment.
+        ```
+        ```
+        Sang Yi: So I want you to stay here with me. Be someone I can talk with.
         ```
 
     ---

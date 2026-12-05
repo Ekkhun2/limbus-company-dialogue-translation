@@ -16953,27 +16953,27 @@
         ```
         ```
         Walking through the long and narrow hallway, I saw how my mirror was being used.
-        <*ถีงนี้,กินข้าวเย็น>
+        เดินผ่านห้องโถงที่ทอดยาวและคับแคบ ฉันได้เห็นว่ากระจก ที่ฉันสร้างขึ้นถูกเอาไปใช้ยังไงบ้าง
         ```
         ```
         Then, a sudden wave of lassitude began to surge.
-        
+        ก่อนที่ คลื่นแห่งความอ่อนเพลีย จะซัดเข้ามาอย่างไม่ทันตั้งตัว
         ```
         ```
         If I took the supplements and fell asleep, everything would have stayed alright.
-        
+        ถ้าฉันกินอาหารเสริมและนอนหลับไป ทุกอย่างก็คงจะไม่เป็นไร
         ```
         ```
         And I wished to believe that there must have been a misunderstanding between Gubo and me.
-
+        และฉัน ก็อยากที่จะเชื่อ ว่ามันคงเป็นแค่เรื่องเข้าใจผิดระหว่างฉัน กับกุโบะ
         ```
         ```
         Alas...
-
+        ช่างน่าเสียดาย... 
         ```
         ```
         I stepped outside the white square and kept walking.
-
+        เอี้ยด *เสียงเปิดประตู* ที่ฉัน ตัดสินใจที่จะก้าวจากจัตุรัสสีขาวและเดินต่อไป
         ```
 
     ---

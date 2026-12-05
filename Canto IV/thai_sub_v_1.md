@@ -16977,6 +16977,372 @@
         ```
 
     ---
+
+    * **Episode: 53 | ตอนที่ 53<br>Location: A Hallway in N Corp. | โถงทางเดินหนึ่งในเอ็นคอร์ป**
+
+        <img src="../images/Gubo.png" alt="Gubo" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Gubo: Have you decided to leave, my foolish companion?
+        กุโบะ: นายตัดสินใจที่จะออกแล้วเหรอ สหายผู้โง่เขลาของฉัน?
+        ```
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        * เสียงในหัว
+
+            ```
+            They were words not meant to persuade me, but merely to pounce at me...
+            คำพูดพวกนั้นไม่ใช่เพื่อโน้มน้าว แต่กลับเป็นการโจมตีมาที่ฉัน
+            ```
+            ```
+            Although they did not hurt, they may have left a mark.
+            ถึงมันจะไม่เจ็บ แต่ก็ อาจทิ้งบาดแผลเอาไว้ <*ถีงนี้,นอน>
+            ```
+
+        ---
+
+        <img src="../images/Gubo.png" alt="Gubo" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Gubo: You have nowhere to return to, and you're dragging that tottering body along?
+        กุโบะ: 
+        ```
+        ```
+        Gubo: Do you truly believe you will find a place to call home, wherever you might go?
+        กุโบะ: 
+        ```
+        ```
+        Gubo: Enjoy your rest, then.
+        กุโบะ: 
+        ```
+        ```
+        Gubo: I'll return once twilight arrives.
+        กุโบะ: 
+        ```
+
+        ---
+
+        ```
+        Yi Sang: With that, I parted from Gubo, who was my last remaining compatriot.
+        ```
+        ```
+        Yi Sang: I was thoroughly isolated.
+        ```
+
+        ---
+
+        ```
+        Dongrang: That's right. With this, we all ended up alone.
+        ```
+        ```
+        Dongrang: Only then...
+        ```
+        ```
+        Dongrang: At long last.
+        ```
+
+        ---
+
+        ```
+        Location:K Corp. Laboratory
+        ```
+
+
+        ---
+
+        ```
+        Dongrang: My turn had come.
+        ```
+
+        ---
+
+        ```
+        Sinclair: ...This is the part where Mr. Dongrang hands the glass technology over to K Corp.
+        ```
+        ```
+        Sinclair: We were in the League's shoes if only for a short while, so we know what's been going on.
+        ```
+
+        ---
+
+        ```
+        Location:Rowdy League of Nine Littérateurs
+        ```
+
+
+        ---
+
+        ```
+        Dongrang: ...But I must say it's a bit disheartening to hear you call them children's playthings.
+        ```
+        ```
+        Dongrang: You won't be saying that once you learn that animals feel pain exactly like we do.
+        ```
+
+        ---
+
+        ```
+        Location:Withering League of Nine Littérateurs
+        ```
+
+
+        ---
+
+        ```
+        Dongbaek: Dongrang, don't make clumsy attempts unless you're planning to save everyone in the City.
+        ```
+        ```
+        Dongbaek: If I thought this measly technology had what it takes to give every single person the help they needed, I would've given my all for it.
+        ```
+        ```
+        Dongbaek: But... you think that'll change anything? The world will still be a terrible mess.
+        ```
+
+        ---
+
+        ```
+        Dongrang: It was perfectly fine to be hurt. I didn't have to strain my body and heart trying to cure things. I was so stupid, wasn't I?
+        ```
+
+        ---
+
+        ```
+        Dongbaek: Then you should've braced for it! Have the guts to bite your tongue and die if you couldn't stand to survive alone in the hometown!
+        ```
+
+        ---
+
+        ```
+        Location:K Corp. Laboratory
+        ```
+
+
+        ---
+
+        ```
+        Gregor: Yup, looks like Dongrang's...
+        ```
+
+        ---
+
+        ```
+        Alfonso: Why the surprise? You must have heard stories about our Wing's Singularity.
+        ```
+
+        ---
+
+        ```
+        Dongrang: ...Looking at it in person felt different is all. I didn't think I would come all the way here...
+        ```
+
+        ---
+
+        ```
+        Alfonso: Yeah, most have similar reactions. So... can you remind me of what you can do?
+        ```
+
+        ---
+
+        ```
+        Dongrang: Ah, to start with an explanation of the technology I invented...
+        ```
+
+        ---
+
+        ```
+        Alfonso: My expectations are particularly high since I heard you were a member of the League of Nine. That... Young-ji person is still missing, is that right?
+        ```
+
+        ---
+
+        ```
+        Dongrang: ...Yes, he is.
+        ```
+
+        ---
+
+        ```
+        Alfonso: Well, it's a shame about the League disbanding... But it's fortunate we managed to recruit one of them.
+        ```
+
+        ---
+
+        ```
+        Dongrang: The League of Nine... always serves as a plentiful shade, doesn't it. Then and now...
+        ```
+        ```
+        Dongrang: By the way, this reminds me of a thing that would cry at me like this in the past...
+        ```
+
+        ---
+
+        ```
+        Alfonso: Dongrang?
+        ```
+
+        ---
+
+        ```
+        Dongrang: Oh... I mean, the reason I've come here is...
+        ```
+
+        ---
+
+        ```
+        Ishmael: The thing that used to cry at Dongrang...
+        ```
+        ```
+        Ishmael: He must mean the yellow calf...
+        ```
+
+        ---
+
+        ```
+        Dongrang: Haha. What are you doing now?
+        ```
+        ```
+        Dongrang: The League of Nine has disbanded, and the play is over. You're not Yurang anymore.
+        ```
+
+        ---
+
+        ```
+        Ishmael: You're right, I guess I got too immersed and felt like I was one of your "companions" for a second.
+        ```
+        ```
+        Ishmael: You said you fulfilled your wish, but it didn't seem that way to me no matter which way I looked at it.
+        ```
+        ```
+        Ishmael: Did you feel the same when you saved that calf?
+        ```
+
+        ---
+
+        ```
+        Dongrang: Will you watch your words? I didn't save the calf expecting a reward.
+        ```
+
+        ---
+
+        ```
+        Heathcliff: You think we don't know that? You saved the poor creature right before it got crushed to death 'cause you felt like it. I remember when we took turns feeding it milk.
+        ```
+
+        ---
+
+        ```
+        Dongrang: I believed that it would be okay to save lives without a price back then.
+        ```
+        ```
+        Dongrang: I guess it wasn't just my work… that burned away in the incinerator that day.
+        ```
+        ```
+        Dongrang: My mind's garden I had been tending to burned down with it.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: Taking a backward glance at our trails... all of us have been suffering great losses.
+        ```
+        ```
+        Yi Sang: Failing to see... what needed to be seen.
+        ```
+        ```
+        Yi Sang: Allow me to apologize. For casting only slantwise glances.
+        ```
+        ```
+        Yi Sang: We were all falling into ruin all the same, and you were no different... I did not realize it then.
+        ```
+
+        ---
+
+        ```
+        Dongrang: ……
+        ```
+        ```
+        Dongrang: ...I wonder, do you think the cow is peacefully grazing grass somewhere right now?
+        ```
+
+        ---
+
+        ```
+        Outis: I'm sure of it. He'll be waiting for you, even if you won't go back.
+        ```
+
+        ---
+
+        ```
+        Dongrang: I don't think... it'll recognize me...
+        ```
+        ```
+        Dongrang: I've changed too much from who I was in the past.
+        ```
+        ```
+        Dongrang: Yeah, you're right. All the trophies and awards on my desk praising my excellence are empty husks.
+        ```
+
+        ---
+
+        ```
+        Dongrang, Who Denies All: Although they dazzle gloriously... they're empty inside. They're husks I couldn't have ever gotten if I weren't a member of the League.
+        ```
+        ```
+        Dongrang, Who Denies All: That's why I liked photographs. They... contain my image in all its honesty.
+        ```
+        ```
+        Dongrang, Who Denies All: For however long, when I look up at the sky... I can't see a thing. It's like I'm under a giant shadow...
+        ```
+
+        ---
+
+        ```
+        Sinclair: Who is... Mr. Dongrang talking to...?
+        ```
+
+        ---
+
+        ```
+        Dante: <This time... It doesn't seem to be me.>
+        ```
+
+        ---
+
+        ```
+        Don Quixote: I... might know what is about to transpire.
+        ```
+        ```
+        Don Quixote: That man is heading toward distortion...
+        ```
+
+        ---
+
+        ```
+        Faust: Certainly, and the distortion... might not be the terminus, but rather a step in a process.
+        ```
+
+        ---
+
+        ```
+        Sinclair: Then... I-Is there any way we can help...
+        ```
+
+        ---
+
+        ```
+        Faust: To stop him from going astray in this space where mental images take physical form.
+        ```
+        ```
+        Faust: As we do, he will naturally come to accept that what lies ahead is his path.
+        ```
+        ```
+        Faust: That is how we can help him.
+        ```
+
+    ---
 ---
 
 ### เพิ่มเติม

@@ -16417,6 +16417,10 @@
 
         ---
 
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+        
+        * เสียงในห้ว
+
             ```
             To supplement... One visited in the square within the square, and the other visited in the square within the square within the square.
             เพื่อเป็นการเสริม... คนหนึ่งมาหาฉันในจัตุรัสซ้อนจัตุรัสอีกทีหนึ่ง และอีกคนก็มาหาฉันในจัตุรัสที่ถูกซ้อนในจัตุรัสซ้อนจัตุรัสกันอีกสามรอบ
@@ -16516,7 +16520,7 @@
         ```
         ```
         Sang Yi: Right now, N Corp's director has been trying to form a new League of Nine with you, Gubo, and Aseah.
-        ซังยี่: ตอนนี้กรรมการของเอ็นคอร์ป กำลังพยายามที่จะก่อตั้งลีกออฟไนน์อีกครั้ง กับนายกุโบะแล้วก็อะซีอาห์ <*ถึงนี้,นอน>
+        ซังยี่: ตอนนี้กรรมการของเอ็นคอร์ป กำลังพยายามที่จะก่อตั้งลีกออฟไนน์อีกครั้ง กับนายกุโบะแล้วก็อะซีอาห์
         ```
 
         ---
@@ -16525,11 +16529,11 @@
 
         ```
         Yi Sang: I cannot bring myself to call that organization the League when its roots are entirely different. It has simply borrowed the name that will have to be returned one day.
-        ยี่ซัง: 
+        ยี่ซัง: ฉันทำใจไม่ได้ที่จะเรียกองค์กรนั่นว่าสมาพันธ์ ในเมื่อรากฐานมันไม่มีอะไรเหมือนเลยสักนิด มันก็แค่ยืมชื่อในวันวาน ที่อาจจะกลับมามีชีวิตอีกครั้งในวันหนึ่ง 
         ```
         ```
         Yi Sang: ...How go the affairs in the world outside? With your wings, you can be anywhere you'd like.
-        ยี่ซัง: 
+        ยี่ซัง: ...แล้วข้างนอกเป็นยังไงบ้าง? ด้วยปีกของนายแล้ว นายจะไปไหนก็ได้
         ```
 
         ---
@@ -16538,19 +16542,19 @@
 
         ```
         Sang Yi: The outside... Haah. It's the same, tiring stuff. The world always flows along the same current.
-        ซังยี่: 
+        ซังยี่: ข้างนอกเหรอ... ฮา *ถอนหายใจ* มันก็ไม่ได้ต่างอะไรกันนั่นแหละ น่าปวดหัว โลกมันก็เป็นแบบนี้ตลอด
         ```
         ```
         Sang Yi: Isn't that the truth? The League used to be bound with such strong solidarity, but now it has disbanded...
-        ซังยี่: 
+        ซังยี่: นั่นไม่จริงเหรอ? สมาพันธ์เคยอยู่ร่วมกันด้วยสายสัมพันธ์อันแน่นแฟ่น แต่ตอนนี้มันกลับไม่มีอีก...
         ```
         ```
         Sang Yi: There's no point in feeling joy or despair over every passing moment.
-        ซังยี่: 
+        ซังยี่: มันไม่มีเหตุผลที่จะต้องรู้สึกถึงความสุขหรือความสิ้นหวัง กับทุกช่วงเวลาที่ผ่านไป
         ```
         ```
         Sang Yi: So I want you to stay here with me. Be someone I can talk with.
-        ซังยี่: 
+        ซังยี่: เพราะงั้นฉันอยากให้นาย อยู่กับฉันที่นี้ เป็นใครบางคนที่ฉันสามารถคุยด้วยได้
         ```
 
     ---

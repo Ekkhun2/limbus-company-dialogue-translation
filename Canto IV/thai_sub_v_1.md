@@ -16772,7 +16772,7 @@
 
             ```
             After that, you wouldn't show up before me for a time.
-            ยี่ซัง: หลังจากนั้น นายก็ไม่ได้โผล่มาฉัน ไปสักพักหนึ่ง
+            หลังจากนั้น นายก็ไม่ได้โผล่มาฉัน ไปสักพักหนึ่ง
             ```
             ```
             A question occurs to me at times.
@@ -16838,6 +16838,142 @@
         ```
         Meursault: Which suggests this is a foreign substance attempting to breach into the fathoms of ego.
         เมอร์โซลท์: หมายความว่านี้คือสิ่งแปลกปลอมที่กำลังพยายามบุกเข้ามา ในห้วงอีโก้
+        ```
+
+    ---
+
+    * **Episode: 52 | ตอนที่ 52<br>Location: N Corp. Cubic Room | ห้องลูกบาศก์ในเอ็นคอร์ป**
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        * เสียงในหัว
+
+            ```
+            You returned to me after some time... and spoke strange things.
+            นายกลับมาหาฉันหลังจากเวลาผ่านไป... และพูดบางอย่างที่แปลกออกมา
+            ```
+
+        ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Sang Yi: Yi Sang. When Gubo comes back with that blue supplement... keep it stored instead of swallowing it right away.
+        ซังยี่: ยี่ซัง พอกุโบะกลับมาพร้อมกับยาสีน้ำเงินนั่น... ฉันอยากให้นายเก็บมันไว้ แทนที่จะกลืนมันลงไป 
+        ```
+        ```
+        Sang Yi: After around three days of doing so... you'll start seeing things you couldn't before.
+        ซังยี่: หลังจากทำแบบนั้นไปประมาณสามวัน... นายจะเริ่มเห็นภาพหลอนที่นายไม่เคยมาก่อน
+        ```
+        ```
+        Sang Yi: When that day comes, you will have two options.
+        ซังยี่: เมื่อวันนั้นมาถึง นายจะเลือกได้ แค่สองทาง
+        ```
+        ```
+        Sang Yi: The first is to chew up all the supplements you've gathered.
+        ซังยี่: หนึ่งคือ กินยาทั้งหมดที่นายเก็บเอาไว้
+        ```
+        ```
+        Sang Yi: It will put you into a deep sleep. But when you wake, everything will return to normalcy. You'll spend your days wholly dedicated to the mirror technology like this, chatting with me from time to time. The status quo will be preserved.
+        ซังยี่: มันจะทำให้นายหลับลึก แต่พอนายตื่นขึ้น ทุกอย่างจะกลับมาเป็นปกติ นายจะได้ใช้ชีวิตทั้งวันของนายไปกับเทคโนโลยีกระจกแบบนี้ คุยกับฉันนาน ๆ ที และมันก็จะไม่มีอะไร ที่เปลี่ยนไป 
+        ```
+        ```
+        Sang Yi: The second... is to leave this place.
+        ซังยี่: อย่างที่สอง... คือนาย หนีไปจากที่นี้
+        ```
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Yi Sang: I lack the wings to do so. How will I accomplish that?
+        ยี่ซัง: ฉันไร้ซึ่งปีก ที่จะทำแบบนั้ แล้วฉันจะทำได้ยังไง? 
+        ```
+
+        ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Sang Yi: A chicken may not be able to fly, but that doesn't stop it from flapping its wings.
+        ซังยี่: ถึงแม้ไก่จะบินไม่ได้ แต่มันก็ไม่เคยหยุดที่จะกระพือปีกของมัน
+        ```
+        ```
+        Sang Yi: It struggles... endlessly.
+        ซังยี่: มันดิ้นรน... อย่างไม่หยุดยั้ง
+        ```
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Yi Sang: You perplex me. At this point in time... where must I even go? I have neither a hometown nor an awaiter to return to.
+        ยี่ซัง: นายทำให้ฉันสับสน ในตอนนี้... ฉันควรที่จะไปที่ไหน? ฉันไม่มีทั้งบ้านเกิด หรือใครที่รอให้ฉันกลับไป
+        ```
+
+        ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Sang Yi: Be straightforward. If there is no hometown, you can walk ceaselessly until your feet decide to stop, and make that your new home.
+        ซังยี่: ซื่อตรงหน่อยสิ ถึงนายไม่มีบ้านเกิด แต่นายก็ยังสามารถเดินต่อไป จนกว่านายจะเลือกที่จะหยุด และทำให้ที่นั่นเป็นบ้านใหม่ของนาย 
+        ```
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        * เสียงในหัว
+
+            ```
+            I followed your words and avoided taking the blue supplements.
+            ฉันทำตามที่นายบอก และหลีกเลี่ยงการกินอาหารเสริมสีน้ำเงิน    
+            ```
+
+        ---
+
+        **Location: A Hallway in N Corp. | โถงทางเดินในเอ็นคอร์ป**
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        * เสียงในหัว
+
+        ```
+        Once I stopped taking the supplements, what had only been a blur carved a clear image onto my retina for the first time.
+        หลังจากที่ฉันหยุดกินยาเสริมอาหาร สิ่งที่เคยเลือนลางกลับกลายเป็นภาพที่ชัดเจน สะท้อนเข้ามาในเรตินาของฉันเป็นครั้งแรก
+        ```
+        ```
+        The room I was in was not closed. It has always been open, and I had the freedom to go anywhere.
+        ห้องที่ฉันอยู่ไม่ได้ถูกปิดตาย มันเปิดออกเสมอ และฉันก็มีอิสระที่จะไปไหนก็ได้
+        ```
+        ```
+        Walking through the long and narrow hallway, I saw how my mirror was being used.
+        <*ถีงนี้,กินข้าวเย็น>
+        ```
+        ```
+        Then, a sudden wave of lassitude began to surge.
+        
+        ```
+        ```
+        If I took the supplements and fell asleep, everything would have stayed alright.
+        
+        ```
+        ```
+        And I wished to believe that there must have been a misunderstanding between Gubo and me.
+
+        ```
+        ```
+        Alas...
+
+        ```
+        ```
+        I stepped outside the white square and kept walking.
+
         ```
 
     ---

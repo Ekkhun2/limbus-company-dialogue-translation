@@ -16558,6 +16558,289 @@
         ```
 
     ---
+
+    * **Episode: 51 | ตอนที่ 51<br>Location: N Corp. Cubic Room | ห้องลูกบาศก์ในเอ็นคอร์ป**
+
+        <img src="../images/HongLu.png" alt="HongLu" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Hong Lu: What did that fellow named Gubo want to do with the mirror, I wonder?
+        ฮงหลู่: ฉันอยากรู้จังว่าสหายที่ชื่อว่ากุโบะ อยากที่จะทำอะไรกับกระจกนี้เหรอ?
+        ```
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Yi Sang: What exactly N Corp. wished to do... I do not know in detail. I did not bother to ask.
+        ยี่ซัง: สิ่งที่เอ็นคอร์ปปราถนาที่จะทำแน่ ๆ... ถึงฉันจะไม่รู้รายละเอียด และไม่คิดที่จะถามไถ่
+        ```
+        ```
+        Yi Sang: However...
+        ยี่ซัง: แต่ถึงอย่างนั้น... 
+        ```
+
+        ---
+
+        <img src="../images/Hermann.png" alt="Hermann" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Hermann: How do you like it here, is it comfortable enough? Are you keeping yourself fed?
+        เฮอแมน: ชอบที่นี้ไหมล่ะ มันสบายพอหรือเปล่า? กินอิ่มไหม?
+        ```
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Yi Sang: ......
+        ยี่ซัง: เห้อ *ถอนหายใจ* 
+        ```
+
+        ---
+
+        <img src="../images/Gubo.png" alt="Gubo" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Gubo: Like I said, ma'am, he is a reticent man.
+        กุโบะ: อย่างที่ผมบอกครับคุณผู้หญิง เขาเป็นชายที่เงียบ ๆ
+        ```
+
+        ---
+
+        <img src="../images/Hermann.png" alt="Hermann" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Hermann: Do you know of a way... to destroy all the worlds and the myriad possibilities they represent in the mirror and the glass window?
+        เฮอแมน: เธอพอจะรู้วิธีการ... ที่จะทำลายโลกทั้งหมดและความเป็นไปได้นับอนันต์ที่อยู่ในกระจกแก้ว บ้างหรือเปล่า?
+        ```
+
+        ---
+
+        <img src="../images/Hermann.png" alt="Hermann" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Yi Sang: I...
+        ยี่ซัง: ผมไม่...
+        ```
+
+        ---
+
+        <img src="../images/Hermann.png" alt="Hermann" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Hermann: Of course you'd say no. I am telling you what to study.
+        เฮอแมน: แน่นอนว่าต้องตอบว่าไม่ ฉันแค่บอกเธอว่าต้องศึกษาอะไร
+        ```
+        ```
+        Hermann: Even if you say you don't want to, I have plenty of other ways.
+        เฮอแมน: ถึงเธอจะบอกว่าไม่อยาก ฉันก็ยังมีวิธีอื่นอีกมาก
+        ```
+        ```
+        Hermann: But I thought I should have the courtesy to politely ask you first, for your friend's sake.
+        เฮอแมน: แต่ฉันคิดว่า ฉันควรที่่จะมีมารยาทที่จะถามเธอก่อน เพื่อเห็นแก่เพื่อนเธอที่อยู่ตรงนี้
+        ```
+        ```
+        Hermann: Ah, let's keep this as a little secret between the three of us, shall we?
+        เฮอแมน: อ้ะ มาเก็บเรื่องนี้ เป็นความลับกุ๊กกิ๊กระหว่างเราสามคนดีไหม?
+        ```
+        ```
+        Hermann: ...Are the two still reluctant to rejoin the League? Aseah didn't seem to care either way, but these two are being tricky.
+        เฮอแมน: ...พวกเธอทั้งสอง ยังอยากที่จะกลับเข้ามาในสมาพันธ์รึเปล่า? อะซีอาห์ไม่ว่ายังไงก็ดูจะไม่สนใจเลย หือ *ถอนหายใจเล็กน้อย* เธอสองคนค่อนข้างจะยุ่งยาก
+        ```
+
+        ---
+
+        <img src="../images/Gubo.png" alt="Gubo" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Gubo: There is no need for concern. They'll make up their minds soon.
+        กุโบะ: ไม่มีอะไรที่ต้องกังวลหรอกครับ เดี๋ยวพวกเขาก็ตัดสินใจได้
+        ```
+        ```
+        Gubo: The new League formed here will be more powerful than ever. It's backed by none other than Miss Hermann.
+        กุโบะ: สมาพันธ์ใหม่ที่ก่อตั้งที่นี้ จะแข็งแกร่งยิ่งกว่าที่เคยเป็น เพราะเรามีใครหนุนหลังที่ไม่ใช่ใครอื่นนอกจากคุณเฮอแมน
+        ```
+        ```
+        Gubo: What is the problem? Are you hesitant to take the offer without Dongrang and Dongbaek to accompany you?
+        กุโบะ: แล้ว นายมีปัญหาอะไร? นายลังเลเหรอที่จะรับข้อเสนอโดยที่ไม่มีดงรังกับดงแบ็ก?
+        ```
+        ```
+        Gubo: ...Do you really not see that I can only set my mind at ease once you make your stance clear?
+        กุโบะ: ...นายไม่เข้าใจจริง ๆ ใช่ไหม ว่าฉันจะสงบใจได้ก็ต่อเมื่อนายแสดงท่าทีที่ชัดเจน?
+        ```
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Yi Sang: My mind has not changed from before.
+        ยี่ซัง: ใจของฉัน ยังคงไม่เปลี่ยนจากเมื่อก่อน
+        ```
+
+        ---
+
+        <img src="../images/Gubo.png" alt="Gubo" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Gubo: ......
+        กุโบะ: อื้ม-อือ *เสียงในลำคอแทนความรู้สึกหนักใจ*
+        ```
+
+        ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Sang Yi: ...Destruction of the mirror worlds, huh. Gubo and Hermann seemed pretty serious about it.
+        ซังยี่: ...ทำลายโลกแห่งกระจกงั้นเหรอ กุโบะกับเฮอแมน ดูจะเอาจริงเอาจังกับมันมากเลยนะ
+        ```
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Yi Sang: You would be right. Once they have set their mind on it, it will undoubtedly be done.
+        ยี่ซัง: นายพูดถูก เมื่อพวกเขาตั้งมั่นจะทำมันแล้ว มันก็จะเกิดขึ้น
+        ```
+        ```
+        Yi Sang: And I... would end up aiding him in his purpose...
+        ยี่ซัง: และฉันเองก็คง... จะเผลอช่วยเขาทำสิ่งนั้น ในท้ายที่สุด...
+        ```
+        ```
+        Yi Sang: However...
+        ยี่ซัง: แต่ว่านะ...
+        ```
+        ```
+        Yi Sang: I do not wish for you to perish as a result.
+        ยี่ซัง: ฉันไม่อยากให้นาย ต้องหายไปเพราะเรื่องนั้น
+        ```
+        ```
+        Yi Sang: You must fly away and leave before Gubo destroys you as well.
+        ยี่ซัง: นายต้องบินหนีและออกไป ก่อนที่กุโบะจะทำลายนาย
+        ```
+
+        ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Sang Yi: ...What about you?
+        ซังยี่: ...แล้วนายล่ะ?
+        ```
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Yi Sang: Is it not abundantly clear? There is nothing I am capable of. Unlike you, I have no wings to fly with.
+        ยี่ซัง: มันยังไม่ชัดอีกเหรอ? มันไม่มีอะไรที่ฉันเป็นได้ทั้งนั้น ไม่เหมือนกับนาย ฉันไม่มีปีกที่จะโผบิน
+        ```
+        ```
+        Yi Sang: I have no complaints. If I mutely follow whatever they demand, they will at least let me be.
+        ยี่ซัง: ฉันไม่มีข้อโต้แย้ง ถ้าหากฉันทำตามทุกอย่างที่พวกเขาร้องขอ อย่างน้อย ๆ พวกเขาก็น่าจะปล่อยฉันไว้
+        ```
+        ```
+        Yi Sang: As I have said, all that I have left... is you outside the mirror.
+        ยี่ซัง: อย่างที่ฉันเคยบอก ว่าสิ่งเดียวที่ฉันเหลืออยู่... ก็มีแต่นายที่อยู่นอกกระจกนั่น 
+        ```
+
+        ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Sang Yi: ...When you've suffered a loss, shouldn't you consider filling the void back up with new things?
+        ซังยี่: ...เวลานายทรมาณ ไม่ใช่ว่านายควรที่จะหาอะไรมาเติมเต็มไม่ใช่เหรอ?
+        ```
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Yi Sang: What a peculiar question. This is all that is of my world, so how will I be able to fill it anew?
+        ยี่ซัง: เป็นคำถามที่แปลกอะไรแบบนี้ ในเมื่อโลกของฉันมีเพียงเท่านี้ แล้วฉันจะหาอะไรมาเติมเต็มมันได้ยังไง?
+        ```
+
+        * เสียงในหัว
+
+            ```
+            After that, you wouldn't show up before me for a time.
+            ยี่ซัง: หลังจากนั้น นายก็ไม่ได้โผล่มาฉัน ไปสักพักหนึ่ง
+            ```
+            ```
+            A question occurs to me at times.
+            คำถามเอาแต่ผุดมาในหัวไม่หยุด 
+            ```
+            ```
+            I was the one who said this was all that I had, so why did you make such a devastated expression as though you lost everything?
+            ทั้ง ๆ ที่ฉันเป็นคนพูดเอง ว่านายคือ ทั้งหมดที่ฉันมี แล้วทำไมนายถึงทำหน้าอย่างกับว่าตัวเองเป็นคนที่สูญเสียล่ะ?
+            ```
+
+        ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Ishmael: It sounds like the Yi Sang in the mirror...
+        อิชมาเอล: มันฟังเหมือนกับว่ายี่ซังในกระจก...
+        ```
+        ```
+        Ishmael: Wanted to keep him in this place. Telling him that it's not safe outside, so he should stay inside...
+        อิชมาเอล: อยากที่จะให้เขา อยู่ที่นี้ด้วยการบอกว่าข้างนอกไม่ปลอดภัย เพื่อที่ว่าเขาจะยังอยู่ข้างในต่อ แล้วไม่เลือก ที่ออกไป...
+        ```
+
+        ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Sinclair: But, why would he do such a...
+        ซินแคร์: แล้วทำไม เขาต้องเรื่องอะไรแบบนั้นด้วย...
+        ```
+
+        ---
+
+        <img src="../images/.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Class 3 Collector: We're here to seize the technology created by the League of Nine, an unauthorized organization with illicit activities.
+        เจ้าหน้าที่จัดเก็บคลาส 3: ตึง ตึง ตึง ตึง, ตึง ตึง ตึง ตึง ตึง *เสียงรั้วลวดโดนตี* พวกเรามาที่นี้เพื่อยึดเทคโนโลยี ที่ถูกสร้างขึ้นโดยลีกออฟไนน์โดยไม่ได้รับอนุญาติ
+        ```
+        ```
+        Class 3 Collector: Present your clocks and identify yourselves in detail.
+        เจ้าหน้าที่จัดเก็บคลาส 3: จงแสดงนาฬิกาของแก และยืนยันตัวตนโดยละเอียด
+        ```
+
+        ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Dante: <Did the tech agency staff follow him all the way there?>
+        ดันเต้: <นี้เจ้าพวกกองเทคโนโลยีตามเข้าไปถึงที่นั่นเลยเหรอ?>
+        ```
+
+        ---
+
+        <img src="../images/Meursault.png" alt="Meursault" width="100" style="display: block; margin: 0 auto;"> 
+
+        ```
+        Meursault: It's implausible for employees of T Corp's tech agency to chase him into N Corp.
+        เมอร์โซลท์: มันเป็นไปไม่ได้สำหรับพนักงาน อย่างกองสารสนเทศของทีคอร์ปที่จะตามเข้ามา
+        ```
+        ```
+        Meursault: Which suggests this is a foreign substance attempting to breach into the fathoms of ego.
+        เมอร์โซลท์: หมายความว่านี้คือสิ่งแปลกปลอมที่กำลังพยายามบุกเข้ามา ในห้วงอีโก้
+        ```
+
+    ---
 ---
 
 ### เพิ่มเติม

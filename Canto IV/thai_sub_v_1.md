@@ -15121,7 +15121,7 @@
         ```
         ```
         Dongrang: But I must say... It's a bit disheartening to hear you call them children's playthings.
-        ดงรัง: พูดก็พูดเถอะ... มันก็รู้สึกน้อยใจนิดหน่อย ที่ได้ยินเธอเรียกพวกมันว่าของเด็กเล่น
+        ดงรัง: ต้องยอมรับเลย... ว่ามันก็รู้สึกน้อยใจนิดหน่อย ที่ได้ยินเธอเรียกพวกมันว่าของเด็กเล่น
         ```
         ```
         Dongrang: You won't be saying that once you learn that animals feel pain exactly like we do.
@@ -15428,7 +15428,7 @@
         ```
         ```
         Dongbaek: But... you think that'll change anything? The world will still be a terrible mess.
-        ดงแบ็ก: แล้วไงต่อ... นายคิดว่านั่นจะเปลี่ยนอะไรได้? ในขณะที่โลกนี้ยังคงเละเทะอยู่เหมือนเดิม   
+        ดงแบ็ก: แต่แล้วยังไงล่ะ... นายคิดว่านั่นจะเปลี่ยนอะไรได้? ถ้าโลกนี้มันยังคงเละเทะอยู่เหมือนเดิม
         ```
 
         ---
@@ -15483,7 +15483,7 @@
         ```
         ```
         Dongrang: It was perfectly fine to be hurt. I didn't have to strain my body and heart trying to cure things. I was so stupid, wasn't I?
-        ดงรัง: ฮา มันไม่เป็นไรหรอก ที่ต้องทนเจ็บไปสักหน่อย—ทีนี้ฉันก็ไม่จำเป็นจะต้องฝืนกายใจมาเพื่อรักษา ตัวอะไรก็ตามอีกต่อไปแล้ว หิ *ขำแห้ง* ฉันนี้มันโง่ จริง ๆ เลยเนอะ?
+        ดงรัง: ฮา *ถอนหายใจ* มันไม่เป็นไรหรอก ที่ต้องทนเจ็บไปสักหน่อย—ทีนี้ฉันก็ไม่จำเป็นจะต้องฝืนกายใจมาเพื่อรักษา ตัวอะไรก็ตามอีกต่อไปแล้ว หิ *ขำแห้ง* ฉันนี้มันโง่ จริง ๆ เลยเนอะ?
         ```
 
         ---
@@ -16995,11 +16995,11 @@
 
             ```
             They were words not meant to persuade me, but merely to pounce at me...
-            คำพูดพวกนั้นไม่ใช่เพื่อโน้มน้าว แต่กลับเป็นการโจมตีมาที่ฉัน
+            คำพูดพวกนั้นไม่ใช่เพื่อโน้มน้าว แต่กลับเป็นการเหน็บแนมมาที่ฉัน
             ```
             ```
             Although they did not hurt, they may have left a mark.
-            ถึงมันจะไม่เจ็บ แต่ก็ อาจทิ้งบาดแผลเอาไว้ <*ถีงนี้,นอน>
+            ถึงมันจะไม่เจ็บ แต่ก็ อาจทิ้งบาดแผลเอาไว้
             ```
 
         ---
@@ -17008,242 +17008,321 @@
 
         ```
         Gubo: You have nowhere to return to, and you're dragging that tottering body along?
-        กุโบะ: 
+        กุโบะ: ทั้ง ๆ ที่นายไม่มีที่ให้กลับไป แต่ยังลากร่างนั่นที่โซเซไปอีกเหรอ?
         ```
         ```
         Gubo: Do you truly believe you will find a place to call home, wherever you might go?
-        กุโบะ: 
+        กุโบะ: นายเชื่อจริง ๆ ใช่ไหม ว่านายจะหาสถานที่ที่เรียกว่าบ้านได้ในที่ที่นายไป?
         ```
         ```
         Gubo: Enjoy your rest, then.
-        กุโบะ: 
+        กุโบะ: ถ้างั้น ก็เชิญพักผ่อนให้เต็มที่ล่ะ
         ```
         ```
         Gubo: I'll return once twilight arrives.
-        กุโบะ: 
+        กุโบะ: ไว้ฉันจะกลับมา หลังจากพลบค่ำ
         ```
 
         ---
 
-        ```
-        Yi Sang: With that, I parted from Gubo, who was my last remaining compatriot.
-        ```
-        ```
-        Yi Sang: I was thoroughly isolated.
-        ```
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        * เสียงในหัว
+
+            ```
+            With that, I parted from Gubo, who was my last remaining compatriot.
+            เพราะแบบนั้น ฉันจึงแยกทางกับกุโบะ ผู้เป็นสหายที่เหลืออยู่คนสุดท้ายของฉัน
+            ```
+            ```
+            I was thoroughly isolated.
+            และฉันก็ เหลือเพียงตัวคนเดียวในท้ายที่สุด
+            ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: That's right. With this, we all ended up alone.
+        ดงรัง: ใช่แล้ว เพราะแบบนั้นพวกเราถึงโดดเดียวกันหมด
         ```
         ```
         Dongrang: Only then...
+        ดงรัง: และเพราะแบบนั้นเอง...
         ```
         ```
         Dongrang: At long last.
+        ดงรัง: ในที่สุด
         ```
 
         ---
 
-        ```
-        Location:K Corp. Laboratory
-        ```
-
+        **Location: K Corp. Laboratory | แลปเคคอร์ป**
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: My turn had come.
+        ดงรัง: เวลาของฉันก็มาถึง
         ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Sinclair: ...This is the part where Mr. Dongrang hands the glass technology over to K Corp.
+        ซินแคร์: ...*เสียงจับกระดาษ* นี้เป็นตอนที่คุณดงรัง ส่งมอบเทคโนโลยี กระจกแก้วให้กับเคคอร์ป
         ```
         ```
         Sinclair: We were in the League's shoes if only for a short while, so we know what's been going on.
+        ซินแคร์: พวกเราอยู่ในสถานการณ์เดียวกันแม้จะไม่นาน แต่นั่นก็เพียงพอที่จะรู้
         ```
 
         ---
 
-        ```
-        Location:Rowdy League of Nine Littérateurs
-        ```
-
+        **Location: Rowdy League of Nine Littérateur | สมาพันธ์นักเขียนลีกออฟไนน์ที่เอะอะ**
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: ...But I must say it's a bit disheartening to hear you call them children's playthings.
+        ดงรัง: ...ต้องยอมรับเลย ว่ามันรู้สึกน้อยใจนิดหน่อยนะที่เธอเรียก พวกมันว่าของเด็กเล่น
         ```
         ```
         Dongrang: You won't be saying that once you learn that animals feel pain exactly like we do.
+        ดงรัง: เธอจะไม่พูดแบบนั้นแน่ถ้าเธอรู้ ว่าสัตว์พวกนั้นเองก็รู้สึกเจ็บได้ ไม่ต่างอะไรกับที่พวกเรารู้สึก 
         ```
 
         ---
 
-        ```
-        Location:Withering League of Nine Littérateurs
-        ```
-
+        **Location: Withering League of Nine Littérateurs | สมาพันธ์นักเขียนลีกออฟไนน์ที่เหี่ยวเฉ่า**
 
         ---
+
+        <img src="../images/Dongback_past.png" alt="Dongbaek" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongbaek: Dongrang, don't make clumsy attempts unless you're planning to save everyone in the City.
+        ดงแบ็ก: ดงรัง อย่าพยายามทำอะไรที่เกินตัวนายดีกว่านะฉันว่า ถ้านายไม่ได้จะช่วยทุกคนจริง
         ```
         ```
         Dongbaek: If I thought this measly technology had what it takes to give every single person the help they needed, I would've given my all for it.
+        ดงแบ็ก: ถ้าฉันรู้ว่าเทคโนโลยีเล็กจ้อยพวกนี้สามารถช่วยทุกคนได้ ฉันก็คงยอมทุ่มเททุกอย่างเพื่อมันไปแล้ว
         ```
         ```
         Dongbaek: But... you think that'll change anything? The world will still be a terrible mess.
+        ดงแบ็ก: แต่แล้วยังไงล่ะ... นายคิดว่านั่นจะเปลี่ยนอะไรได้? ถ้าโลกนี้มันยังคงเละเทะอยู่เหมือนเดิม
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: It was perfectly fine to be hurt. I didn't have to strain my body and heart trying to cure things. I was so stupid, wasn't I?
+        ดงรัง: ฮา *ถอนหายใจ* มันไม่เป็นไรหรอก ที่ต้องทนเจ็บไปสักหน่อย—ทีนี้ฉันก็ไม่จำเป็นจะต้องฝืนกายใจมาเพื่อรักษา ตัวอะไรก็ตามอีกต่อไปแล้ว หิ *ขำแห้ง* ฉันนี้มันโง่ จริง ๆ เลยเนอะ?
         ```
 
         ---
+
+        <img src="../images/Dongback_past.png" alt="Dongbaek" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongbaek: Then you should've braced for it! Have the guts to bite your tongue and die if you couldn't stand to survive alone in the hometown!
+        ดงแบ็ก: ถ้างั้นนายก็ควรที่จะแบกมันเอง! หรือไม่ก็กัดลิ้นตายไปเลยถ้านายเอาตัวรอดไม่ได้!
         ```
 
         ---
 
-        ```
-        Location:K Corp. Laboratory
-        ```
-
+        **Location: K Corp. Laboratory | แลปเคคอร์ป**
 
         ---
 
         ```
         Gregor: Yup, looks like Dongrang's...
+        เกรกอร์: งี้เอง ดูเหมือนว่าดงรัง...   
         ```
 
         ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Alfonso: Why the surprise? You must have heard stories about our Wing's Singularity.
+        อัลฟอนโซ: ทำไมถึงตกใจล่ะ? นายเองก็น่าจะเคยได้ยินเรื่องราว ของซิงกูราลิตี้ประจำวิงส์เราแล้วนี้
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: ...Looking at it in person felt different is all. I didn't think I would come all the way here...
+        ดงรัง: ...หะ *ตกตะลึง* แค่เห็นของจริงแล้ว มันดูแปลก—ผมเลยไม่คิด ว่าตัวเองจะได้มาถึงจุดนี้...  
         ```
 
         ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Alfonso: Yeah, most have similar reactions. So... can you remind me of what you can do?
+        อัลฟอนโซ: ช่าย คนส่วนมากก็เป็นแบบนี้ เพราะงั้น... ช่วยบอกฉันทีสิว่านายทำอะไรได้? 
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: Ah, to start with an explanation of the technology I invented...
+        ดงรัง: อ้ะ คงต้องเริ่มอธิบายจากเทคโนโลยีที่ผมประดิษฐ์... 
         ```
 
         ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Alfonso: My expectations are particularly high since I heard you were a member of the League of Nine. That... Young-ji person is still missing, is that right?
+        อัลฟอนโซ: ฉันคาดหวังไว้สูงมากเลยนะ พอได้ยินว่านายเคยอยู่... สมาพันธ์ เดียวกับคนที่ชื่อยังจีคนนั้น ที่หายตัวไปใช่ไหมนะ?   
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: ...Yes, he is.
+        ดงรัง: ...เห้อ *ถอนหายใจ* ใช่ เขาเองครับ
         ```
 
         ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Alfonso: Well, it's a shame about the League disbanding... But it's fortunate we managed to recruit one of them.
+        อัลฟอนโซ: งั้นเหรอ เป็นเรื่องน่าเสียดาย... แต่โชคยังดีที่อย่างน้อยเราก็เก็บมาได้คนหนึ่ง
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: The League of Nine... always serves as a plentiful shade, doesn't it. Then and now...
+        ดงรัง: ลีกออฟไนน์... ไม่ว่าจะเมื่อก่อน หรือตอนนี้ก็เป็นได้แค่ร่มเงา ใช่ไหมล่ะครับ...
         ```
         ```
         Dongrang: By the way, this reminds me of a thing that would cry at me like this in the past...
+        ดงรัง: แต่จะว่าไป ไอเจ้านี้ ทำให้ผมนึกถึงเจ้าตัวที่เคยร้องไห้ให้ผม...
         ```
 
         ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Alfonso: Dongrang?
+        อัลฟอนโซ: ดงรัง? 
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: Oh... I mean, the reason I've come here is...
+        ดงรัง: อ้า... ผมหมายถึง สาเหตุที่ผมมาที่นี้...
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Ishmael: The thing that used to cry at Dongrang...
+        อิชมาเอล: ไอเจ้าตัวที่เคยร้องไห้ให้ดงรัง... 
         ```
         ```
         Ishmael: He must mean the yellow calf...
+        อิชมาเอล: คงจะหมายถึงลูกวัวสีเหลือง... 
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: Haha. What are you doing now?
+        ดงรัง: ฮาฮา เธอทำอะไรของเธอน่ะ? 
         ```
         ```
         Dongrang: The League of Nine has disbanded, and the play is over. You're not Yurang anymore.
+        ดงรัง: ลีกออฟไนน์มันจบไปแล้ว และบทละครก็เหมือนกัน เธอไม่ใช่ยูรัง อีกต่อไปแล้ว 
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Ishmael: You're right, I guess I got too immersed and felt like I was one of your "companions" for a second.
+        อิชมาเอล: นายพูดถูก ฉันเดาว่าฉันคงจะอินเกินไปหน่อย เลยเผลอรู้สึกว่าตัวเองเป็น "สหาย" นายไปแป๊ปหนึ่งโดยที่ไม่รู้ตัว
         ```
         ```
         Ishmael: You said you fulfilled your wish, but it didn't seem that way to me no matter which way I looked at it.
+        อิชมาเอล: นายเคยบอกว่านายได้เติมเต็มความต้องการของตัวเอง แต่ไม่ว่าฉันจะดูยังไงก็ไม่เห็นจะเป็นแบบนั้น
         ```
         ```
         Ishmael: Did you feel the same when you saved that calf?
+        อิชมาเอล: นายรู้สึกแบบนั้นจริง ๆ เหรอ ในตอนที่ช่วยลูกวัวตัวนั้น?
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: Will you watch your words? I didn't save the calf expecting a reward.
+        ดงรัง: ช่วยระวังคำพูดด้วย? ฉันไม่ได้ช่วยลูกวัวนั่นเพราะหวังรางวัลอะไรทั้งนั้น
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Heathcliff: You think we don't know that? You saved the poor creature right before it got crushed to death 'cause you felt like it. I remember when we took turns feeding it milk.
+        ฮิธคลิฟฟ์: นายคิดว่าพวกเรามองไม่ออกเหรอ? ที่นายช่วยเจ้าสิ่งมีชีวิตที่น่าสงสารก่อนที่จะบดขยี้มันจนตาย เพราะนายอยากที่จะทำแบบนั้น ฉันยังจำได้ดีในตอนที่เรากำลังป้อนนมมัน
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: I believed that it would be okay to save lives without a price back then.
+        ดงรัง: เพราะตอนนั้นฉันเชื่อ ว่ามันไม่มีอะไรผิด ที่จะรักษาชีวิตโดยที่ไร้ซึ่งราคาที่ต้องจ่าย
         ```
         ```
         Dongrang: I guess it wasn't just my work… that burned away in the incinerator that day.
+        ดงรัง: และมันก็คงจะไม่ใช่... แค่งานของฉํนอย่างเดียวที่ถูกเผา ในเหตุการณ์เครื่องเผาแนวคิดที่เกิดขึ้นในวันนั้น
         ```
         ```
         Dongrang: My mind's garden I had been tending to burned down with it.
+        ดงรัง: สวนแห่งจิตใจของฉันเองก็ถูกเผาจนมอดไหม้ ไปพร้อมกับมันด้วยเหมือนกัน <*ถีงนี้,พักกินข้าวเที่ยง>
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Yi Sang: Taking a backward glance at our trails... all of us have been suffering great losses.

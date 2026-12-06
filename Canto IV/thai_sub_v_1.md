@@ -17360,31 +17360,36 @@
 
         ```
         Outis: I'm sure of it. He'll be waiting for you, even if you won't go back.
-        เอาทิส: <*ถีงนี้,พักกินข้าวเย็น+อาบน้ำ>
+        เอาทิส: ฉันมั่นใจ ว่าเขาต้องกำลังรอคุณอยู่แน่ถึงคุณจะไม่กลับไป
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: I don't think... it'll recognize me...
+        ดงรัง: ฉันไม่คิดว่ามัน... จะจำฉันได้... 
         ```
         ```
         Dongrang: I've changed too much from who I was in the past.
+        ดงรัง: ฉันเปลี่ยนมากเกินไป จากคนที่เคยเป็นในอดีต
         ```
         ```
         Dongrang: Yeah, you're right. All the trophies and awards on my desk praising my excellence are empty husks.
+        ดงรัง: ช่าย ที่นายพูดมันถูกแล้ว ทั้งโล่และรางวัลที่ฉันวางบนโต๊ะมันก็แค่เปลือกนอกที่กลวงโบ๋
         ```
-
-        ---
-
         ```
         Dongrang, Who Denies All: Although they dazzle gloriously... they're empty inside. They're husks I couldn't have ever gotten if I weren't a member of the League.
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: *เสียงแหวกหญ้า* ถึงแม้มันจะส่องประกายอย่างรุ่งโรจน์... แต่พวกมันกลับว่างเปล่าข้างใน <*ถีงนี้,ยังไม่เสร็จ>
         ```
         ```
         Dongrang, Who Denies All: That's why I liked photographs. They... contain my image in all its honesty.
+        ดงรัง ผู้ปฎิเสธทุกอย่าง:
         ```
         ```
         Dongrang, Who Denies All: For however long, when I look up at the sky... I can't see a thing. It's like I'm under a giant shadow...
+        ดงรัง ผู้ปฎิเสธทุกอย่าง:
         ```
 
         ---

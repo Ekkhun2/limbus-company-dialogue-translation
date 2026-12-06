@@ -17317,7 +17317,7 @@
         ```
         ```
         Dongrang: My mind's garden I had been tending to burned down with it.
-        ดงรัง: สวนแห่งจิตใจของฉันเองก็ถูกเผาจนมอดไหม้ ไปพร้อมกับมันด้วยเหมือนกัน <*ถีงนี้,พักกินข้าวเที่ยง>
+        ดงรัง: สวนแห่งจิตใจของฉันเองก็ถูกเผาจนมอดไหม้ ไปพร้อมกับมันด้วยเหมือนกัน
         ```
 
         ---
@@ -17326,30 +17326,41 @@
 
         ```
         Yi Sang: Taking a backward glance at our trails... all of us have been suffering great losses.
+        ยี่ซัง: พอมองย้อนเส้นทางของพวกเราแล้ว... เราทุกคนก็ต่างพบเจอกับความสูญเสียครั้งยิ่งใหญ่
         ```
         ```
         Yi Sang: Failing to see... what needed to be seen.
+        ยี่ซัง: ล้มเลวที่จะได้เห็น... สิ่งที่ควรจะเห็น 
         ```
         ```
         Yi Sang: Allow me to apologize. For casting only slantwise glances.
+        ยี่ซัง: ให้ฉันขอโทษ ที่เอาแต่เหลือบมองนาย
         ```
         ```
         Yi Sang: We were all falling into ruin all the same, and you were no different... I did not realize it then.
+        ยี่ซัง: พวกเราทั้งคู่ก็ต่างพังทลายไม่ต่างกัน และนายเองก็ไม่มีข้อยกเว้น... ตอนนั้น ฉันยังไม่เข้าใจ
         ```
 
         ---
 
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
+
         ```
-        Dongrang: ……
+        Dongrang: ......
+        ดงรัง: เห้อ *ถอนหายใจ* 
         ```
         ```
         Dongrang: ...I wonder, do you think the cow is peacefully grazing grass somewhere right now?
+        ดงรัง: ...ฉันสงสัยจัง นายคิดว่าเจ้าวัว จะกำลังเล็มหญ้าอย่างมีความสุขหรือเปล่า? 
         ```
 
         ---
 
+        <img src="../images/Outis.png" alt="Outis" width="100" style="display: block; margin: 0 auto;"> 
+
         ```
         Outis: I'm sure of it. He'll be waiting for you, even if you won't go back.
+        เอาทิส: <*ถีงนี้,พักกินข้าวเย็น+อาบน้ำ>
         ```
 
         ---

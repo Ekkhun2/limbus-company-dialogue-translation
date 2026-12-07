@@ -17459,6 +17459,537 @@
         ```
 
     ---
+
+    * **Episode: 54 | ตอนที่ 54**
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
+        
+        ```
+        Dongrang: So it comes down to this. I'll probably die soon.
+        ดงรัง: จบแล้วสินะ อีกเดี๋ยว ฉันก็คงตายแล้ว
+        ```
+        ```
+        Dongrang: In such a peaceful place...
+        ดงรัง: ในสถานที่ ที่สงบถึงเพียงนี้...
+        ```
+        ```
+        Dongrang: ...What.
+        ดงรัง: ...เห่อ-ห่ะ *เสียงปวดใจในลำคอ* ทำไม
+        ```
+        ```
+        Dongrang: Ha, haha...
+        ดงรัง: ฮา หิ หือหือ หือหือ...
+        ```
+        ```
+        Dongrang: You're right, it doesn't recognize me.
+        ดงรัง: นายพูดถูกแล้ว มันจำฉันไม่ได้ 
+        ```
+        ```
+        Dongrang: I may be filled with husks right now, but I know...
+        ดงรัง: หือ *ถอนหายใจ* ฉันอาจเต็มไปด้วย เปลือกนอกอันความว่างเปล่าในตอนนี้ แต่ฉันรู้...
+        ```
+        ```
+        Dongrang: I'm almost there. Soon... I'll make my own technology to fill myself up.
+        ดงรัง: ว่าฉันใกล้แล้ว อีกเดี๋ยว... ฉันจะสร้างเทคโนโลยีของตัวเอง แล้วเติมเต็มตัวฉันขึ้นมา
+        ```
+        ```
+        Dongrang: I'll gather a team again... hire another secretary... There'll be a lot to do.
+        ดงรัง: ฉันจะรวมทีมอีกครั้ง... จ้างเลขาอีกคน... หิ-หือ มันจะมีอีกหลายอย่างต้องทำ 
+        ```
+        ```
+        Dongrang: So... I don't think I'll need you anymore.
+        ดงรัง: เพราะงั้น... *เสียงสับเนื้อบางอย่าง* ฉันไม่คิด ว่าฉันต้องการแกอีกต่อไปแล้ว <*ถีงนี้,พัก>
+        ```
+
+        ---
+
+        **Location: K Corp. Laboratory | แลปเคคอร์ป**
+
+        ---
+
+        ```
+        Alfonso: ...Dongrang? I wonder how long will you keep me waiting.
+        อัลฟอนโซ: 
+        ```
+
+        ---
+
+        ```
+        Dongrang: Ah, sorry for the delay. I was reminded of something I left in my hometown...
+        ```
+        ```
+        Dongrang: But I've realized that now is the time to be thinking about what I'll gain from now on instead of what I left behind.
+        ```
+
+        ---
+
+        ```
+        Alfonso: Anyone can have a moment of foolishness.
+        ```
+        ```
+        Alfonso: Right, so... You know about a way to generate an endless stream of tears, do you?
+        ```
+
+        ---
+
+        ```
+        Dongrang: To reach a certain quota, people are tortured... then cured using the tears... then tortured again...
+        ```
+        ```
+        Dongrang: It's such a waste to keep spending a portion of tears on that.
+        ```
+
+        ---
+
+        ```
+        Alfonso: True, so we're importing footage from a variety of Wings and Backstreets Syndicates as a substitute.
+        ```
+
+        ---
+
+        ```
+        Dongrang: They're asking higher and higher prices for the audiovisual feed, aren't they?
+        ```
+        ```
+        Dongrang: Other factions are starting to notice that we're in evident need of it, albeit faintly. Even if they don't know what exactly it's used for in K Corp.
+        ```
+
+        ---
+
+        ```
+        Deranged Employee: Hee... huhee... huhnh...
+        ```
+        ```
+        Deranged Employee: Could you please... break a finger now?
+        ```
+
+        ---
+
+        ```
+        Dongrang: See. Your subordinate tied to this chair seems to have lost it, too.
+        ```
+        ```
+        Dongrang: …….
+        ```
+
+        ---
+
+        ```
+        Dongrang, Who Denies All: I shouldn't close my eyes.
+        ```
+        ```
+        Dongrang, Who Denies All: Miss Carmen... I believe that's not exactly the case. The path hasn't ended, and I finally see clearly where I should go.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: Dongrang... after coming such a long way 'round... have you at last returned to this path?
+        ```
+
+        ---
+
+        ```
+        Dongrang, Who Denies All: When I look into the eye... I don't feel the sympathy I used to feel anymore.
+        ```
+        ```
+        Dongrang, Who Denies All: Instead... Do you see that? A pale imitation of the League's renowned glass window, made by leeching off it... It's now become the flag that raised the esteem of K Corp's Singularity high.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: ...Yes, I can see it well.
+        ```
+
+        ---
+
+        ```
+        Dongrang, Who Denies All: Brother Young-ji has left, Dongbaek has returned to the bed of flowers...
+        ```
+        ```
+        Dongrang, Who Denies All: All that's left is a parasitic mutation of Young-ji's glass...
+        ```
+        ```
+        Dongrang, Who Denies All: My shoddy copy of the glass, which didn't manage to be anything.
+        ```
+        ```
+        Dongrang, Who Denies All: What use is technology that can't change the world?
+        ```
+        ```
+        Dongrang, Who Denies All: So I want you to stop caring like I have. Let it cry for our agony and sorrow in our stead.
+        ```
+
+        ---
+
+        ```
+        Location:K Corp. Laboratory
+        ```
+
+
+        ---
+
+        ```
+        Yi Sang: Though I was certain that I had left.
+        ```
+        ```
+        Yi Sang: ...It would appear that I am still inside that white square.
+        ```
+        ```
+        Yi Sang: At this point, all things have been reduced to mere dots to me, utterly incapable of stimulation or inspiration.
+        ```
+        ```
+        Yi Sang: Will I follow this meaningless walk, wandering my whole life?
+        ```
+        ```
+        Yi Sang: We're only chickens whose wings are clipped perpetually...
+        ```
+
+        ---
+
+        ```
+        Sinclair: Mr. Yi Sang seems to be in a bad spot...
+        ```
+
+        ---
+
+        ```
+        Hong Lu: Dante.
+        ```
+        ```
+        Hong Lu: Even though I only delivered Young-ji's words with my tongue... it does give me a thought.
+        ```
+        ```
+        Hong Lu: Maybe, these letters that Yi Sang wrote... weren't just meant for the Yi Sang in the mirror alone.
+        ```
+        ```
+        Hong Lu: To all people he had ties with in the past, those he knows in the present, and those he might meet in the future.
+        ```
+
+        ---
+
+        ```
+        Dante: <You mean, including us...>
+        ```
+
+        ---
+
+        ```
+        Hong Lu: I'm thinking that he might have been calling for help all along.
+        ```
+
+        ---
+
+        ```
+        Dante: <Yi Sang...>
+        ```
+        ```
+        Dante: <What was on your mind just before you left N Corp?>
+        ```
+
+        ---
+
+        ```
+        Yi Sang: When I parted with Gubo...
+        ```
+        ```
+        Yi Sang: The stars lost their shine and let darkness fill the air, and I felt as though I were crippled.
+        ```
+        ```
+        Yi Sang: Yet...
+        ```
+        ```
+        Yi Sang: I thought that there may be a place that would allow me to live on, even if I had no wings and my legs limped.
+        ```
+        ```
+        Yi Sang: The thread of hope couldn't be thinner, but I held onto the faint possibility.
+        ```
+
+        ---
+
+        ```
+        Dongbaek: When we... or at least I saw your mirror, I thought I was seeing what we didn't have.
+        ```
+        ```
+        Dongbaek: That's why they seemed so far, and that's why I could only look.
+        ```
+        ```
+        Dongbaek: It's why I had to settle for this reality.
+        ```
+        ```
+        Dongbaek: Like how I dreamed of stars as I watched fireworks.
+        ```
+        ```
+        Dongbaek: But the mirror...
+        ```
+        ```
+        Dongbaek: What it shows are possibilities. So... do you see what I'm getting at? You don't have to envy the mirrored images.
+        ```
+        ```
+        Dongbaek: What you saw... were the possibilities you held.
+        ```
+        ```
+        Dongbaek: You've had them all along.
+        ```
+        ```
+        Dongbaek: The wings to make your possibility a reality.
+        ```
+        ```
+        Dongbaek: ...That's what I wanted to tell you.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: ……
+        ```
+
+        ---
+
+        ```
+        ???Yi Sang, the first Sinner. I have been waiting for you.: Yi Sang, the first Sinner. I have been waiting for you.
+        ```
+
+        ---
+
+        ```
+        ???If you join Limbus Company...: If you join Limbus Company...
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            ???I promise that we'll help you recover your torn and broken wings.: I promise that we'll help you recover your torn and broken wings.
+            ```
+
+        ---
+
+        ```
+        ???And...: And...
+        ```
+
+        ---
+
+        ```
+        Yi Sang: ……
+        ```
+
+        ---
+
+        ```
+        Sang Yi: Well?
+        ```
+
+        ---
+
+        ```
+        Yi Sang: I...
+        ```
+        ```
+        Yi Sang: I do not possess the talent to pick up shattered pieces.
+        ```
+        ```
+        Yi Sang: However, those sparkling eyes... they were not feigned.
+        ```
+
+        ---
+
+        ```
+        Sang Yi: Our tortuous path will circle around misery.
+        ```
+        ```
+        Sang Yi: What we thought were bonds will inevitably be lost, and precious things will shatter into shards that stab your soft heart.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: ...I am well aware.
+        ```
+        ```
+        Yi Sang: It is for that reason all things would have no more worth than futile ephemerality.
+        ```
+
+        ---
+
+        ```
+        Dante: <Yi Sang, why did you make the mirror?>
+        ```
+
+        ---
+
+        ```
+        Yi Sang: ……
+        ```
+        ```
+        Yi Sang: I...
+        ```
+        ```
+        Yi Sang: Never made technology to hold any value in them.
+        ```
+        ```
+        Yi Sang: I know well enough that I have no way to return to the past.
+        ```
+        ```
+        Yi Sang: Simply...
+        ```
+
+        ---
+
+        ```
+        Sang Yi: That mirror you're holding...
+        ```
+
+        ---
+
+        ```
+        Yi Sang: It's what I call Yeonsim.
+        ```
+
+        ---
+
+        ```
+        Sang Yi: Yeonsim, huh... (硏, to grind or study; 尋, to seek)
+        ```
+
+        ---
+
+        ```
+        Yi Sang: This is a product of grinding something... scraping even the mind to polish it.
+        ```
+
+        ---
+
+        ```
+        Sang Yi: I see. I suppose all versions of Yi Sang were dedicated to research.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: I thought that I had lost my wings, that I couldn't have them.
+        ```
+        ```
+        Yi Sang: I thought I had been clinging to research, pathetically stroking the joints where wings used to be...
+        ```
+        ```
+        Yi Sang: But I believe I now know the mirror's true name.
+        ```
+        ```
+        Yi Sang: Yeonsim. (連心, "to connect the heart")
+        ```
+        ```
+        Yi Sang: It's a bridge that joins hearts together.
+        ```
+        ```
+        Yi Sang: I made the mirror because I wished to continue living and flapping and fluttering.
+        ```
+        ```
+        Yi Sang: I wished to soar into the air once more, even if I fell afterward.
+        ```
+        ```
+        Yi Sang: One day, despair will arrive for certain... It's for that reason... life must go on... as far as it can.
+        ```
+        ```
+        Yi Sang: Whether or not I had wings... mattered not.
+        ```
+
+        ---
+
+        ```
+        Sang Yi: ……
+        ```
+        ```
+        Sang Yi: All Yi Sangs have outstanding talent. At the same time, all Yi Sangs are ignorant.
+        ```
+        ```
+        Sang Yi: All Yi Sangs can see wings, but only one Yi Sang can fly.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: If such is the case...
+        ```
+
+        ---
+
+        ```
+        Sang Yi: The Yi Sang in the mirror must be the opposite of the Yi Sang outside... but they're quite alike, too.
+        ```
+        ```
+        Sang Yi: I mean the wings you say you saw... those radiant and magnificent wings.
+        ```
+        ```
+        Sang Yi: They're my wings, and they're yours in the reflection.
+        ```
+        ```
+        Sang Yi: Why do I think that? ...It's obvious. The mirror is a reflection of the self.
+        ```
+        ```
+        Sang Yi: If you saw wings on me, then they were on you as well... They would obviously belong to you.
+        ```
+        ```
+        Sang Yi: Now, kick off the ground and flutter your wings.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: All I wished for...
+        ```
+        ```
+        Yi Sang: Just once more...
+        ```
+        ```
+        Yi Sang: I wished to fly.
+        ```
+
+        ---
+
+        ```
+        Dongrang: Yi... Sang...
+        ```
+
+        ---
+
+        ```
+        Yi Sang: …….
+        ```
+        ```
+        Yi Sang: I remember that spring day.
+        ```
+        ```
+        Yi Sang: Stars rose in our eyes.
+        ```
+        ```
+        Yi Sang: …….
+        ```
+
+        ---
+
+        ```
+        Dongrang: …….
+        ```
+        ```
+        Dongrang: They sparkled.
+        ```
+        ```
+        Dongrang: As brightly... as your wings.
+        ```
+        ```
+        Dongrang: I've... always yearned to...
+        ```
+        ```
+        Dongrang: Escape the shadows of the League...
+        ```
+        ```
+        Dongrang: In the end... it is that same shadow... that embraces me after everything.
+        ```
+    
+    ---
 ---
 
 ### เพิ่มเติม

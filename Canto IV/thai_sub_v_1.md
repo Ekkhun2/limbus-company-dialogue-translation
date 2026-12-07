@@ -17381,60 +17381,81 @@
         ```
         ```
         Dongrang, Who Denies All: Although they dazzle gloriously... they're empty inside. They're husks I couldn't have ever gotten if I weren't a member of the League.
-        ดงรัง ผู้ปฎิเสธทุกอย่าง: *เสียงแหวกหญ้า* ถึงแม้มันจะส่องประกายอย่างรุ่งโรจน์... แต่พวกมันกลับว่างเปล่าข้างใน <*ถีงนี้,ยังไม่เสร็จ>
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: *เสียงแหวกหญ้า* ถึงมันจะส่องประกายอย่างรุ่งโรจน์... แต่พวกมันกลับว่างเปล่าอยู่ภายใน เป็นเปลือกนอกที่ฉันคงไม่ได้มาถ้าไม่ได้เป็นหนึ่งในลีกออฟไนน์ตั้งแต่แรก
         ```
         ```
         Dongrang, Who Denies All: That's why I liked photographs. They... contain my image in all its honesty.
-        ดงรัง ผู้ปฎิเสธทุกอย่าง:
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: เพราะงั้นฉันถึงชอบภาพถ่าย เพราะมัน... เก็บรูปของฉันอย่างซื่อตรงที่สุด     
         ```
         ```
         Dongrang, Who Denies All: For however long, when I look up at the sky... I can't see a thing. It's like I'm under a giant shadow...
-        ดงรัง ผู้ปฎิเสธทุกอย่าง:
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: ไม่ว่าจะตอนไหนที่ฉันเงยไปมองฟ้า... ฉันไม่เห็นอะไรเลย มันอย่างกับว่าฉันอยู่ใต้เงาของยักษา... 
         ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Sinclair: Who is... Mr. Dongrang talking to...?
+        ซินแคร์: คุณดงรัง... เขากำลังพูดอะไรกับใครครับ...?
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dante: <This time... It doesn't seem to be me.>
+        ดันเต้: <รอบนี้... ดูเหมือนมันจะไม่ใช่ฉันนะ>
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Don Quixote: I... might know what is about to transpire.
+        ดอน กิโฆเต้: ข้า... รู้ว่าจะเกิดสิ่งใด 
         ```
         ```
         Don Quixote: That man is heading toward distortion...
+        ดอน กิโฆเต้: ชายคนนั้น กำลังจะที่เข้าสู่การบิดเบี้ยว... 
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Faust: Certainly, and the distortion... might not be the terminus, but rather a step in a process.
+        เฟาสท์: ใช่ และการบิดเบี้ยวนั้นเอง... ก็คงจะไม่ใช่สิ่งสุดท้าย แต่เป็นเพียงหนึ่งในขั้นตอน    
         ```
 
         ---
+
+        <img src="../images/Sincalir.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Sinclair: Then... I-Is there any way we can help...
+        ซินแคร์: ถ้าอย่างนั้น... ม-มันพอมีวิธี ที่ช่วยเขาไหมครับ...
         ```
 
         ---
 
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;"> 
+
         ```
         Faust: To stop him from going astray in this space where mental images take physical form.
+        เฟาสท์: ในการที่จะหยุดเขาจากการหลงทางในพื้นที่แห่งนี้ ที่รูปลักษณ์ทางจิตใจก่อตัวเป็นรูปร่างขึ้นมา
         ```
         ```
         Faust: As we do, he will naturally come to accept that what lies ahead is his path.
+        เฟาสท์: สิ่งเดียวที่เราทำได้ คือการให้เขายอมรับ ว่าสิ่งที่อยู่ตรงหน้าคือเส้นทางของเขา
         ```
         ```
         Faust: That is how we can help him.
+        เฟาสท์: นั่นคือทางเดียว ที่เราสามารถช่วยเขาได้
         ```
 
     ---

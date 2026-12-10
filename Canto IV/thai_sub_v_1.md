@@ -17542,92 +17542,132 @@
 
         ---
 
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
+
         ```
         Dongrang: To reach a certain quota, people are tortured... then cured using the tears... then tortured again...
+        ดงรัง: เพื่อทีจะให้ครบโคต้าผู้คนจึงต้องถูกทรมาณ... แล้วก็รักษา... แล้วก็ทรมาณอีกรอบ... 
         ```
         ```
         Dongrang: It's such a waste to keep spending a portion of tears on that.
+        ดงรัง: มันเป็นอะไรที่ สิ้นเปลืองอย่างยิ่งที่ยังคงใช้น้ำตาส่วนหนึ่งไปกับสิ่งนั้น
         ```
 
         ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Alfonso: True, so we're importing footage from a variety of Wings and Backstreets Syndicates as a substitute.
+        อัลฟอนโซ: ใช่เพราะงั้นพวกเราก็เลยนำเข้าภาพวิดิโอจากหลาย ๆ ที่ในวิงส์ แล้วก็ซินดิเคตในเบลคสตรีทเพื่อการนั้น
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: They're asking higher and higher prices for the audiovisual feed, aren't they?
+        ดงรัง: พวกเขาเอาแต่ขอราคา มากขึ้นมากขึ้นสำหรับสัญญาณภาพใช่ไหม?
         ```
         ```
         Dongrang: Other factions are starting to notice that we're in evident need of it, albeit faintly. Even if they don't know what exactly it's used for in K Corp.
+        ดงรัง: กลุ่มอื่นคงเริ่มจะรู้ตัวแล้วว่าเรา ต้องการมันอย่างชัดเจน แม้จะเป็นแค่เค้าลาง และไม่รู้แน่ชัดว่าเอาไปใช้เพื่ออะไร
         ```
 
         ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Deranged Employee: Hee... huhee... huhnh...
+        พนักงานสติหลุด: ฮี... เหอะเห่อะ... เหอะเหอะเหอะฮา... 
         ```
         ```
         Deranged Employee: Could you please... break a finger now?
+        พนักงานสติหลุด: ขอเถอะนะ... ช่วยหักนิ้วฉันทีสิ?
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: See. Your subordinate tied to this chair seems to have lost it, too.
+        ดงรัง: เห้อ *ถอนหายใจ* สหายของเธอ ที่ติดเก้าอี้นี้ ดูเหมือนจะเสียสติไปแล้วเหมือนกันนะ 
         ```
         ```
-        Dongrang: …….
+        Dongrang: ......
+        ดงรัง: ......
         ```
 
         ---
+
+        <img src="../images/Dongrang_EGO.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang, Who Denies All: I shouldn't close my eyes.
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: ฉันไม่ควรปิดตาฉัน
         ```
         ```
         Dongrang, Who Denies All: Miss Carmen... I believe that's not exactly the case. The path hasn't ended, and I finally see clearly where I should go.
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: คุณคาร์เมน... ผมเชื่อว่านี้ไม่ใช่จุดจบ ของเส้นทางนี้หรอกนะ และในที่สุดผมก็เห็นอย่างชัดเจนว่าต้องไปที่ไหน
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Yi Sang: Dongrang... after coming such a long way 'round... have you at last returned to this path?
+        ยี่ซัง: ดงรัง... ผ่านมาไกลขนาดนี้ แต่นายกลับเลือกเส้นทางนี้อีกหรอ... 
         ```
 
         ---
+
+        <img src="../images/Dongrang_EGO.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang, Who Denies All: When I look into the eye... I don't feel the sympathy I used to feel anymore.
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: ในตอนที่ฉัน มองเข้าไปในตาของมัน... ฉันไม่รู้สึกถึงความเห็นใจอีกต่อไปแล้ว
         ```
         ```
         Dongrang, Who Denies All: Instead... Do you see that? A pale imitation of the League's renowned glass window, made by leeching off it... It's now become the flag that raised the esteem of K Corp's Singularity high.
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: แต่กลับ... *เสียงเหยียบบางสิ่งจนแหลก* เห็นไหม? ของเลียนแบบราคาถูกที่ถูกสร้างขึ้นมาเพื่อแทนที่กระจกแก้วอันเลื่องชื่อของสมาพันธ์... และตอนนี้มันก็กลายเป็นสัญลักษณ์ของการเชิดชูซิงกูลาริตี้เคคอร์ปไว้สูงส่ง
         ```
 
         ---
+
+        <img src="../images/Dongrang_EGO.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Yi Sang: ...Yes, I can see it well.
+        ยี่ซัง: ...เห้อ *ถอนหายใจ* ใช่ ฉันก็เห็นมันเหมือนกัน
         ```
 
         ---
 
+        <img src="../images/Dongrang_EGO.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
+
         ```
         Dongrang, Who Denies All: Brother Young-ji has left, Dongbaek has returned to the bed of flowers...
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: <*ถีงนี้>
         ```
         ```
         Dongrang, Who Denies All: All that's left is a parasitic mutation of Young-ji's glass...
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: 
         ```
         ```
         Dongrang, Who Denies All: My shoddy copy of the glass, which didn't manage to be anything.
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: 
         ```
         ```
         Dongrang, Who Denies All: What use is technology that can't change the world?
+        ดงรัง ผู้ปฎเสธทุกอย่าง: 
         ```
         ```
         Dongrang, Who Denies All: So I want you to stop caring like I have. Let it cry for our agony and sorrow in our stead.
+        ดงรัง ผู้ปฎเสธทุกอย่าง: 
         ```
 
         ---

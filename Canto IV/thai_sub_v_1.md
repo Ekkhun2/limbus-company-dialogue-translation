@@ -17651,48 +17651,49 @@
 
         ```
         Dongrang, Who Denies All: Brother Young-ji has left, Dongbaek has returned to the bed of flowers...
-        ดงรัง ผู้ปฎิเสธทุกอย่าง: <*ถีงนี้>
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: พี่ยังจีออกไปแล้ว ดงแบ็กเองก็กลับไปที่เตียงดอกไม้...
         ```
         ```
         Dongrang, Who Denies All: All that's left is a parasitic mutation of Young-ji's glass...
-        ดงรัง ผู้ปฎิเสธทุกอย่าง: 
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: สิ่งเดียวที่เหลืออยู่ ก็คือแก้วของพี่ยี่ซังที่กลายพันธ์ปรสิตไปแล้ว
         ```
         ```
         Dongrang, Who Denies All: My shoddy copy of the glass, which didn't manage to be anything.
-        ดงรัง ผู้ปฎิเสธทุกอย่าง: 
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: แก้วเลียนแบบที่กระจอกของฉัน มันไร้ค่า
         ```
         ```
         Dongrang, Who Denies All: What use is technology that can't change the world?
-        ดงรัง ผู้ปฎเสธทุกอย่าง: 
+        ดงรัง ผู้ปฎเสธทุกอย่าง: เทคโนโลยีที่เปลี่ยนโลกไม่ได้มันจะไปมีประโยชน์อะไร?
         ```
         ```
         Dongrang, Who Denies All: So I want you to stop caring like I have. Let it cry for our agony and sorrow in our stead.
-        ดงรัง ผู้ปฎเสธทุกอย่าง: 
+        ดงรัง ผู้ปฎเสธทุกอย่าง: เพราะงั้นนายช่วยเลิกห่วงฉัน ให้มันร้องไห้ให้กับความโศกาและเกรี้ยวโกรธของพวกเราซะ
         ```
 
         ---
 
-        ```
-        Location:K Corp. Laboratory
-        ```
-
+        **Location: K Corp. Laboratory | แลปเคคอร์ป**
 
         ---
 
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
         ```
-        Yi Sang: Though I was certain that I had left.
-        ```
-        ```
-        Yi Sang: ...It would appear that I am still inside that white square.
-        ```
-        ```
-        Yi Sang: At this point, all things have been reduced to mere dots to me, utterly incapable of stimulation or inspiration.
+        Though I was certain that I had left.
+        ถึงมันจะชัดเจน ว่าฉันออกจากที่นั่นมาแล้ว
         ```
         ```
-        Yi Sang: Will I follow this meaningless walk, wandering my whole life?
+        ...It would appear that I am still inside that white square.
+        ...แต่มันกลับเหมือนว่าฉัน ยังคงถูกขังอยู่ข้างในกรงจัตุรัสสีขาวนั่น <*ถีงนี้>
         ```
         ```
-        Yi Sang: We're only chickens whose wings are clipped perpetually...
+        At this point, all things have been reduced to mere dots to me, utterly incapable of stimulation or inspiration.
+        ```
+        ```
+        Will I follow this meaningless walk, wandering my whole life?
+        ```
+        ```
+        We're only chickens whose wings are clipped perpetually...
         ```
 
         ---

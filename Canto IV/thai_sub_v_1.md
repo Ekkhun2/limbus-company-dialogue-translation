@@ -17498,7 +17498,7 @@
         ```
         ```
         Dongrang: So... I don't think I'll need you anymore.
-        ดงรัง: เพราะงั้น... *เสียงสับเนื้อบางอย่าง* ฉันไม่คิด ว่าฉันต้องการแกอีกต่อไปแล้ว <*ถีงนี้,พัก>
+        ดงรัง: เพราะงั้น... *เสียงสับเนื้อบางอย่าง* ฉันไม่คิด ว่าฉันต้องการแกอีกต่อไปแล้ว
         ```
 
         ---
@@ -17507,27 +17507,37 @@
 
         ---
 
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;"> 
+
         ```
         Alfonso: ...Dongrang? I wonder how long will you keep me waiting.
-        อัลฟอนโซ: 
+        อัลฟอนโซ: ...เห้อ *ถอนหายใจ* ดงรัง? ทำไมถึงให้ฉันรอนานนักล่ะ
         ```
 
         ---
+
+        <img src="../images/Dongrang.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dongrang: Ah, sorry for the delay. I was reminded of something I left in my hometown...
+        ดงรัง: อ้า โทษที พอดีฉันพึ่งจำได้ว่าลืมอะไรไว้ที่บ้านเกิดน่ะ... 
         ```
         ```
         Dongrang: But I've realized that now is the time to be thinking about what I'll gain from now on instead of what I left behind.
+        ดงรัง: แต่ตอนนี้ ฉันรู้ตัวแล้ว ว่านี้คือเวลาที่ต้องคิด ถึงสิ่งที่ฉันจะได้ แทนที่จะอะไรที่ถูกทิ้งเอาไว้
         ```
 
         ---
 
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;"> 
+
         ```
         Alfonso: Anyone can have a moment of foolishness.
+        อัลฟอนโซ: ทุกคนก็ต่างมีช่วงเวลาที่โง่เขลากันทั้งนั้น
         ```
         ```
         Alfonso: Right, so... You know about a way to generate an endless stream of tears, do you?
+        อัลฟอนโซ: เพราะงั้นแล้ว... นายรู้วิธีการที่จะสร้างสายธารน้ำตาไร้สุดสิ้นแล้วใชไหม?
         ```
 
         ---

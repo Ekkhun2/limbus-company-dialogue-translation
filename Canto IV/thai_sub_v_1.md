@@ -17652,26 +17652,32 @@
         ```
         Dongrang, Who Denies All: Brother Young-ji has left, Dongbaek has returned to the bed of flowers...
         ดงรัง ผู้ปฎิเสธทุกอย่าง: พี่ยังจีออกไปแล้ว ดงแบ็กเองก็กลับไปที่เตียงดอกไม้...
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: พี่ยังจีออกไปแล้ว ดงแบ็กเองก็กลับไปที่เตียงดอกไม้...
         ```
         ```
         Dongrang, Who Denies All: All that's left is a parasitic mutation of Young-ji's glass...
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: สิ่งเดียวที่เหลืออยู่ ก็คือแก้วของพี่ยี่ซังที่กลายพันธ์ปรสิตไปแล้ว
         ดงรัง ผู้ปฎิเสธทุกอย่าง: สิ่งเดียวที่เหลืออยู่ ก็คือแก้วของพี่ยี่ซังที่กลายพันธ์ปรสิตไปแล้ว
         ```
         ```
         Dongrang, Who Denies All: My shoddy copy of the glass, which didn't manage to be anything.
         ดงรัง ผู้ปฎิเสธทุกอย่าง: แก้วเลียนแบบที่กระจอกของฉัน มันไร้ค่า
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: แก้วเลียนแบบที่กระจอกของฉัน มันไร้ค่า
         ```
         ```
         Dongrang, Who Denies All: What use is technology that can't change the world?
+        ดงรัง ผู้ปฎเสธทุกอย่าง: เทคโนโลยีที่เปลี่ยนโลกไม่ได้มันจะไปมีประโยชน์อะไร?
         ดงรัง ผู้ปฎเสธทุกอย่าง: เทคโนโลยีที่เปลี่ยนโลกไม่ได้มันจะไปมีประโยชน์อะไร?
         ```
         ```
         Dongrang, Who Denies All: So I want you to stop caring like I have. Let it cry for our agony and sorrow in our stead.
         ดงรัง ผู้ปฎเสธทุกอย่าง: เพราะงั้นนายช่วยเลิกห่วงฉัน ให้มันร้องไห้ให้กับความโศกาและเกรี้ยวโกรธของพวกเราซะ
+        ดงรัง ผู้ปฎเสธทุกอย่าง: เพราะงั้นนายช่วยเลิกห่วงฉัน ให้มันร้องไห้ให้กับความโศกาและเกรี้ยวโกรธของพวกเราซะ
         ```
 
         ---
 
+        **Location: K Corp. Laboratory | แลปเคคอร์ป**
         **Location: K Corp. Laboratory | แลปเคคอร์ป**
 
         ---

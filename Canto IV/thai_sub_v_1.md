@@ -17651,109 +17651,143 @@
 
         ```
         Dongrang, Who Denies All: Brother Young-ji has left, Dongbaek has returned to the bed of flowers...
-        ดงรัง ผู้ปฎิเสธทุกอย่าง: <*ถีงนี้>
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: พี่ยังจีออกไปแล้ว ดงแบ็กเองก็กลับไปที่เตียงดอกไม้...
         ```
         ```
         Dongrang, Who Denies All: All that's left is a parasitic mutation of Young-ji's glass...
-        ดงรัง ผู้ปฎิเสธทุกอย่าง: 
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: สิ่งเดียวที่เหลืออยู่ ก็คือแก้วของพี่ยี่ซังที่กลายพันธ์ปรสิตไปแล้ว
         ```
         ```
         Dongrang, Who Denies All: My shoddy copy of the glass, which didn't manage to be anything.
-        ดงรัง ผู้ปฎิเสธทุกอย่าง: 
+        ดงรัง ผู้ปฎิเสธทุกอย่าง: แก้วเลียนแบบที่กระจอกของฉัน มันไร้ค่า
         ```
         ```
         Dongrang, Who Denies All: What use is technology that can't change the world?
-        ดงรัง ผู้ปฎเสธทุกอย่าง: 
+        ดงรัง ผู้ปฎเสธทุกอย่าง: เทคโนโลยีที่เปลี่ยนโลกไม่ได้มันจะไปมีประโยชน์อะไร?
         ```
         ```
         Dongrang, Who Denies All: So I want you to stop caring like I have. Let it cry for our agony and sorrow in our stead.
-        ดงรัง ผู้ปฎเสธทุกอย่าง: 
+        ดงรัง ผู้ปฎเสธทุกอย่าง: เพราะงั้นนายช่วยเลิกห่วงฉัน ให้มันร้องไห้ให้กับความโศกาและเกรี้ยวโกรธของพวกเราซะ
         ```
 
         ---
 
-        ```
-        Location:K Corp. Laboratory
-        ```
-
+        **Location: K Corp. Laboratory | แลปเคคอร์ป**
 
         ---
 
-        ```
-        Yi Sang: Though I was certain that I had left.
-        ```
-        ```
-        Yi Sang: ...It would appear that I am still inside that white square.
-        ```
-        ```
-        Yi Sang: At this point, all things have been reduced to mere dots to me, utterly incapable of stimulation or inspiration.
-        ```
-        ```
-        Yi Sang: Will I follow this meaningless walk, wandering my whole life?
-        ```
-        ```
-        Yi Sang: We're only chickens whose wings are clipped perpetually...
-        ```
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;"> 
+
+        * เสียงในหัว
+
+            ```
+            Though I was certain that I had left.
+            ถึงมันจะชัดเจน ว่าฉันออกจากที่นั่นมาแล้ว
+            ```
+            ```
+            ...It would appear that I am still inside that white square.
+            ...แต่มันกลับเหมือนว่าฉัน ยังคงถูกขังอยู่ข้างในกรงจัตุรัสสีขาวนั่น
+            ```
+            ```
+            At this point, all things have been reduced to mere dots to me, utterly incapable of stimulation or inspiration.
+            ในตอนนี้ ทุกอย่างถูกลดทอนจนเป็นเพียงจุดเล็ก ๆ สำหรับฉัน ไม่อาจที่จะกระตุ้นหรือสร้างแรงบรรดาลใจ 
+            ```
+            ```
+            Will I follow this meaningless walk, wandering my whole life?
+            ฉันต้องตามเส้นทางที่ไร้ความหมายนี้ ไปตลอดทั้งชีวิตที่เหลือของฉันเลยใช่ไหม?
+            ```
+            ```
+            We're only chickens whose wings are clipped perpetually...
+            เราเป็นได้แค่ไก่ ที่ปีกของมันถูกตัดออกไป ตั้งแต่ที่เราลืมตา...
+            ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Sinclair: Mr. Yi Sang seems to be in a bad spot...
+        ซินแคร์: คุณยี่ซังเขา ดูไม่ดีเลยนะครับ...
         ```
 
         ---
+
+        <img src="../images/HongLu.png" alt="HongLu" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Hong Lu: Dante.
+        ดันเต้: ดันเต้ขอรับ
         ```
         ```
         Hong Lu: Even though I only delivered Young-ji's words with my tongue... it does give me a thought.
+        ดันเต้: ถึงแม้ข้าจะพูดออกไป ด้วยคำพูดของยังยีด้วยปากของข้า... แต่มันก็ทำให้ข้าคิดได้
         ```
         ```
         Hong Lu: Maybe, these letters that Yi Sang wrote... weren't just meant for the Yi Sang in the mirror alone.
+        ดันเต้: บางทีจดหมายพวกนี้ที่ยี่ซังเขียน... อาจจะไม่ใช่เพื่อตัวยี่ซังที่อยู่ในกระจกเพียงคนเดียว
         ```
         ```
         Hong Lu: To all people he had ties with in the past, those he knows in the present, and those he might meet in the future.
+        ดันเต้: แต่สำหรับทุกคน ที่เขาเคยผูกพัน ผู้คนที่เขารู้จัก และผู้คนที่เขาจะได้พบในอนาคต
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dante: <You mean, including us...>
+        ดันเต้: <นายหมายความว่า พวกเราด้วยงั้นหรอ...>
         ```
 
         ---
+
+        <img src="../images/HongLu.png" alt="HongLu" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Hong Lu: I'm thinking that he might have been calling for help all along.
+        ฮงหลู่: ข้าคิดว่า เขาคงจะร้องขอความช่วยเหลือ มาตั้งนานแล้ว
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;"> 
 
         ```
         Dante: <Yi Sang...>
+        ดันเต้: <ยี่ซัง...>
         ```
         ```
         Dante: <What was on your mind just before you left N Corp?>
+        ดันเต้: <นายคิดอะไรอยู่ตอนที่ออกจากเอ็นคอร์ป?>
         ```
 
         ---
 
-        ```
-        Yi Sang: When I parted with Gubo...
-        ```
-        ```
-        Yi Sang: The stars lost their shine and let darkness fill the air, and I felt as though I were crippled.
-        ```
-        ```
-        Yi Sang: Yet...
-        ```
-        ```
-        Yi Sang: I thought that there may be a place that would allow me to live on, even if I had no wings and my legs limped.
-        ```
-        ```
-        Yi Sang: The thread of hope couldn't be thinner, but I held onto the faint possibility.
-        ```
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
+        * เสียงในหัว 
+
+            ```
+            When I parted with Gubo...
+            ตอนที่ฉันแยกทางกับกุโบะ... 
+            ```
+            ```
+            The stars lost their shine and let darkness fill the air, and I felt as though I were crippled.
+            ดวงดาวสูญเสียความสว่างของมัน และปล่อยให้ความมืดเข้าครอบงำ และตอนนั้นเองฉันก็รู้สึกเหมือนกับว่าฉันเป็นอัมพาท 
+            ```
+            ```
+            Yet...
+            แต่ถึงอย่างนั้น... 
+            ```
+            ```
+            I thought that there may be a place that would allow me to live on, even if I had no wings and my legs limped.
+            ฉันกลับคิดว่า มันอาจจะมีสถานที่ที่ฉ้ันสามารถใช้ชีวิต ถึงแม้จะไม่มีปีก หรือข้อขาที่ใช้ก้าวไปข้างหน้าอีกต่อไป
+            ```
+            ```
+            The thread of hope couldn't be thinner, but I held onto the faint possibility.
+            เส้นด้ายแห่งความหวัง ไม่อาจบางได้กว่านี้ แต่ฉันก็ยังคงเชื่อมั่น <*ถึงนี้*>
+            ```
 
         ---
 

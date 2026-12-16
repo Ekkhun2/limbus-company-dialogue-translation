@@ -17791,41 +17791,54 @@
 
         ---
 
+        <img src="../images/Dongback_past.png" alt="Dongbaek" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Dongbaek: When we... or at least I saw your mirror, I thought I was seeing what we didn't have.
+        ดงแบ็ก: 
         ```
         ```
         Dongbaek: That's why they seemed so far, and that's why I could only look.
+        ดงแบ็ก: 
         ```
         ```
         Dongbaek: It's why I had to settle for this reality.
+        ดงแบ็ก:
         ```
         ```
         Dongbaek: Like how I dreamed of stars as I watched fireworks.
+        ดงแบ็ก:
         ```
         ```
         Dongbaek: But the mirror...
+        ดงแบ็ก:
         ```
         ```
         Dongbaek: What it shows are possibilities. So... do you see what I'm getting at? You don't have to envy the mirrored images.
+        ดงแบ็ก:
         ```
         ```
         Dongbaek: What you saw... were the possibilities you held.
+        ดงแบ็ก:
         ```
         ```
         Dongbaek: You've had them all along.
+        ดงแบ็ก:
         ```
         ```
         Dongbaek: The wings to make your possibility a reality.
+        ดงแบ็ก:
         ```
         ```
         Dongbaek: ...That's what I wanted to tell you.
+        ดงแบ็ก:
         ```
 
         ---
 
         ```
         Yi Sang: ……
+        ยี่ซัง: 
         ```
 
         ---

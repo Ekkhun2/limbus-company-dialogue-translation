@@ -12,7 +12,7 @@
 
             ```
             The bus wasn’t all that lively.
-            บัสไร้ชีวิตชีวา
+            บัสที่ไร้ชีวิตชีวา
             ```
             ```
             I could hear Rodya’s occasional quips, or Heathcliff starting pointless quarrels with someone—probably Don Quixote or Sinclair.
@@ -634,7 +634,7 @@
 
         ---
 
-        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: Open the envelopes I gave out to confirm the role you’ve been assigned.

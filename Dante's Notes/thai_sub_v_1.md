@@ -31,7 +31,7 @@
 
         ---
 
-        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;"
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: There are a few things left to check. As the engine is treated harshly during operation, it needs to be well-maintained while at rest.
@@ -1231,9 +1231,14 @@
         ```
         Ryoshu: The corridor, you I.F.
         ```
-        ```
-        Ryōshū muttered with a cigarette in her mouth, walking past us both. She must’ve left her room while we were out on our rescue mission.
-        ```
+
+        ---
+
+        * เสียงในหัว
+        
+            ```
+            Ryōshū muttered with a cigarette in her mouth, walking past us both. She must’ve left her room while we were out on our rescue mission.
+            ```
 
         ---
 

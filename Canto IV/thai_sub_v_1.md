@@ -17792,7 +17792,7 @@
             ```
             ```
             The thread of hope couldn't be thinner, but I held onto the faint possibility.
-            เส้นด้ายแห่งความหวัง ไม่อาจบางได้กว่านี้ แต่ฉันก็ยังคงเชื่อมั่น <*ถึงนี้*>
+            เส้นด้ายแห่งความหวัง ไม่อาจบางได้กว่านี้ แต่ฉันก็ยังคงเชื่อมั่น
             ```
 
         ---
@@ -17801,124 +17801,143 @@
 
         ```
         Dongbaek: When we... or at least I saw your mirror, I thought I was seeing what we didn't have.
-        ดงแบ็ก: 
+        ดงแบ็ก: ในตอนที่เรา... หรือแค่ฉันที่เห็นมัน ฉันนึกว่าฉันได้จ้องมอง บางสิ่งที่พวกเราไม่เคยเห็นมาก่อน
         ```
         ```
         Dongbaek: That's why they seemed so far, and that's why I could only look.
-        ดงแบ็ก: 
+        ดงแบ็ก: เพราะงั้นพวกมันถึงดูไกลมาก และฉันก็ทำได้แต่จ้องมอง
         ```
         ```
         Dongbaek: It's why I had to settle for this reality.
-        ดงแบ็ก:
+        ดงแบ็ก: มันเป็นสาเหตุ ที่ฉันต้องยอมรับความจริงให้ได้
         ```
         ```
         Dongbaek: Like how I dreamed of stars as I watched fireworks.
-        ดงแบ็ก:
+        ดงแบ็ก: เหมือนกับการที่ฉัน ฝันถึงดวงดาวในตอนที่ดูผลุ พุ่งขึ้นไปในอากาศ
         ```
         ```
         Dongbaek: But the mirror...
-        ดงแบ็ก:
+        ดงแบ็ก: แต่กระจกบานนี้...
         ```
         ```
         Dongbaek: What it shows are possibilities. So... do you see what I'm getting at? You don't have to envy the mirrored images.
-        ดงแบ็ก:
+        ดงแบ็ก: ถ้าสิ่งที่มันแสดงออกมาคือความเป็นไปได้... นายเข้าใจไหม ว่ามันหมายความว่า? นายไม่จำเป็นต้องอิจฉาภาพสะท้อนในกระจก
         ```
         ```
         Dongbaek: What you saw... were the possibilities you held.
-        ดงแบ็ก:
+        ดงแบ็ก: สิ่งที่นายเห็นด้วยตา... ก็คือความเป็นได้ที่นายถือไว้
         ```
         ```
         Dongbaek: You've had them all along.
-        ดงแบ็ก:
+        ดงแบ็ก: นายมีมันกับนายมาตั้งแต่แรกแล้ว
         ```
         ```
         Dongbaek: The wings to make your possibility a reality.
-        ดงแบ็ก:
+        ดงแบ็ก: ปีกที่จะ ทำให้ความเป็นได้ของนายกลายเป็นจริง
         ```
         ```
         Dongbaek: ...That's what I wanted to tell you.
-        ดงแบ็ก:
+        ดงแบ็ก: ...ฮึกฮือ *ส่งเสียงปลื้มปิติ?* นั่นแหละคือสิ่งที่ฉันอยากจะบอก
         ```
 
         ---
 
-        ```
-        Yi Sang: ……
-        ยี่ซัง: 
-        ```
-
-        ---
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        ???Yi Sang, the first Sinner. I have been waiting for you.: Yi Sang, the first Sinner. I have been waiting for you.
+        Yi Sang: .....
+        ยี่ซัง: เห่อ *ส่งเสียงสักอย่าง*
         ```
 
         ---
 
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        ???If you join Limbus Company...: If you join Limbus Company...
+        ???: Yi Sang, the first Sinner. I have been waiting for you.
+        ผู้หญิงปริศนา: สมาชิกคนบาปคนแรก ยี่ซัง ฉันรอคอยคุณมาโดยตลอด
+        ```
+        ```
+        ???: If you join Limbus Company...
+        ผู้หญิงปริศนา: ถ้าคุณเข้าร่วมกับลิมบัสคอมเพนี... 
+        ```
+        ```
+        ???: I promise that we'll help you recover your torn and broken wings.
+        ผู้หญิงปริศนา: ฉันสัญญาว่าเรา จะช่วยฟื้นฟูปีกที่ขาดวิ้น และพังของคุณเอง
+        ```
+        ```
+        ???: And...
+        ผู้หญิงปริศนา: แล้วก็...
+        ```
+
+        ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Yi Sang: ......
+        ยี่ซํง: อืม...
         ```
 
         ---
 
-        * เสียงในหัว
-
-            ```
-            ???I promise that we'll help you recover your torn and broken wings.: I promise that we'll help you recover your torn and broken wings.
-            ```
-
-        ---
-
-        ```
-        ???And...: And...
-        ```
-
-        ---
-
-        ```
-        Yi Sang: ……
-        ```
-
-        ---
+        <img src="../images/NoneExtra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sang Yi: Well?
+        ซังยี่: เอาไง?
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: I...
+        ยี่ซัง: ฉันน่ะ...
         ```
         ```
         Yi Sang: I do not possess the talent to pick up shattered pieces.
+        ยี่ซัง: ไม่มีความความสามารถที่จะหยิบเศษที่กระจายออกไปได้
         ```
         ```
         Yi Sang: However, those sparkling eyes... they were not feigned.
+        ยี่ซัง: แต่ถึงอย่างนั้น ดวงตาที่ระยิบระยับพวกนั้น... กลับไม่แสแสร้งเลยสักนิด
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="None_Extra" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sang Yi: Our tortuous path will circle around misery.
+        ซังยี่: เส้นทางอันคดเคี้ยวของพวกเราจะวนรอบความโศกเศร้า
         ```
         ```
         Sang Yi: What we thought were bonds will inevitably be lost, and precious things will shatter into shards that stab your soft heart.
+        ซังยี่: <*ถีงนี้>
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: ...I am well aware.
+        ยี่ซัง: 
         ```
         ```
         Yi Sang: It is for that reason all things would have no more worth than futile ephemerality.
+        ซังยี่: 
         ```
 
         ---
 
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Dante: <Yi Sang, why did you make the mirror?>
+        ดันเต้: ฒฬ
         ```
 
         ---

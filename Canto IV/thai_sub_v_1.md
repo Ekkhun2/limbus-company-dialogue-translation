@@ -14097,7 +14097,7 @@
         ```
         ```
         Sang Yi: And that mirror you're holding...
-        ซังยี่: แล้วกระจกที่เจ้าถืออยู่...
+        ซังยี่: แล้วกระจกที่นายถือนั่น...
         ```
 
         ---
@@ -17915,7 +17915,7 @@
         ```
         ```
         Sang Yi: What we thought were bonds will inevitably be lost, and precious things will shatter into shards that stab your soft heart.
-        ซังยี่: <*ถีงนี้>
+        ซังยี่: สิ่งที่เราคิดคือสายสัมพันธ์ ที่ขาดวิ้นอย่างไม่อาจหวนคืนได้ และสิ่งอย่างที่พังทลายลงจนไม่เหลือชิ้นดี คอยแทงใจดวงน้อย ๆ . ที่แสนเปราะบางของนาย
         ```
 
         ---
@@ -17924,11 +17924,11 @@
 
         ```
         Yi Sang: ...I am well aware.
-        ยี่ซัง: 
+        ยี่ซัง: ...ฉันรู้อยู่แล้ว
         ```
         ```
         Yi Sang: It is for that reason all things would have no more worth than futile ephemerality.
-        ซังยี่: 
+        ซังยี่: ไม่อย่างงั้นทุกอย่าง ก็คงไร้ค่าไม่ต่างอะไรกับความชั่วคราวที่เปล่าประโยชน์
         ```
 
         ---
@@ -17937,97 +17937,135 @@
 
         ```
         Dante: <Yi Sang, why did you make the mirror?>
-        ดันเต้: ฒฬ
+        ดันเต้: <ยี่ซัง ทำไมนายถึงกระจกขึ้นมาหรอ?>
         ```
 
         ---
 
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Yi Sang: ……
+        Yi Sang: ......
+        ยี่ซัง: อึก...
         ```
         ```
         Yi Sang: I...
+        ยี่ซัง: ฉัน...
         ```
         ```
         Yi Sang: Never made technology to hold any value in them.
+        ยี่ซัง: ไม่เคยสร้างเทคโนโลยีเพื่อให้มันมีค่าอะไรทั้งนั้น
         ```
         ```
         Yi Sang: I know well enough that I have no way to return to the past.
+        ยี่ซัง: ฉันรู้ดีว่ามันไม่มีทางที่ฉันจะหวนคืนกลับไปในอดีต
         ```
         ```
         Yi Sang: Simply...
+        ยี่ซัง: เพราะงั้น...
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sang Yi: That mirror you're holding...
+        ซังยี่: แล้วกระจกที่นายกำลังถือนั่น...
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: It's what I call Yeonsim.
+        ยี่ซัง: ผมเรียกว่ายอนซิม
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sang Yi: Yeonsim, huh... (硏, to grind or study; 尋, to seek)
+        ซังยี่: ยอนซิมสินะ... (ยอน ที่แปลว่าขวนขวายหรือเรียนรู้ กับ ซิม ที่แปลว่าเสาะหา)
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: This is a product of grinding something... scraping even the mind to polish it.
+        ยี่ซัง: นี้เป็นผลลัพธ์ ของการขวนขวายบางสิ่ง... ทำทุกอย่างเพื่อให้ได้มันมา แม้จะต้องสละความคิดเดิม ๆ
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sang Yi: I see. I suppose all versions of Yi Sang were dedicated to research.
+        ซังยี่: อื้ม อย่างนี่นี้เอง แปลว่าทุกเวอร์ชันของยีซัง เหมือนจะบ้าการวิจัยกันหมดเลยสินะ  
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: I thought that I had lost my wings, that I couldn't have them.
+        ยี่ซัง: ฉันคิดว่า เพราะฉันสูญเสียปีกของตัวเองไป เลยทำให้ฉันมีมันไม่ได้
         ```
         ```
         Yi Sang: I thought I had been clinging to research, pathetically stroking the joints where wings used to be...
+        ยี่ซัง: ฉันคิดว่าฉัน-เคยหลงไหลในการวิจัย เอาแต่ลูบไล้ข้อต่อทีเคยมีปีกอย่างน่าสมเพซ... 
         ```
         ```
         Yi Sang: But I believe I now know the mirror's true name.
+        ยี่ซัง: แต่ฉันเชื่อ-ว่าฉันรู้แล้วว่าชื่อที่แท้จริง ของกระจก 
         ```
         ```
         Yi Sang: Yeonsim. (連心, "to connect the heart")
+        ยี่ซัง: ยอนซิม (คือ "เชื่อมใจให้ถึงกัน")
         ```
         ```
         Yi Sang: It's a bridge that joins hearts together.
+        ยี่ซัง: มันคือสะพาน ที่เชื่อมต่อหัวใจของเราไว้ด้วยกัน
         ```
         ```
         Yi Sang: I made the mirror because I wished to continue living and flapping and fluttering.
+        ยี่ซัง: ฉันสร้างกระจกขึ้นมาเพราะ ฉันอยากที่จะใช้ชีวิตต่อไปเพื่อโบกสะบัดและกระพือปีก 
         ```
         ```
         Yi Sang: I wished to soar into the air once more, even if I fell afterward.
+        ยี่ซัง: ฉันอยากที่จะลอยไปในอากาศ อีกครั้งหนึ่ง ถึงแม้ฉันต้องล่วงหล่นมาทีหลัง
         ```
         ```
         Yi Sang: One day, despair will arrive for certain... It's for that reason... life must go on... as far as it can.
+        ยี่ซัง: สักวันหนึ่งยังไง ความสิ้นหวังก็ต้องมาถึงแน่... แต่เพราะเป็นอย่างนั้น... ชีวิตถึงต้องไปต่อ... ให้ไกลที่สุด   
         ```
         ```
         Yi Sang: Whether or not I had wings... mattered not.
+        ยี่ซัง: ไม่ว่าฉันจะมีปีก หรือไม่ก็ตามที... มันก็ไม่สำคัญเลยสักนิด 
         ```
 
         ---
 
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Sang Yi: ……
+        Sang Yi: ......
+        ซังยี่: <*ถีงนี้>
         ```
         ```
         Sang Yi: All Yi Sangs have outstanding talent. At the same time, all Yi Sangs are ignorant.
+        ซังยี่: 
         ```
         ```
         Sang Yi: All Yi Sangs can see wings, but only one Yi Sang can fly.
+        ซังยี่: 
         ```
 
         ---

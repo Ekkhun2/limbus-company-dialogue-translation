@@ -17678,7 +17678,6 @@
         ---
 
         **Location: K Corp. Laboratory | แลปเคคอร์ป**
-        **Location: K Corp. Laboratory | แลปเคคอร์ป**
 
         ---
 
@@ -18057,96 +18056,132 @@
 
         ```
         Sang Yi: ......
-        ซังยี่: <*ถีงนี้>
+        ซังยี่: หืม-หือ... *ถอนหายใจด้วยความโล่งอก*
         ```
         ```
         Sang Yi: All Yi Sangs have outstanding talent. At the same time, all Yi Sangs are ignorant.
-        ซังยี่: 
+        ซังยี่: ยี่ซังทุกคน ต่างก็มีความสามารถที่โดดเด่น แต่ในขณะเดียวกัน ก็กลับบื้อเหมือนกันหมด
         ```
         ```
         Sang Yi: All Yi Sangs can see wings, but only one Yi Sang can fly.
-        ซังยี่: 
+        ซังยี่: ไม่ว่ายี่ซังคนไหนก็มองเห็นปีกได้ แต่มีเพียงคนเดียวที่จะโบยบิน
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: If such is the case...
+        ยี่ซัง: ถ้าเป็นแบบนั้น... 
         ```
 
         ---
+
+        <img src="../images/None_Extra.png" alt="SangYi" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sang Yi: The Yi Sang in the mirror must be the opposite of the Yi Sang outside... but they're quite alike, too.
+        ซังยี่: ยี่ซังในกระจกต้องเป็นภาพสะท้อนของยี่ซังที่อยู่ข้างนอก... แต่พวกเขาก็คล้ายกัน
         ```
         ```
         Sang Yi: I mean the wings you say you saw... those radiant and magnificent wings.
+        ซังยี่: ฉันหมายถึงปีกที่นายเห็น... ปีกที่ส่องประกายและงดงาม-คู่นั่น  
         ```
         ```
         Sang Yi: They're my wings, and they're yours in the reflection.
+        ซังยี่: มันคือปีกของฉัน และเป็นปีกของนายในภาพสะท้อน
         ```
         ```
         Sang Yi: Why do I think that? ...It's obvious. The mirror is a reflection of the self.
+        ซังยี่: ทำไม ฉันถึงคิดแบบนั้นหรอ? ...มันก็ชัดอยู่แล้วนี้ ก็กระจกเป็นภาพสะท้อนของตัวนาย
         ```
         ```
         Sang Yi: If you saw wings on me, then they were on you as well... They would obviously belong to you.
+        ซังยี่: และถ้านายเห็นปีกบนตัวฉัน นั่นก็หมายความว่านายก็มีมันอยู่... ยังไงมันก็ต้อง-เป็นของนาย 
         ```
         ```
         Sang Yi: Now, kick off the ground and flutter your wings.
+        ซังยี่: ทีนี้ ก็ถีบตัวจากพื้น และกระพือปีกของนาย
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: All I wished for...
+        ยี่ซัง: สิ่งเดียวที่ฉันหวัง...
         ```
         ```
         Yi Sang: Just once more...
+        ยี่ซัง:  แค่อีกครั้งเดียว...
         ```
         ```
         Yi Sang: I wished to fly.
+        ยี่ซัง: ขอให้ฉันได้โบยบิน
         ```
 
         ---
+
+        <img src="../images/Dongrang_EGO.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dongrang: Yi... Sang...
+        ยี่ซัง: ยี่... ซัง...
         ```
 
         ---
 
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Yi Sang: …….
+        Yi Sang: ......
+        ยี่ซัง: อึก *สลบ*
         ```
-        ```
-        Yi Sang: I remember that spring day.
-        ```
-        ```
-        Yi Sang: Stars rose in our eyes.
-        ```
-        ```
-        Yi Sang: …….
-        ```
+
+        * เสียงในหัว 
+
+            ```
+            I remember that spring day.
+            ฉันจำฤดูใบไม้ผลิวันนั้นได้
+            ```
+            ```
+            Stars rose in our eyes.
+            ดวงดาวลอยขั้น เข้ามาในตาพวกเรา
+            ```
+            ```
+            ......
+            อา...
+            ```
 
         ---
 
+        <img src="../images/Dongrang_EGO.png" alt="Dongrang" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Dongrang: …….
+        Dongrang: ......
+        ดงรัง: ฮา... *ถอนหายใจเฮือกสุดท้าย*
         ```
         ```
         Dongrang: They sparkled.
+        ดงรัง: พวกมันส่องประกาย
         ```
         ```
         Dongrang: As brightly... as your wings.
+        ดงรัง: สว่างเหมือนกับ... ปีกของนาย
         ```
         ```
         Dongrang: I've... always yearned to...
+        ดงรัง: ตลอดมา... ฉันเอาแต่ขวนขวาย...
         ```
         ```
         Dongrang: Escape the shadows of the League...
+        ดงรัง: ที่จะหนีไป อึก *สะอื้น* จากเงาของสมาพันธ์...
         ```
         ```
         Dongrang: In the end... it is that same shadow... that embraces me after everything.
+        ดงรัง: แต่สุดท้าย... มันก็เป็นเงาเดียวกันนั่นแหละที่โอบกอด... ฉัน หลังจากทุกอย่าง 
         ```
     
     ---

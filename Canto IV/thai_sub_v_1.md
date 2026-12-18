@@ -18185,6 +18185,530 @@
         ```
     
     ---
+
+    * **Episode: 55 | ตอนที่ 55<br>Location: K Corp. Laboratory | แลปเคคอร์ป**
+
+        ```
+        After some time has passed...
+        หลังจากผ่านไปสักพัก...
+        ```
+
+        ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
+        * เสียงในหัว
+
+            ```
+            With Dongrang's death, our contract with him was rendered null and void.
+            เพราะความตายดงรัง เลยทำให้สัญญาที่เราทำไว้กับเขาเป็นโมฆะ
+            ```
+            ```
+            Meaning, the only way for us to be handed the Golden Bough was...
+            หมายความว่า ทางเดียว-ที่เราจะได้กึ่งทองมาในตอนนี้ก็มีแต่...
+            ```
+
+        ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Alfonso: Well, consequently... it wasn't all bad. But it's not good, either.
+        อัลฟอนโซ: ก็ ฉันเดาว่ามัน... ก็ไม่ได้แย่ซะทีเดียว แต่ก็ไม่ดีเหมือนกัน
+        ```
+        ```
+        Alfonso: Since the leader of the terrorists—Dongbaek, was it?—has died, their organization should collapse in no time. As for the remaining problems...
+        อัลฟอนโซ: และด้วยความที่ดงแบ็ก-หัวหน้าผู้ก่อการร้ายใช่ไหม?—ได้ตายไปแล้วอีกเดี๋ยวองค์กรก็คงล้มสลาย ไปพร้อมกับปัญหาที่ยังคงเหลืออยู่นั่นแหละ... 
+        ```
+        ```
+        Alfonso: I have a suggestion on how to handle them.
+        อัลฟอนโซ: ถึงฉันจะเป็นคนแนะนำวิธีจัดการพวกเขา
+        ```
+        ```
+        Alfonso: Everything that happened in K Corp. today was single-handedly caused by a mentally unstable, rebellious employee named Dongrang...
+        อัลฟอนโซ: แต่เรื่องทุกอย่างที่เกิดขึ้นในเคคอร์ปเดี๋ยวนี้ ก็มักจะเป็นอะไรที่เกิดขึ้นจากความไม่สเถียรของจิตใจ-รวมถึงพนักงานกบฏที่ชื่อว่าดงรังด้วย...
+        ```
+        ```
+        Alfonso: In his scheme to unfairly claim personal gains and power within the firm. Do you agree?
+        อัลฟอนโซ: ที่วางแผนอ้างสิทธิ์เพื่อที่จะไคว่คว้าผลประโยชน์อย่างไม่เป็นธรรม รวมถึงพลังอำนาจ ว่างั้นไหม?
+        ```
+
+        ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Ishmael: ...Are you sure you're okay with that cover-up story? He may have opposed us... but he was your employee, wasn't he?
+        อิชมาเอล: ...คุณโอเค-กับเรื่องแต่งนั่นหรอคะ? ก็จริงอยู่ว่าเขาอาจจะขวางเรา... แต่ไม่ใช่ว่าเขาก็เป็นพนักงานของคุณหรอ?   
+        
+        ```
+
+        ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Alfonso: Well... I did say my goodbyes with a phone call earlier. Some cheeky man he was.
+        อัลฟอนโซ: อืมก็อันที่จริงแล้ว... ฉันก็บอกลาในโทรศัพท์แล้ว เป็นผู้ชายทะเล้นพอตัวเลย 
+        ```
+        ```
+        Alfonso: And you're a manager at Limbus Company... Dante, right? You seemed somewhat unassertive for a manager.
+        อัลฟอนโซ: งั้นนายก็คงจะเป็นผู้จัดการที่ลิมบัส... ดันเต้ใช่ไหม? เธอดูเป็นคนที่ไม่กล้าแสดงออกในฐานะผู้จัดการ
+        ```
+        ```
+        Alfonso: If you want to be a leader, you'd best remember to nip any rising problem in its bud.
+        อัลฟอนโซ: ถ้านายอยากที่จะเป็นคนที่เรียกว่าหัวหน้า ก็ควรจำให้ขึ้นใจให้ดีที่จะยัดปัญหาที่บานปลายกลับช่อ
+        ```
+        ```
+        Alfonso: The faster, the better.
+        อัลฟอนโซ: ยิ่งเร็วยิ่งดี
+        ```
+
+        ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Dante: <Screw yourself.>
+        ดันเต้: <หน๋อยแน่>
+        ```
+        ```
+        Dante: <You also hired Shi Association's assassins to silence Shrenne, didn't you?>
+        ดันเต้: <ที่แท้แก-ก็เป็นคนจ้างนักฆ่าจากชิแอสโซซิเอชันเพื่อเก็บชเรนน์ใช่ไหม?>
+        ```
+
+        ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Faust: ...They are telling you that they got the message.
+        เฟาสท์:
+        ```
+
+        ---
+
+        ```
+        Alfonso: ...Hmph, I thought you were something of a half-wit, but I suppose you weren't put in charge for nothing.
+        ```
+        ```
+        Alfonso: Ah, and one more thing.
+        ```
+        ```
+        Alfonso: I don't know how things got complicated enough for you to get involved with our Wing's Singularity, but...
+        ```
+        ```
+        Alfonso: The tearful thing...
+        ```
+        ```
+        Alfonso: Was K Corp's Singularity itself and a confidential detail we could in no way allow to be known.
+        ```
+
+        ---
+
+        ```
+        Faust: Limbus Company does not give away confidential information gained during investigation. If you'd like, we could arrange a contract to...
+        ```
+
+        ---
+
+        ```
+        Alfonso: Ha. Ha. Are you seriously offering that just after seeing a contract you signed turn into worthless paper stacks?
+        ```
+        ```
+        Alfonso: I couldn't let a piece of paper bind me down.
+        ```
+        ```
+        Alfonso: I'll get your memories erased.
+        ```
+
+        ---
+
+        ```
+        Ryoshu: SYNC. Tamper with my memories, and I'll cut you down to bits.
+        ```
+
+        ---
+
+        ```
+        Vergilius: ...We'll follow your method, ma'am.
+        ```
+
+        ---
+
+        ```
+        Ryoshu: You piece of...
+        ```
+
+        ---
+
+        ```
+        Alfonso: Well, since you're about to forget it all, let me correct one thing...
+        ```
+        ```
+        Alfonso: What you saw wasn't the actual tearful thing; it's a child entity.
+        ```
+        ```
+        Alfonso: We couldn't leave such a precious asset in the hands of some researcher with no real credentials, now could we?
+        ```
+        ```
+        Alfonso: It would sadden me if you believed that fiddling thing was the pride of our Wing.
+        ```
+        ```
+        Alfonso: ...Ah, not that you'd have a chance to think that.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            In spite of Ryōshū's menacing intimidation...
+            ```
+            ```
+            Following the unfriendly instructions of people who appeared to be K Corp's high-rank staff and Fixers, we were put through a memory wipe procedure, erasing every recollection of the tearful thing from the Sinners' heads.
+            ```
+            ```
+            As we left, Alfonso told us to look forward to how the tears will be used in the future...
+            ```
+            ```
+            The Sinners had memories of seeing something in the laboratory, but none of them could recall what it was, how the tears were collected, or how HP bullets were made.
+            ```
+
+        ---
+
+        ```
+        Location:Aboard Mephistopheles
+        ```
+
+
+        ---
+
+        ```
+        Dante: <By the way, Yi Sang...>
+        ```
+        ```
+        Dante: <Where did you want to fly?>
+        ```
+
+        ---
+
+        ```
+        Yi Sang: I would have been content with the feelings it would give.
+        ```
+
+        ---
+
+        ```
+        Dante: <What about now?>
+        ```
+
+        ---
+
+        ```
+        Yi Sang: ...Hm. I will leave no comments on that.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            What they didn't notice, however...
+            ```
+            ```
+            Is that the memory wipe didn't work on me for some mysterious reason.
+            ```
+            ```
+            Could I recover the Sinners' wiped memories somehow, like how I rewind their injuries using the clock?
+            ```
+            ```
+            The thought occurred to me, but alas...
+            ```
+            ```
+            I don't know how I would do that, and I'm not sure if it'd be possible at all.
+            ```
+            ```
+            I was sure about one thing.
+            ```
+            ```
+            The fact that I am retaining the memories they tried to erase must be valuable... So I decided to stay quiet about it.
+            ```
+
+        ---
+
+        ```
+        Yi Sang: However, manager, I will say this much.
+        ```
+        ```
+        Yi Sang: From now on... I plan to face what I have left.
+        ```
+        ```
+        Yi Sang: Those being the mistakes the League of Nine has left, and the tasks left for me.
+        ```
+        ```
+        Yi Sang: Thus, I would like to resist as much as I can if needed.
+        ```
+        ```
+        Yi Sang: No longer will I bend as the wind blows... I won't let it sway me or strike me down.
+        ```
+        ```
+        Yi Sang: Rather than be slantwise and seep...
+        ```
+        ```
+        Yi Sang: I intend to walk where I plan to go.
+        ```
+        ```
+        Yi Sang: Will you aid me in my endeavors, Dante?
+        ```
+
+        ---
+
+        ```
+        Dante: <……>
+        ```
+        ```
+        Dante: <Of course.>
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            That's right. Even if their memories are taken, it won't gnaw away at the determination that has firmly taken root in their hearts.
+            ```
+            ```
+            Then, what is the determination that I have left?
+            ```
+            ```
+            How much must I remember and witness?
+            ```
+            ```
+            Thinking such thoughts, I looked at Vergilius who was on the other side.
+            ```
+
+        ---
+
+        ```
+        Vergilius: ...Because it would be one of the manager's duties to remember and witness all this.
+        ```
+
+        ---
+
+        ```
+        Dante: <You heard what I said?>
+        ```
+
+        ---
+
+        ```
+        Faust: Dante asks if you heard what they said.
+        ```
+
+        ---
+
+        ```
+        Vergilius: ...I couldn't hear the usual ticks, so I have no way to know if you even said something.
+        ```
+        ```
+        Vergilius: Of course, I can't hear your words, Manager Dante. It was just idle talk. The look on your face seemed to warrant it.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Did I have facial expressions...?
+            ```
+
+        ---
+
+        ```
+        Location:Aboard Mephistopheles
+        ```
+
+
+        ---
+
+        ```
+        Alfonso: May the meaning of those ceaseless tears be effervescence.
+        ```
+        ```
+        Alfonso: Your wish, as well as ours...
+        ```
+        ```
+        Alfonso: Are being realized to the best of our abilities as always.
+        ```
+
+        ---
+
+        ```
+        Yi Sang: Have you been well?
+        ```
+        ```
+        Yi Sang: Whenever I look at a mirror, I find myself greeting it.
+        ```
+        ```
+        Yi Sang: It is said that a greeting is only natural when it is mutually exchanged...
+        ```
+        ```
+        Yi Sang: But I do not mind the one-sidedness, as I believe it will be conveyed someday.
+        ```
+        ```
+        Yi Sang: I have decided that from now on, I will no longer be stopped in place.
+        ```
+        ```
+        Yi Sang: Even if all will ultimately remain unchanging...
+        ```
+        ```
+        Yi Sang: I, too, shan't change, either.
+        ```
+        ```
+        Yi Sang: You have no need to be overly concerned for me. I now have new companions by my side.
+        ```
+        ```
+        Yi Sang: Though I cannot be sure what they will think of this... I intend to consider them as such.
+        ```
+        ```
+        Yi Sang: To close off...
+        ```
+        ```
+        Yi Sang: Allow me one final remark.
+        ```
+        ```
+        Yi Sang: May you all keep company with peace throughout your lives.
+        ```
+        ```
+        Yi Sang: Yours sincerely, Yi Sang.
+        ```
+
+        ---
+
+        ```
+        Location:Nest K’s Alleyways
+        ```
+
+
+        ---
+
+        ```
+        Dante: <They sure are serious about eating.>
+        ```
+        ```
+        Dante: <It amazes me how they can look so happy while eating out.>
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            I stepped out of the restaurant to briefly catch some fresh air.
+            ```
+
+        ---
+
+        ```
+        Demian: ……
+        ```
+
+        ---
+
+        ```
+        Dante: <You're... I didn't even notice you arrive... How long have you been there?>
+        ```
+
+        ---
+
+        ```
+        Demian: I told you that I would come to see you again.
+        ```
+        ```
+        Demian: Why can't people settle for just looking?
+        ```
+        ```
+        Demian: It should be enough to simply admire it, smell the scent, and enjoy the moment; but they nurture greed and obsession as they contain it in their sight, eating themselves away.
+        ```
+        ```
+        Demian: The mirror, too—it was first created for simple enjoyment.
+        ```
+        ```
+        Demian: You could compare it to a bag of chips with hundreds of flavors, for example.
+        ```
+        ```
+        Demian: But then someone came up with an idea.
+        ```
+        ```
+        Demian: 'What if there was a way to reach into that possibly infinite bag of chips and take what I don't have...? What if all of us could have all the flavors that way...?'
+        ```
+        ```
+        Demian: It wouldn't be considered theft. According to the rules made by adults, anyway.
+        ```
+        ```
+        Demian: That, in fact, is stealing from me.
+        ```
+
+        ---
+
+        ```
+        Dante: <……>
+        ```
+
+        ---
+
+        ```
+        Demian: Countless stars are in the sky. But they aren't all the same. If someone else saw them, they might have been nothing more than dim lumps of light.
+        ```
+        ```
+        Demian: But someone who found the twinkle staggeringly charming took one of the stars...
+        ```
+        ```
+        Demian: And hung it on a high enough place for everyone to see, expelling the dark.
+        ```
+        ```
+        Demian: All the people would rejoice.
+        ```
+        ```
+        Demian: Now, here's a question.
+        ```
+        ```
+        Demian: What will become of me who has been robbed by me, and the star that's now forced to illuminate the dark forevermore?
+        ```
+
+        ---
+
+        ```
+        Dante: <I…>
+        ```
+
+        ---
+
+        ```
+        Demian: The mirror your friends use isn't any different. That is such a cruel piece of technology.
+        ```
+        ```
+        Demian: Take your time with the answer. Just draw me a sheep later.
+        ```
+        ```
+        Demian: You may not remember it right now... but you promised to.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Just as I tried to say something, he vanished, leaving only a hint of loneliness.
+            ```
+            ```
+            He was nowhere to be seen, as if he returned to where he belonged. I couldn't even remember what I was trying to answer.
+            ```
+            ```
+            Previous Chapter-Back To Top-Next Chapter
+            ```
+
 ---
 
 ### เพิ่มเติม

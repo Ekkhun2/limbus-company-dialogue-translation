@@ -18261,7 +18261,7 @@
         ```
         ```
         Alfonso: The faster, the better.
-        อัลฟอนโซ: ยิ่งเร็วยิ่งดี
+        อัลฟอนโซ: เร็วเท่าไหร่ก็ยิ่งดี
         ```
 
         ---
@@ -18283,192 +18283,260 @@
 
         ```
         Faust: ...They are telling you that they got the message.
-        เฟาสท์:
+        เฟาสท์: ...เขาบอกว่าเข้าใจ
         ```
 
         ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Alfonso: ...Hmph, I thought you were something of a half-wit, but I suppose you weren't put in charge for nothing.
+        อัลฟอนโซ: ...เห่อ! ฉันก็นึกว่านายจะเป็นพวกโง่ซะอีก แต่ไม่ได้มาเล่น ๆ สินะ
         ```
         ```
         Alfonso: Ah, and one more thing.
+        อัลฟอนโซ: อ้ะ และอีกอย่างหนึ่ง
         ```
         ```
         Alfonso: I don't know how things got complicated enough for you to get involved with our Wing's Singularity, but...
+        อัลฟอนโซ: ฉันไม่รู้ว่าทำไมเรื่องมันถึงได้ซับซ้อนขึ้นขนาดที่พวกเธอเข้ามามีส่วนเอี่ยว กับซิงกูลาริตี้ของวิงส์พวกเราได้แต่...
         ```
         ```
         Alfonso: The tearful thing...
+        อัลฟอนโซ: เจ้าน้ำตาตัวนั้น...
         ```
         ```
         Alfonso: Was K Corp's Singularity itself and a confidential detail we could in no way allow to be known.
+        อัลฟอนโซ: เป็นซิงกูลาริตี้ของเคคอร์ปด้วยตัวมันเอง และเป็นข้อมูลลับสุดยอดที่ไม่อาจอนุญาติให้ใครล่วงรู้ได้โดยเด็ดขาด
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: Limbus Company does not give away confidential information gained during investigation. If you'd like, we could arrange a contract to...
+        เฟาสท์: ลิมบัสคอมเพนี ไม่มีทางปล่อยข้อมูลที่เป็นความลับที่ได้มา-ในระหว่างการสำรวจเป็นอันขาด ถ้าคุณไม่รังเกียจ เรามาทำสัญญา...
         ```
 
         ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Alfonso: Ha. Ha. Are you seriously offering that just after seeing a contract you signed turn into worthless paper stacks?
+        อัลฟอนโซ: ฮาฮาฮะ *ขำ* เธอแน่ใจแล้วจริง ๆ หรอที่เสนอสิ่งนั้นหลังจากที่สัญญาตัวเอง พึ่งจะกลายเป็นปึกกระดาษไร้ค่า? 
         ```
         ```
         Alfonso: I couldn't let a piece of paper bind me down.
+        อัลฟอนโซ: ฉันคงยอมไม่ได้ที่จะให้กระดาษเพียงแผ่นเดียวมาควบคุมฉัน
         ```
         ```
         Alfonso: I'll get your memories erased.
+        อัลฟอนโซ: เพราะงั้นฉันจะลบความทรงจำของพวกเธอแทน
         ```
 
         ---
+
+        <img src="../images/Ryoshu.png" alt="Ryoshu" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ryoshu: SYNC. Tamper with my memories, and I'll cut you down to bits.
+        เรียวชู: นี้ แก ถ้ามายุ่งกับความทรงจำฉันล่ะก็ฉันจะตัดแกเป็นชิ้น ๆ 
         ```
 
         ---
+
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Vergilius: ...We'll follow your method, ma'am.
+        เวอร์จิลิอุส: ...เห่อ *ถอนหายใจ* เราจะทำตามวิธีของคุณ
         ```
 
         ---
+
+        <img src="../images/Ryoshu.png" alt="Ryoshu" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ryoshu: You piece of...
+        เรียวชู: ไอเcี้ยนี้...
         ```
 
         ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Alfonso: Well, since you're about to forget it all, let me correct one thing...
+        อัลฟอนโซ: งั้น ไหน ๆ เธอจะลืมอยู่แล้วให้ฉันบอกอย่างสิ...
         ```
         ```
         Alfonso: What you saw wasn't the actual tearful thing; it's a child entity.
+        อัลฟอนโซ: สิ่งที่เธอเห็นน่ะไม่ใช่เจ้าน้ำตาตัวจริงแต่อย่างใด มันเป็นแค่ลูก
         ```
         ```
         Alfonso: We couldn't leave such a precious asset in the hands of some researcher with no real credentials, now could we?
+        อัลฟอนโซ: ใครกันจะปล่อยให้ทรัพย์สินอันล้ำค่า ต้องตกอยู่ในมือนักวิจัยบางประเภท-ที่ไร้เครดิตหรอกใช่ไหม?
         ```
         ```
         Alfonso: It would sadden me if you believed that fiddling thing was the pride of our Wing.
+        อัลฟอนโซ: มันคงทำฉันเศร้า-ถ้าเธอเชื่อว่าเจ้าตัวจุกจิกแบบนั้น จะเป็นความภาคภูมิใจที่แท้จริง-ของวิงส์เรานะ
         ```
         ```
         Alfonso: ...Ah, not that you'd have a chance to think that.
+        อัลฟอนโซ: ...อ้ะ แต่เธอคงไม่มีโอกาศ-ให้คิดเรื่องนั้นต่อไปแล้วล่ะ
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             In spite of Ryōshū's menacing intimidation...
+            ถึงแม้เรียวชูจะคมขู่ได้น่าหน้ากลัวแค่ไหน...
             ```
             ```
             Following the unfriendly instructions of people who appeared to be K Corp's high-rank staff and Fixers, we were put through a memory wipe procedure, erasing every recollection of the tearful thing from the Sinners' heads.
+            แต่สุดท้ายทุกคน-ก็ต้องทำตามคำสั่งอันไม่เป็นมิตร-ของผู้คนที่คาดว่าน่าจะเป็นเจ้าหน้าที่ระดับสูงของเคคอร์ปและฟิกเซอร์ พวกเราถูกนำไปผ่านกระบวนการล้างความทรงจำ ที่ลบทุกอย่างที่เกี่ยวข้องกับเจ้าน้ำตาออกไปจากหัวของคนบาป
             ```
             ```
             As we left, Alfonso told us to look forward to how the tears will be used in the future...
+            และในขณะที่พวกเรากำลังออกไป อัลฟอนโซก็บอกเราให้รอดู-ว่าน้ำตาพวกนั้นจะถูกใช้ยังไงในอนาคต...
             ```
             ```
             The Sinners had memories of seeing something in the laboratory, but none of them could recall what it was, how the tears were collected, or how HP bullets were made.
+            เหล่าคนบาป-มีความทรงจำว่าเคยเห็นบางสิ่งในแลปวิจัย แต่ไม่มีใครเลยที่จำได้อย่างชัดเจน ว่าน้ำตาถูกเก็บยังไง หรือ เฮชพีบุลเล็ตถูกสร้างขึ้นได้ยังไง
             ```
 
         ---
 
-        ```
-        Location:Aboard Mephistopheles
-        ```
-
+        **Location: Aboard Mephistopheles | บนรถเมฟิสโตเฟเลส**
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <By the way, Yi Sang...>
+        ดันเต้: <จะว่าไปยี่ซัง...>
         ```
         ```
         Dante: <Where did you want to fly?>
+        ดันเต้: <นายอยากจะบินไปที่ไหนหรอ?>
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: I would have been content with the feelings it would give.
+        ยี่ซัง: ที่ ๆ ฉันจะพอใจกับความรู้สึกที่มันมอบให้ ที่ไหนสักแห่ง
         ```
 
         ---
 
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Dante: <What about now?>
+        ดันเต้: <แล้วตอนนี้ล่ะ?>
         ```
 
         ---
 
         ```
         Yi Sang: ...Hm. I will leave no comments on that.
+        ยี่ซัง: ...หืม เรื่องนั้นฉันโนคอมเมนต์ละกัน/เรื่องนั้นฉันอาจจะตอบไม่ได้
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             What they didn't notice, however...
+            แต่สิ่งที่พวกเขาไม่รู้ตัว... 
             ```
             ```
             Is that the memory wipe didn't work on me for some mysterious reason.
+            ก็คือการทีการล้างความทรงจำไม่ได้ผลกับฉัน-ด้วยสาเหตุบางอย่าง
             ```
             ```
             Could I recover the Sinners' wiped memories somehow, like how I rewind their injuries using the clock?
+            ฉันอาจจะฟื้นฟูความทรงจำที่ถูกล้างกลับมาได้-ด้วยวิธีบางอย่าง เหมือนกับตอนที่ฉันย้อนบาดแผลของพวกเขาด้วยนาฬิกา?
             ```
             ```
             The thought occurred to me, but alas...
+            ความคิดนี้ผุดขึ้นมาในหัวฉัน แต่น่าเศร้า...
             ```
             ```
             I don't know how I would do that, and I'm not sure if it'd be possible at all.
+            ที่ฉันไม่รู้เลยว่าฉัน-จะทำได้ไหม และฉันก็ไม่แน่ใจด้วยซ้ำว่ามันเป็นไปได้หรือเปล่า 
             ```
             ```
             I was sure about one thing.
+            แต่มีสิ่งหนึ่งที่ฉันมั่นใจ
             ```
             ```
             The fact that I am retaining the memories they tried to erase must be valuable... So I decided to stay quiet about it.
+            ความจริงที่ว่าฉัน-สามารถเก็บความทรงจำที่พวกเขาพยายามลบได้ ต้องเป็นประโยชน์แน่... เพราะงั้นฉันเลยตัดสินใจ-ที่จะเงียบปากเอาไว้เกี่ยวกับมัน
             ```
 
         ---
 
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Yi Sang: However, manager, I will say this much.
+        ยี่ซัง: <*ถีงนี้>
         ```
         ```
         Yi Sang: From now on... I plan to face what I have left.
+        ยี่ซัง: 
         ```
         ```
         Yi Sang: Those being the mistakes the League of Nine has left, and the tasks left for me.
+        ยี่ซัง: 
         ```
         ```
         Yi Sang: Thus, I would like to resist as much as I can if needed.
+        ยี่ซัง: 
         ```
         ```
         Yi Sang: No longer will I bend as the wind blows... I won't let it sway me or strike me down.
+        ยี่ซัง: 
         ```
         ```
         Yi Sang: Rather than be slantwise and seep...
+        ยี่ซัง: 
         ```
         ```
         Yi Sang: I intend to walk where I plan to go.
+        ยี่ซัง: 
         ```
         ```
         Yi Sang: Will you aid me in my endeavors, Dante?
+        ยี่ซัง: 
         ```
 
         ---
 
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Dante: <……>
+        ดันเต้: 
         ```
         ```
         Dante: <Of course.>
+        ดันเต้: 
         ```
 
         ---

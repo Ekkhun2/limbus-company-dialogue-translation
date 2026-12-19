@@ -18738,7 +18738,7 @@
 
         ```
         Dante: <You're... I didn't even notice you arrive... How long have you been there?>
-        ดันเต้: <นาย... ฉันไม่รู้ด้วยซ้ำว่านายมาตอนไหน... นายอยู่นี้นานหรือยัง?>
+        ดันเต้: <นาย... ฉันไม่รู้ด้วยซ้ำว่านายมาตอนไหน... นายอยู่นั้นนานหรือยัง?>
         ```
 
         ---
@@ -18747,87 +18747,108 @@
 
         ```
         Demian: I told you that I would come to see you again.
-        เดเมียน: <*ถีงนี้>
+        เดเมียน: ผมบอกแล้วไง ว่าผมจะกลับมาหาคุณอีกครั้ง
         ```
         ```
         Demian: Why can't people settle for just looking?
-        เดเมียน: 
+        เดเมียน: ทำไมผู้คน ถึงไม่เอาแต่ดูกันล่ะ? แต่กลับต้องการมากขึ้นไม่รู้จบ
         ```
         ```
         Demian: It should be enough to simply admire it, smell the scent, and enjoy the moment; but they nurture greed and obsession as they contain it in their sight, eating themselves away.
-        เดเมียน: 
+        เดเมียน: มันก็น่าจะพอแล้วนี้ที่จะชื่นชมมัน ดื่มดำกลิ่นและเพลิดเพลินไปกับช่วงเวลาที่อยู่ตรงหน้า; แต่พวกเขากลับประคบประหงมความโลภและความลุ่มหลง ประดั่งว่านั่นเป็นสิ่งเดียวที่มองเห็น ก่อนที่ตายลงไปเพราะถูกมันกิน 
         ```
         ```
         Demian: The mirror, too—it was first created for simple enjoyment.
-        เดเมียน: 
+        เดเมียน: กระจกนั่นเองก็ด้วยเหมือนกันนะ—ในตอนแรกมันถูกสร้างขึ้นมาเพื่อความเพลิดเพลิน
         ```
         ```
         Demian: You could compare it to a bag of chips with hundreds of flavors, for example.
-        เดเมียน: 
+        เดเมียน: นายอาจจะเทียบมัน ได้กับถุงขนมที่มีรสชาตินับร้อยพัน หรืออะไรแบบนั้นเป็นตัวอย่าง
         ```
         ```
         Demian: But then someone came up with an idea.
-        เดเมียน: 
+        เดเมียน: แต่จู่ ๆ . ก็มีใครบางคนที่ผุดความคิดขึ้นมา
         ```
         ```
         Demian: 'What if there was a way to reach into that possibly infinite bag of chips and take what I don't have...? What if all of us could have all the flavors that way...?'
-        เดเมียน: 
+        เดเมียน: ว่า 'จะเกิดอะไรขึ้น-ถ้าเกิดเราสามารถเอี่อมหยิบถุงขนมที่น่าจะไร้ขีดจำกัดนั้น และช่วงชิง-สิ่งที่ตัวเองไม่เคยมีมาก่อนได้สำเร็จ...? จะเกิดอะไรขึ้น ถ้าพวกเราสามารถมีรสชาติ ทั้งหมดนั่นได้ด้วยวิธีทางนั้น...?'
         ```
         ```
         Demian: It wouldn't be considered theft. According to the rules made by adults, anyway.
-        เดเมียน: 
+        เดเมียน: คงนับไม่ได้ว่ามันเป็นการขโมย ถ้าอ้างอิงจากกฎที่ถูกสร้างขึ้นโดยพวกผู้ใหญ่แล้วล่ะก็นะ
         ```
         ```
         Demian: That, in fact, is stealing from me.
+        เดเมียน: แต่ถึงอย่างนั้น มันก็ยังเป็นการขโมยสำหรับฉันอยู่ดี
+        ```
+
+        ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Dante: <......>
+        ดันเต้: <อาา...>
+        ```
+
+        ---
+
+        <img src="../images/Demian.png" alt="Demian" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Demian: Countless stars are in the sky. But they aren't all the same. If someone else saw them, they might have been nothing more than dim lumps of light.
+        เดเมียน: มีดาวนับไม่ถ้วนที่ลอยอยู่บนท้องฟ้า แต่พวกมัน ทั้งหมดก็ไม่ได้เหมือนกันซะทีเดียวหรอกนะ พวกมันอาจเป็นแค่แสงสลัว ที่เกาะกลุ่มกันลอยเท้งบนท้องฟ้ายามค่ำคืน
+        ```
+        ```
+        Demian: But someone who found the twinkle staggeringly charming took one of the stars...
+        เดเมียน: แต่สำหรับ คนที่เจอมันก็อาจมองว่า <*ถีงนี้,ยังไม่เสร็จ>
+        ```
+        ```
+        Demian: And hung it on a high enough place for everyone to see, expelling the dark.
+        เดเมียน: 
+        ```
+        ```
+        Demian: All the people would rejoice.
+        เดเมียน: 
+        ```
+        ```
+        Demian: Now, here's a question.
+        เดเมียน: 
+        ```
+        ```
+        Demian: What will become of me who has been robbed by me, and the star that's now forced to illuminate the dark forevermore?
         เดเมียน: 
         ```
 
         ---
 
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Dante: <……>
+        Dante: <I...>
+        ดันเต้: <>
         ```
 
         ---
 
-        ```
-        Demian: Countless stars are in the sky. But they aren't all the same. If someone else saw them, they might have been nothing more than dim lumps of light.
-        ```
-        ```
-        Demian: But someone who found the twinkle staggeringly charming took one of the stars...
-        ```
-        ```
-        Demian: And hung it on a high enough place for everyone to see, expelling the dark.
-        ```
-        ```
-        Demian: All the people would rejoice.
-        ```
-        ```
-        Demian: Now, here's a question.
-        ```
-        ```
-        Demian: What will become of me who has been robbed by me, and the star that's now forced to illuminate the dark forevermore?
-        ```
-
-        ---
-
-        ```
-        Dante: <I…>
-        ```
-
-        ---
+        <img src="../images/Demian.png" alt="Demian" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Demian: The mirror your friends use isn't any different. That is such a cruel piece of technology.
+        เดเมียน: 
         ```
         ```
         Demian: Take your time with the answer. Just draw me a sheep later.
+        เดเมียน: 
         ```
         ```
         Demian: You may not remember it right now... but you promised to.
+        เดเมียน: 
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 

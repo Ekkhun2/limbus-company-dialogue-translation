@@ -18449,6 +18449,8 @@
 
         ---
 
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Yi Sang: ...Hm. I will leave no comments on that.
         ยี่ซัง: ...หืม เรื่องนั้นฉันโนคอมเมนต์ละกัน/เรื่องนั้นฉันอาจจะตอบไม่ได้
@@ -18495,35 +18497,35 @@
 
         ```
         Yi Sang: However, manager, I will say this much.
-        ยี่ซัง: <*ถีงนี้>
+        ยี่ซัง: ถึงอย่างนั้น ผู้จัดการ ตอนนี้ฉันพูดได้แค่ว่า
         ```
         ```
         Yi Sang: From now on... I plan to face what I have left.
-        ยี่ซัง: 
+        ยี่ซัง: หลังจากนี้... ฉันต้้งตาที่จะเผชิญหน้า-กับสิ่งที่ฉันทิ้งไว้
         ```
         ```
         Yi Sang: Those being the mistakes the League of Nine has left, and the tasks left for me.
-        ยี่ซัง: 
+        ยี่ซัง: พวกความผิดพลาด-ที่ลีกออฟไนน์ได้ก่อขึ้น และงานที่เหลือของฉัน  
         ```
         ```
         Yi Sang: Thus, I would like to resist as much as I can if needed.
-        ยี่ซัง: 
+        ยี่ซัง: เพราะงั้นฉันอยากที่จะ ขัดขืนให้ได้มากที่สุดเท่าที่ฉันทำได้
         ```
         ```
         Yi Sang: No longer will I bend as the wind blows... I won't let it sway me or strike me down.
-        ยี่ซัง: 
+        ยี่ซัง: จะไม่โอนอ่อนเมื่อลมพัด... ฉันจะไม่ยอมให้มันพัดพา หรือเอาฉันลงได้โดยเด็ดขาด 
         ```
         ```
         Yi Sang: Rather than be slantwise and seep...
-        ยี่ซัง: 
+        ยี่ซัง: แทนที่จะเอียง และปล่อยให้มันซึม...
         ```
         ```
         Yi Sang: I intend to walk where I plan to go.
-        ยี่ซัง: 
+        ยี่ซัง: ฉันตั้งใจที่จะเดินไป ยังที่ที่ฉันอยาก
         ```
         ```
         Yi Sang: Will you aid me in my endeavors, Dante?
-        ยี่ซัง: 
+        ยี่ซัง: นายพอจะช่วยฉันในการผจญภัย ครั้งนี้ได้ไหม ดันเต้?
         ```
 
         ---
@@ -18531,191 +18533,253 @@
         <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        Dante: <……>
-        ดันเต้: 
+        Dante: <......>
+        ดันเต้: <อึก...>
         ```
         ```
         Dante: <Of course.>
-        ดันเต้: 
+        ดันเต้: <แน่นอน>
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             That's right. Even if their memories are taken, it won't gnaw away at the determination that has firmly taken root in their hearts.
+            ใช่แล้ว ถึงแม้ความทรงจำของพวกเขาจะถูกช่วงชิง แต่มัน-ก็ไม่ได้กัดกินปฎิธานที่หยั่งรากลึกลงในใจของพวกเขาได้หรอก
             ```
             ```
             Then, what is the determination that I have left?
+            ถ้าอย่างนั้น อะไร-คือปฎิธานที่ฉันยังหลงเหลือล่ะ?
             ```
             ```
             How much must I remember and witness?
+            ฉันต้องจำ และเป็นพยานอีกมากแค่ไหน?
             ```
             ```
             Thinking such thoughts, I looked at Vergilius who was on the other side.
+            พอคิดแบบนั้นแล้ว ฉันก็มองไปยังวอร์จิลิอุสที่อยู่อีกฟากหนึ่ง
             ```
 
         ---
 
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Vergilius: ...Because it would be one of the manager's duties to remember and witness all this.
+        วอร์จิลิอุส: ...ก็เพราะมันเป็นหน้าที่ของผู้จัดการที่ต้องจดจำ และเป็นพยานต่อทุกสิ่งทุกอย่างที่เกิดขึ้นทั้งหมดนี้
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <You heard what I said?>
+        ดันเต้: <นายได้ยินพูดด้วยหรอ?>
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: Dante asks if you heard what they said.
+        เฟาสท์: ดันเต้ถามว่า คุณได้ยินที่เขาพูดหรอคะ
         ```
 
         ---
+
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Vergilius: ...I couldn't hear the usual ticks, so I have no way to know if you even said something.
+        วอร์จิลิอุส: ...ฮา *ถอนหายใจ* ฉันไม่ได้ยินเสียงนาฬิกาที่แกทำตามปกติ เพราะงั้นฉันไม่รู้หรอกว่าแกพูดอะไร 
         ```
         ```
         Vergilius: Of course, I can't hear your words, Manager Dante. It was just idle talk. The look on your face seemed to warrant it.
+        วอร์จิลิอุส: และก็แน่นอนว่า ฉันไม่ได้ยินที่นายพูดดันเต้ มันก็เป็นแค่การพูดเรื่อยเปื่อยธรรมดา ฮา *หายใจ* แล้วหน้าแกก็ฟ้องหมดแล้ว 
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             Did I have facial expressions...?
+            หะ... นี้ฉันมี-สีหน้าด้วยหรอ...?
             ```
 
         ---
 
-        ```
-        Location:Aboard Mephistopheles
-        ```
-
+        **Location: Aboard Mephistopheles | บนรถเมฟิสโตเฟเลส**
 
         ---
+
+        <img src="../images/Alfonso.png" alt="Alfonso" width="100" style="display: block; margin: 0 auto;">        
 
         ```
         Alfonso: May the meaning of those ceaseless tears be effervescence.
+        อัลฟอนโซ: ขอให้ความหมายของน้ำตา-ที่ไม่วันจางหาย-เปี่ยมไปด้วยชีวา
         ```
         ```
         Alfonso: Your wish, as well as ours...
+        อัลฟอนโซ: ความปราถนาของเจ้า ก็เช่นเดียวกับเรา...
         ```
         ```
         Alfonso: Are being realized to the best of our abilities as always.
+        อัลฟอนโซ: คือการได้ถูกยอมรับ ว่าเป็นผู้ที่ความสามารถที่สุด
         ```
 
         ---
 
-        ```
-        Yi Sang: Have you been well?
-        ```
-        ```
-        Yi Sang: Whenever I look at a mirror, I find myself greeting it.
-        ```
-        ```
-        Yi Sang: It is said that a greeting is only natural when it is mutually exchanged...
-        ```
-        ```
-        Yi Sang: But I do not mind the one-sidedness, as I believe it will be conveyed someday.
-        ```
-        ```
-        Yi Sang: I have decided that from now on, I will no longer be stopped in place.
-        ```
-        ```
-        Yi Sang: Even if all will ultimately remain unchanging...
-        ```
-        ```
-        Yi Sang: I, too, shan't change, either.
-        ```
-        ```
-        Yi Sang: You have no need to be overly concerned for me. I now have new companions by my side.
-        ```
-        ```
-        Yi Sang: Though I cannot be sure what they will think of this... I intend to consider them as such.
-        ```
-        ```
-        Yi Sang: To close off...
-        ```
-        ```
-        Yi Sang: Allow me one final remark.
-        ```
-        ```
-        Yi Sang: May you all keep company with peace throughout your lives.
-        ```
-        ```
-        Yi Sang: Yours sincerely, Yi Sang.
-        ```
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
+        * เสียงในหัว
+
+            ```
+            Have you been well?
+            นายสบายดีไหม?
+            ```
+            ```
+            Whenever I look at a mirror, I find myself greeting it.
+            ทุกครั้งที่ฉันมองที่กระจก ฉันเอาแต่เห็นตัวเองทักทายมัน 
+            ```
+            ```
+            It is said that a greeting is only natural when it is mutually exchanged...
+            มีคนเคยพูดว่าการทักทายจะปกติเมื่อแลกเปลี่ยนอย่างเท่าเทียม...  
+            ```
+            ```
+            But I do not mind the one-sidedness, as I believe it will be conveyed someday.
+            แต่ฉันก็ไม่เกี่ยงหรอก เพราะฉันเชื่อว่ามันจะไปถึง ในสักวัน 
+            ```
+            ```
+            I have decided that from now on, I will no longer be stopped in place.
+            ฉันตัดสินใจแล้ว ว่าฉันจะไม่หยุดอยู่กับที่
+            ```
+            ```
+            Even if all will ultimately remain unchanging...
+            ถึงแม้ท้ายที่สุดทุกอย่าง จะไม่มีอะไรเปลี่ยนไปเลย... 
+            ```
+            ```
+            I, too, shan't change, either.
+            แต่ฉันเองก็จะไม่เปลี่ยน ไปด้วยเหมือนกัน 
+            ```
+            ```
+            You have no need to be overly concerned for me. I now have new companions by my side.
+            นายไม่จำเป็นต้องห่วงฉันเกินไป อีกต่อไปแล้วนะ เพราะตอนนี้ฉันมีมิตรสหายใหม่อยู่เคียงข้าง 
+            ```
+            ```
+            Though I cannot be sure what they will think of this... I intend to consider them as such.
+            ถึงฉันจะยังไม่รู้ ว่าพวกเขาคิดยังไงเกี่ยวกับมัน... ฉันก็รู้อยู่แก่ใจ-ว่าพวกเขา...
+            ```
+            ```
+            To close off...
+            อาจปิดกั้น...
+            ```
+            ```
+            Allow me one final remark.
+            ให้ฉันพูดอย่างสุดท้าย 
+            ```
+            ```
+            May you all keep company with peace throughout your lives.
+            ขอให้พวกนาย ใช้ชีวิตด้วยความสุข
+            ```
+            ```
+            Yours sincerely, Yi Sang.
+            แด่ยีซัง
+            ```
 
         ---
 
-        ```
-        Location:Nest K’s Alleyways
-        ```
-
+        **Location: Nest K’s Alleyways | ตรอกในเนสเค**
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <They sure are serious about eating.>
+        ดันเต้: <พวกนี้คงจะจริงจังกับการกินข้าวสุด ๆ ไปเลยนะเนี้ย>
         ```
         ```
         Dante: <It amazes me how they can look so happy while eating out.>
+        ดันเต้: <มันทำฉันเหวอเตลอด เวลาเห็นพวกเขา-ดูมีความสุขมาก-เวลากิน>
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             I stepped out of the restaurant to briefly catch some fresh air.
+            ฉันเดินออกจากร้าน-เพื่อสูดอากาศสดชื่นที่อยู่ด้านนอก
             ```
 
         ---
 
+        <img src="../images/Demian.png" alt="Demian" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Demian: ……
+        Demian: ......
+        เดเมียน: ......
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <You're... I didn't even notice you arrive... How long have you been there?>
+        ดันเต้: <นาย... ฉันไม่รู้ด้วยซ้ำว่านายมาตอนไหน... นายอยู่นี้นานหรือยัง?>
         ```
 
         ---
 
+        <img src="../images/Demian.png" alt="Demian" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Demian: I told you that I would come to see you again.
+        เดเมียน: <*ถีงนี้>
         ```
         ```
         Demian: Why can't people settle for just looking?
+        เดเมียน: 
         ```
         ```
         Demian: It should be enough to simply admire it, smell the scent, and enjoy the moment; but they nurture greed and obsession as they contain it in their sight, eating themselves away.
+        เดเมียน: 
         ```
         ```
         Demian: The mirror, too—it was first created for simple enjoyment.
+        เดเมียน: 
         ```
         ```
         Demian: You could compare it to a bag of chips with hundreds of flavors, for example.
+        เดเมียน: 
         ```
         ```
         Demian: But then someone came up with an idea.
+        เดเมียน: 
         ```
         ```
         Demian: 'What if there was a way to reach into that possibly infinite bag of chips and take what I don't have...? What if all of us could have all the flavors that way...?'
+        เดเมียน: 
         ```
         ```
         Demian: It wouldn't be considered theft. According to the rules made by adults, anyway.
+        เดเมียน: 
         ```
         ```
         Demian: That, in fact, is stealing from me.
+        เดเมียน: 
         ```
 
         ---

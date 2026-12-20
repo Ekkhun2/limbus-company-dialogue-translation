@@ -18801,23 +18801,23 @@
         ```
         ```
         Demian: But someone who found the twinkle staggeringly charming took one of the stars...
-        เดเมียน: แต่สำหรับ คนที่เจอมันก็อาจมองว่า <*ถีงนี้,ยังไม่เสร็จ>
+        เดเมียน: แต่สำหรับ คนที่มองว่าประกายระยิบระยับนั้นมีเสน่ห์อย่างเหลือเชื่อ ก็กลับช่วงชิงหนี่งในดวงดาวไป... 
         ```
         ```
         Demian: And hung it on a high enough place for everyone to see, expelling the dark.
-        เดเมียน: 
+        เดเมียน: และแขวนมันไว้ให้สูงพอเพื่อทุกคนจะได้เห็น พร้อมกับขับไล่ความมืดออกไป 
         ```
         ```
         Demian: All the people would rejoice.
-        เดเมียน: 
+        เดเมียน: ไม่ว่าใครก็คงจะชื่นชมการกระทำนั้น
         ```
         ```
         Demian: Now, here's a question.
-        เดเมียน: 
+        เดเมียน: เห่อ... *ถอนหายใจ* ทีนี้ ผมมีอะไร ที่อยากถามคุณหน่อย
         ```
         ```
         Demian: What will become of me who has been robbed by me, and the star that's now forced to illuminate the dark forevermore?
-        เดเมียน: 
+        เดเมียน: ผมจะกลายเป็นอะไรถ้าถูกปล้นจากตัวเอง และดวงดาวในตอนนี้ที่ถูกบังคับให้ขับไล่ความมืด เมื่อไหร่กันที่เขาจะได้เป็นอิสระ? 
         ```
 
         ---
@@ -18826,7 +18826,7 @@
 
         ```
         Dante: <I...>
-        ดันเต้: <>
+        ดันเต้: <เออ ฉัน...>
         ```
 
         ---
@@ -18835,15 +18835,15 @@
 
         ```
         Demian: The mirror your friends use isn't any different. That is such a cruel piece of technology.
-        เดเมียน: 
+        เดเมียน: กระจกที่เพื่อนพ้องมิตรสหายของคุณใช้ ก็ไมได้ต่างอะไรเลย นอกจาก เทคโนโลยีชิ้นหนึ่งที่โหดเหี้ยม
         ```
         ```
         Demian: Take your time with the answer. Just draw me a sheep later.
-        เดเมียน: 
+        เดเมียน: คุณยังไม่ต้องตอบผมตอนนี้ก็ได้ แค่วาดรูปแกะ-ให้ผมทีหลังก็พอแล้ว
         ```
         ```
         Demian: You may not remember it right now... but you promised to.
-        เดเมียน: 
+        เดเมียน: คุณอาจจะจำมันตอนนี้ไม่ได้... แต่คุณเคยสัญญาว่าจะ
         ```
 
         ---
@@ -18854,14 +18854,13 @@
 
             ```
             Just as I tried to say something, he vanished, leaving only a hint of loneliness.
+            ในตอนที่ฉันกำลังจะพูด เขาก็หายตัวไปแล้ว ทิ้งเอาไว้แต่เงื่อนงำของความโดดเดียว
             ```
             ```
             He was nowhere to be seen, as if he returned to where he belonged. I couldn't even remember what I was trying to answer.
+            เขาไม่มีวี่แววว่าจะอยู่ไหนเลย อย่างกับว่าเขา-พึ่งจะกลับไปในที่ ๆ เขาอยู่ และฉัน-ก็จำไม่ได้ด้วยซ้ำ-ว่าตัวเอง-กำลังจะพูดอะไรออกไป 
             ```
-            ```
-            Previous Chapter-Back To Top-Next Chapter
-            ```
-
+            
 ---
 
 ### เพิ่มเติม

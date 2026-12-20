@@ -374,7 +374,7 @@
 
         ```
         Dante: <Ishmael... you good?>
-        ดันเต้: <อิชมาเอล... เธออะไรหรือเปล่า?>
+        ดันเต้: <อิชมาเอล... เธอเป็นอะไรหรือเปล่า?>
         ```
 
         ---
@@ -415,107 +415,153 @@
         <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        Sinclair: I’ve only heard of the Great Lake but never saw it myself… So this is what it looks like, huh…
-        ซินแคร์: <*ถีงนี้>
+        Sinclair: I’ve only heard of the Great Lake but never saw it myself... So this is what it looks like, huh...
+        ซินแคร์: ผมเคยได้ยิน เกี่ยวกับทะเลสาปยักษ์มาก่อนแต่ไม่เคยเห็นเลย... มันหน้าตาเป็นแบบนี้เองสินะ... 
         ```
 
         ---
 
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Don Quixote: Ooh… Perhaps our trying journey shall finally be rewarded with a seaside picnic!
+        Don Quixote: Ooh... Perhaps our trying journey shall finally be rewarded with a seaside picnic!
+        ดอน กิโฆเต้: โอ้ว-เห่อ... บางทีการเดินทางแห่งความพยายามของเรา ในที่สุด ก็จะได้รางวัลเป็นปิกนิกริมหาดแล้วสินะ! 
         ```
 
         ---
+
+        <img src="../images/HongLu.png" alt="HongLu" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Hong Lu: Aha~ I suppose spending a nice vacation here could be a fun experience!
+        ฮงหลู่: อาฮา~ การได้พักร้อนดี ๆ ในที่แบบนี้ต้องเป็นประสบการณ์ ที่สนุกมากแน่!
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: If we were permitted to rest, I wish to lie upon the summery sand and gaze up at the skies.
+        ยี่ซัง: หืม... *ถอนหายใจ* ถ้าเราถูกอนุญาติให้พักผ่อน ฉันก็อยากนอนบนพื้นทรายยามหน้าร้อนและจ้องมองขึ้นไปยังท้องฟ้า
         ```
 
         ---
+
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rodion: I could use some nice tanning on a long bench~
+        โรเดียน: ส่วนฉัน~ ก็จะอาบแดดบนม้านั่งยาวให้ผิวแทนเลย~
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: I wish to try the game of beach volleyball! With everyone, that is!
+        ดอน กิโฆเต้: ข้าอยากที่จะ เล่นบีชวอลเลย์บอล! กับทุกคนให้เต็มที่เลยล่ะ!
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: Hah, sounds like the craic.
+        ฮิธคลิฟฟ์: ฮะ ฟังดูน่าสนุกดีนี้
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             The Sinners were all eagerly chatting about things they wanted to do.
+            เหล่าคนบาป-พากันคุยอย่างหิวกระหายเกี่ยวกับสิ่งที่พวกเขาอยากทำ
             ```
             ```
             It was nice to see them excited for once, but…
+            มันเป็นเรื่องดี-ที่เห็นพวกเขาตื่นเต้นบ้าง แต่ว่า... 
             ```
 
         ---
 
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Gregor: Hey, guide bud. Are we really stopping at the beach…?
+        Gregor: Hey, guide bud. Are we really stopping at the beach...?
+        เกรกอร์: นี้-สหายผู้นำทาง พวกเรา-จะหยุดที่ทะเลเหรอ...?
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
-            …Everyone seemed to be conveniently forgetting the fact that Vergilius never mentioned if we were stopping at the beach.
+            ...Everyone seemed to be conveniently forgetting the fact that Vergilius never mentioned if we were stopping at the beach.
+            ...ทุกคนดูจะแกล้งลืมสนิทใจ-ถึงข้อเท็จจริงที่ว่าวอร์จิลิอุส-ยังไม่เคยบอกว่าเราจะหยุดที่ทะเล
             ```
 
         ---
 
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Vergilius: What do you think?
+        วอร์จิลิอุส: หืม *ถอนหายใจ* คิดว่าไงล่ะ?
         ```
         ```
         Vergilius: Charon.
+        วอร์จิลิอุส: ชารอน
         ```
 
         ---
+
+        <img src="../images/Charon.png" alt="Charon" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Charon: Gonna hitch wheels in a ditch. Screech.
+        ชารอน: งั้นขับไปจอด-ในคูเลยก็แล้วกัน เอี้ยด!
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             The formerly-on-track bus suddenly swerved, and everyone was thrown around the bus as is often the case.
+            <*ถึงนี้>
             ```
 
         ---
 
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Don Quixote: Owowow… What treachery is this? An ambush?!
+        ดอน กิโฆเต้: 
         ```
 
         ---
+
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Vergilius: No. This is our stop.
+        วอร์จิลิอุส: 
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
@@ -525,24 +571,29 @@
 
         ---
 
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Rodion: W-what the…
         ```
 
         ---
 
-        ```
-        Location:???
-        ```
+        **Location: ??? | ที่ไหนสักแห่ง**
 
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: WHAT IN THE NAME OF THE WINGS?!!!!
+        ดอน กิโฆเต้: 
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
@@ -550,7 +601,7 @@
             Only the despairing cries of Sinners echoed in the dark and damp view outside the windows.
 
         ---
-
+        
 ---
 
 ### เพิ่มเติม

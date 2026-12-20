@@ -16,7 +16,7 @@
             ```
             ```
             And the immense dullness of traveling through a Nest by car was just starting to sink in.
-            และความจืดชือของการเดินทางด้วยรถยนต์ผ่านเนสก็เริ่มที่จะแสดงออกมา
+            และความจืดชือของการเดินทางด้วยรถยนต์ผ่านเนสก็เริ่มแสดงออกมา
             ```
 
         ---
@@ -46,7 +46,7 @@
         ```
         ```
         Faust: But navigating a Nest in an automobile means driving through this absolutely abominable traffic congestion.
-        เฟาสท์: แต่การเดินทางในเนสด้วยยานพาหนะนั้น ก็หมายถึงการที่ต้องขับผ่านการจารจรที่แสนตึดขัดอย่างน่าเกลียด <*ถีงนี้,ยังไม่เสร็จ>
+        เฟาสท์: แต่การเดินทางในเนสด้วยยานพาหนะนั้น ก็หมายถึงการที่ต้องขับผ่านการจารจรที่แสนแออัด        
         ```
 
         ---
@@ -55,268 +55,368 @@
 
         ```
         Rodion: I guess that’s why people with cash to spare spend it on W Corp's WARP Trains and such~
-        โรเดียน: 
+        โรเดียน: ฉันเดาว่านั่นเป็นเหตุผลว่าทำไมคนที่มีตังเหลือใช้ถึงจ่ายมัน เพื่อขึ้นวาร์ปเทรนความเร็วสูงของหรืออะไรแบบนั้นชะม้า~
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: The WARP trains, they are...
+        ดอน กิโฆเต้: ว-วาร์ปเทรนหรือขอรับ...
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             The bus fell silent, as though everyone seemed to simultaneously recall the WARP Train they saw in the Mirror Worlds.
+            บัสตกอยู่ในเงียบงัน ราวกับทุกคนพยายามที่จะนึกถึงวาร์ปเทรนที่เคยเห็นในมิติกระจก
             ```
 
         ---
 
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Sinclair: I-I think I prefer riding the bus…
+        ซินแคร์: ผ-ผมคิดว่า ผมนั่งรถบัสน่าจะดีกว่า...
         ```
 
         ---
+
+        <img src="../images/Meursault.png" alt="Meursault" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Meursault: D'accord.
+        เมอร์โซลท์: ผมเห็นด้วย
         ```
 
         ---
+
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rodion: Why don’t we all take a nice little nap like Heath? I’m bored to death just staring out the window.
+        โรเดียน: ทำไมเราไม่งีบสักพักให้สบายใจเหมือนฮีธดีล่ะ? ฉันเบื่อจะตายอยู่แล้วที่ทำได้แต่จ้องไปนอกหน้าต่าง
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             So we spent days upon days of boredom on the bus, making very little progress…
+            เพราะงั้นเราเลยใช้เวลาวันแล้ววันเล่าไปกับความเบื่อบนรถบัส โดยแทบไปไม่ถึงไหน...
             ```
             ```
             Toward a tunnel that seemed to lead somewhere.
+            พุ่งตรงเข้าไปในอุโมงค์ที่เหมือนจะนำทางไปสักที่
             ```
 
         ---
 
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Faust: We’re almost there. The road will free up once we exit this tunnel.
+        เฟาสท์: พวกเราใกล้ถึงแล้ว ถนนจะเปิดโล่ง เมื่อเราออกไปจากอุโมงค์นี้
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             Just as Faust said, the traffic jam appeared to visibly improve—allowing us to make actual progress.
+            หลังจากที่เฟาสท์พูด การจารจรที่ติดแหงก-ก็ดูเหมือนจะดีขึ้นอย่างเห็นได้ชัด—ทำให้พวกก้าวหน้าได้จริงสักที
             ```
-
-        ---
 
         ```
         Dante: <That’s good. I can’t see much yet, but I’m glad we’re almost there…>
+        ดันเต้: <อ้อ-ให้ได้อย่างนี้สิ ถึงฉันจะยังไม่เห็นอะไรมาก แต่ฉันดีใจนะที่พวกเราจะถึงแล้ว...>
         ```
         ```
         Dante: <Speaking of which, our destination was…>
+        ดันเต้: <แต่จะว่าไป... ที่ ๆ เราไปเนี้ย...>
         ```
-
-        ---
 
         * เสียงในหัว
 
             ```
             Yes, indeed. Once again, we were being blindly led along by our guide to who knows where.
+            แหงสิ อีกแล้วนะ-ที่พวกเราต้องถูกพาไปอย่างตาบอด โดยไกด์ของพวกเราที่ก็รู้อยู่ว่าใคร
             ```
 
+        ```
+        Dante: <Don’t you think... it’s about time he started telling us where we’re going?>
+        ดันเต้: <เธอไม่คิดบ้างหรอ... ว่ามัน-น่าจะถึงเวลาแล้วนะ-ที่เขาต้องเริ่มบอกว่าเรากำลังไปไหน?>
+        ```
+
         ---
 
-        ```
-        Dante: <Don’t you think… it’s about time he started telling us where we’re going?>
-        ```
-
-        ---
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: Dante is asking where our destination is.
+        ดันเต้: ดันเต้กำลังถาม ว่าเราจะไปไหนค่ะ
         ```
 
         ---
 
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
         * เสียงในหัว
 
             ```
-            …I was asking if he could start telling us where we’re headed before we leave, but I thought better of it.
+            ...I was asking if he could start telling us where we’re headed before we leave, but I thought better of it.
+            ...ตอนแรกฉันก็จะถามเขานี้แหละ-ว่าช่วยบอกได้ไหมว่าเราจะไปไหนตอนที่ออกมา แต่สุดท้ายฉันก็เปลี่ยนใจซะก่อน
             ```
 
         ---
+
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Vergilius: Our current destination is…
+        วอร์จิลิอุส: ที่ ๆ เราจะไปในครั้งนี้ก็คือ...
         ```
         ```
         Vergilius: Ah. Our final destination is a Lobotomy Corp. branch located at U Corp.
+        วอร์จิลิอุส: อ้า... เป้าเหมายปลายทาง-ของเราคือสาขา- องค์กร-วิจัย-โลโบโตมี่ที่อยู่ในยูคอร์ปไงล่ะ
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: ...!
+        อิชมาเอล: หะ *ถอนหายใจ*...!
         ```
 
         ---
 
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Rodion: Mmmh… What was that, Ishy? You up? Ya spooked me.
+        Rodion: Mmmh... What was that, Ishy? You up? Ya spooked me.
+        โรเดียน: หื้มม-หือ... *ตื่นมาสะลึมสะลือ* เมื่อกี้ไรหรออิชชี่? เธอตื่นแล้วหรอ? รู้ไหมเธอทำฉันตกใจหมดเลย
         ```
 
         ---
 
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Ishmael: Oh… Sorry.
+        Ishmael: Oh... Sorry.
+        อิชมาเอล: อ้อ... ขอโทษที
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
-            I wasn't sure why Ishmael suddenly jolted, but… I decided to carry on with our conversation for now.
+            I wasn't sure why Ishmael suddenly jolted, but... I decided to carry on with our conversation for now.
+            ฉันไม่แน่ใจเท่าไหร่ว่าทำไมอิชมาเอลถึงจู่ ๆ ก็สะดุ้ง... แต่ฉันตัดสินใจ-ที่จะเก็บเรื่องนี้เอาไว้พูดกับเธอทีหลัง 
             ```
 
+        ```
+        Dante: <Wait, so by our final destination, you mean...>
+        ดันเต้: <เดี๋ยว งั้นที่สุดท้ายของเราที่นายหมายถึงก็...>
+        ```
+
         ---
 
-        ```
-        Dante: <Wait, so by our final destination, you mean…>
-        ```
-
-        ---
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Vergilius: We are currently headed to a temporary stop.
+        วอร์จิลิอุส: พวกเรากำลังมุ่งหน้าไปยัง จุดพักชั่วคราวยังไงล่ะ
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
-            Just as Vergilius finished his sentence, the bus emerged from the lengthy tunnel…
+            Just as Vergilius finished his sentence, the bus emerged from the lengthy tunnel...
+            ทันทีที่วอร์จิลิอุสพูดเสร็จ รถบัสก็พุ่งทะยานออกไปจากอุโมงค์ที่ทอดยาว...
             ```
 
         ---
 
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Don Quixote: Woahhh!
+        ดอน กิโฆเต้: โวะ-โว้ววว!
         ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sinclair: That’s…!
+        ซินแคร์: อะ เห้อ-เหอ นั่นมัน...!
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             I looked to the window, which had suddenly turned bright...
+            ฉันมองออกไปที่หน้าต่าง-ที่จู่ ๆ ก็สว่างวาบ...
             ```
             ```
             And the cleanest sandy beach and the most turquoise blue ocean I had ever seen graced my eyes.
+            และหาดสีทองอร่าม-ที่สะอาดเอี่ยม และท้องทะเลที่เขียวอลุ่มแบบบ้าบอ-ที่ฉันไม่เคยเห็นมาก่อนในชีวิตนี้-เข้ามาในตาฉัน
             ```
 
         ---
 
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Don Quixote: Do I behold the G-Great Lake yonder?!
+        ดอน กิโฆเต้: เห่อ-เห้อ!-เห้อ!! *ตาลุกวาว* นี้ข้ากำลังเห็นทะเลสาบยักษ์ ต-ตรงหน้าหรือขอรับ?!
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             With Don Quixote’s enthusiastic exclamation, Sinners began waking up from their naps one by one.
+            ด้วยเสียงร้องอันตื่นเต้นของดองกิโฆเต้ ทำให้พวกคนบาปที่หลับอยู่-พากันตื่นขึ้นมาจากการงีบทีละคน
             ```
 
         ---
 
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Gregor: …Whew, now that's a sight I've not seen in a long time!
+        Gregor: ...Whew, now that's a sight I've not seen in a long time!
+        เกรกอร์: อึก-อ้าา... โอ้ย... โอะ-ฮาาา... นั่นแหละคือภาพที่ฉันไม่ได้เห็นมาตั้งนาน!
         ```
 
         ---
 
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Rodion: Oh Greg, darling! You’ve been here before? I’ve only ever heard of this place, never been myself…
+        Rodion: Oh Greg, darling! You’ve been here before? I’ve only ever heard of this place, never been myself...
+        โรเดียน: โอ้เกรก! เธอเคยมาที่นี้มาก่อนหรอ? ฉันก็เคยได้ยินมาบ้าง-แต่ยังเคยมาด้วยตัวเองมาก่อนเลย...
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             The Sinners each began excitedly chattering about the sea.
+            เหล่าคนบาปต่างพูดคุยกันด้วยความตื่นเต้นเกี่ยวกับทะเล
             ```
 
         ---
 
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Ishmael: Wait, wait… It can't be my turn already...!
+        อิชมาเอล: เดี๋ยวก่อน ต้องไม่ใช่แบบนี้... มันต้องยัง-ไม่เป็นตาของฉันสิ...!
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             Except for one, that is.
+            ยกเว้นคนหนึ่ง-ที่...
             ```
 
         ---
 
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Ishmael: I… No, we're still not ready for this...
+        อิชมาเอล: ฉันน่ะ... ไม่-เรายังไม่พร้อมกับเรืองนี้... 
         ```
 
         ---
 
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Dante: <Ishmael… you good?>
+        Dante: <Ishmael... you good?>
+        ดันเต้: <อิชมาเอล... เธออะไรหรือเปล่า?>
         ```
 
         ---
 
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Ishmael: N-no. Uh… give me a moment… I need some time to think…
+        Ishmael: N-no. Uh... give me a moment... I need some time to think…
+        อิชมาเอล: ป-เปล่านี้ อา... ขอเวลาฉันสักเดี๋ยว... ฉันต้องการเวลาคิดสักหน่อย...
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             While I was still worried about Ishmael’s sudden gloominess, I had faith that she would be okay. She was always on top of things, after all.
+            ถึงฉันจะยังเป็นห่วง-เกี่ยวกับความหม่นหมอง-ที่ไม่ได้ตั้งตัว-ของอิชมาเอล แต่ฉันก็มีความเชื่อว่าเธอ-จะไม่เป็นไร เพราะยังไงซะ-เธอก็มักจะเป็นคนที่เอาทุกเรื่องอยู่ตลอด-นั่นแหละนะ
             ```
             ```
             Besides, my attention was drawn to the bubbling enthusiasm that seemed to have possessed the Sinners.
+            นอกจากนั้น-ความสนใจของฉัน-ก็ถูกดึงดูดไป-ที่ความกระตือรือร้น-ที่ดูจะล้นทะลัก-อย่างกับว่าเหล่าคนบาปกำลังถูกสิงสู่อยู่เลย
             ```
 
         ---
 
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Don Quixote: S-so, we are journeying toward the Great Lake?!
+        ดอน กิโฆเต้: ล-แล้วพวกเรา จะไปผจญภัย ที่ทะเลสาปยักษ์กันหรือ?!
         ```
 
         ---
 
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Sinclair: I’ve only heard of the Great Lake but never saw it myself… So this is what it looks like, huh…
+        ซินแคร์: <*ถีงนี้>
         ```
 
         ---

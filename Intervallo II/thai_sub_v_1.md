@@ -41,7 +41,7 @@
         เฟาสท์: ถนนที่ถูกสร้างขึ้นในเนสกับเบลคสตรีทค่อนข้างไม่เหมือนกัน
         ```
         ```
-        Faust: If we were navigating the Backstreets, we would have been able to find a shortcut through the alleyways and corners…
+        Faust: If we were navigating the Backstreets, we would have been able to find a shortcut through the alleyways and corners...
         เฟาสท์: ถ้าพวกเราเดินทางผ่านทางเบลคสตรีท พวกเราก็อาจหาทางลัดที่อยู่ในตรอกซอกซอยและมุมได้...
         ```
         ```
@@ -83,7 +83,7 @@
         <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        Sinclair: I-I think I prefer riding the bus…
+        Sinclair: I-I think I prefer riding the bus...
         ซินแคร์: ผ-ผมคิดว่า ผมนั่งรถบัสน่าจะดีกว่า...
         ```
 
@@ -112,7 +112,7 @@
         * เสียงในหัว
 
             ```
-            So we spent days upon days of boredom on the bus, making very little progress…
+            So we spent days upon days of boredom on the bus, making very little progress...
             เพราะงั้นเราเลยใช้เวลาวันแล้ววันเล่าไปกับความเบื่อบนรถบัส โดยแทบไปไม่ถึงไหน...
             ```
             ```
@@ -141,11 +141,11 @@
             ```
 
         ```
-        Dante: <That’s good. I can’t see much yet, but I’m glad we’re almost there…>
+        Dante: <That’s good. I can’t see much yet, but I’m glad we’re almost there...>
         ดันเต้: <อ้อ-ให้ได้อย่างนี้สิ ถึงฉันจะยังไม่เห็นอะไรมาก แต่ฉันดีใจนะที่พวกเราจะถึงแล้ว...>
         ```
         ```
-        Dante: <Speaking of which, our destination was…>
+        Dante: <Speaking of which, our destination was...>
         ดันเต้: <แต่จะว่าไป... ที่ ๆ เราไปเนี้ย...>
         ```
 
@@ -186,7 +186,7 @@
         <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        Vergilius: Our current destination is…
+        Vergilius: Our current destination is...
         วอร์จิลิอุส: ที่ ๆ เราจะไปในครั้งนี้ก็คือ...
         ```
         ```
@@ -271,7 +271,7 @@
         <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        Sinclair: That’s…!
+        Sinclair: That’s...!
         ซินแคร์: อะ เห้อ-เหอ นั่นมัน...!
         ```
 
@@ -344,7 +344,7 @@
         <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        Ishmael: Wait, wait… It can't be my turn already...!
+        Ishmael: Wait, wait... It can't be my turn already...!
         อิชมาเอล: เดี๋ยวก่อน ต้องไม่ใช่แบบนี้... มันต้องยัง-ไม่เป็นตาของฉันสิ...!
         ```
 
@@ -364,7 +364,7 @@
         <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        Ishmael: I… No, we're still not ready for this...
+        Ishmael: I... No, we're still not ready for this...
         อิชมาเอล: ฉันน่ะ... ไม่-เรายังไม่พร้อมกับเรืองนี้... 
         ```
 
@@ -382,7 +382,7 @@
         <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        Ishmael: N-no. Uh... give me a moment... I need some time to think…
+        Ishmael: N-no. Uh... give me a moment... I need some time to think...
         อิชมาเอล: ป-เปล่านี้ อา... ขอเวลาฉันสักเดี๋ยว... ฉันต้องการเวลาคิดสักหน่อย...
         ```
 
@@ -484,7 +484,7 @@
             เหล่าคนบาป-พากันคุยอย่างหิวกระหายเกี่ยวกับสิ่งที่พวกเขาอยากทำ
             ```
             ```
-            It was nice to see them excited for once, but…
+            It was nice to see them excited for once, but...
             มันเป็นเรื่องดี-ที่เห็นพวกเขาตื่นเต้นบ้าง แต่ว่า... 
             ```
 
@@ -604,7 +604,256 @@
             ```
 
         ---
+
+    * **Episode: 2 | ตอนที่ 2<br>Location: ??? | สถานที่อับชื่นและมืดมิด**
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
         
+        ```
+        Don Quixote: This cannot be... How art we to enjoy our vacaciones at a locale such as this?
+        ดอน กิโฆเต้: เป็นไปไม่ได้... พวกเราจะสนุกกับ-เวเคชั่น-ที่นี้หรอ?
+        ```
+
+        ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Gregor: This may come as a surprise to you, Don Quixote... But Vergilius never mentioned that we’re here on a vacation.
+        เกรกอร์: นี้อาจจะเซอร์ไพรซ์เธอนะดอนกิโฆเต้... แต่วอร์จิลิอุสไม่เคยบอกว่าเรา *ถอนหายใจ* จะมานี้เพื่อพักร้อนเลยสักคำ
+        ```
+
+        ---
+
+        <img src="../images/Ryoshu.png" alt="Ryoshu" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Ryoshu: Well... it is rather quaint. NB.
+        เรียวชู: แต่ก็... ดูแปลกใช่ได้ ไม่เลว-นี้
+        ```
+
+        ---
+
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Rodion: Aw~ What was the point of showing us that beautiful beach earlier, then?
+        โรเดียน: อ้าา~ แล้วจะให้เราดูทะเลสุดสวยนั้นเมื่อกี้ไปทำไมเนี้ย? 
+        ```
+
+        ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Sinclair: Right... I wish I never even saw the beach, then I wouldn’t be so disappointed...
+        ซินแคร์: ถูกต้องเลยครับ... รู้งี้สู้ไม่เห็นดีกว่า จะได้ไม่ต้องผิดหวังขนาดนี้... 
+        ```
+
+        ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Don Quixote: Hark! Right thither is the afreseen beach!
+        ดอน กิโฆเต้: ฟังสิ! เบื้องหน้าตรงนั้น-มีทะเลอันยิ่งใหญ่ที่ถูกกล่าวขานในนิทานอยู่ด้วยอ้ะ!
+        ```
+        ```
+        Don Quixote: Wherefore art we not journeying in that direction?! Its air appears pristine, its skies clear!
+        ดอน กิโฆเต้: <*ถีงนี้>
+        ```
+
+        ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Faust: Because that's not our destination.
+        เฟาสท์: 
+        ```
+
+        ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Don Quixote: This cannot be...
+        ดอน กิโฆเต้: 
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            The Sinners' faces grew dark with disappointment.
+            ```
+            ```
+            Can’t say that I wasn’t a little excited to have some proper rest myself, but...
+            ```
+
+        ---
+
+        ```
+        Dante: <I had a feeling this was going to happen...>
+        ```
+        ```
+        Dante: <S-so, where is this, exactly?>
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            It’d be in everyone’s interest to focus on what's next.
+            ```
+
+        ---
+
+        ```
+        Faust: This is...
+        ```
+
+        ---
+
+        ```
+        Location:Backstreets of District 21
+        ```
+
+
+        ---
+
+        ```
+        Ishmael: ...District 21. Backstreets of U Corp... Haah... Dammit, we're really not ready for this.
+        ```
+
+        ---
+
+        ```
+        Faust: ...Yes.
+        ```
+
+        ---
+
+        ```
+        Dante: <So that’s why there hasn’t been congestion since the tunnel? Because we’re not in a Nest?>
+        ```
+
+        ---
+
+        ```
+        Faust: That depends on the Nest and their Backstreets, so such generalizations are not encouraged.
+        ```
+        ```
+        Faust: That seems to be the case this time, however.
+        ```
+
+        ---
+
+        ```
+        Hong Lu: Is that a private beach over there? The water... its colors are very different from this side's.
+        ```
+
+        ---
+
+        ```
+        Outis: I see. A boundary, as though hewn by a blade. Those are telltale signs of the place's nature...
+        ```
+
+        ---
+
+        ```
+        Faust: Indeed, this is...
+        ```
+
+        ---
+
+        ```
+        Ishmael: ...The Great Lake. That’s just how it has always been. You can assume that a well-maintained vacation spot like that... is usually Nest territory.
+        ```
+
+        ---
+
+        ```
+        Faust: My explanations keep getting hijacked.
+        ```
+
+        ---
+
+        ```
+        Dante: <Does this place count as the Backstreets when it's so open?>
+        ```
+
+        ---
+
+        ```
+        Faust: The definition of Backstreets isn't limited to literal streets between buildings. It refers to all territories within districts not embraced by the Nests.
+        ```
+
+        ---
+
+        ```
+        Dante: <Right...>
+        ```
+
+        ---
+
+        ```
+        Heathcliff: Look at all this minging rubbish, the place is in shambles. I’d be gobsmacked if this weren’t the Backstreets.
+        ```
+
+        ---
+
+        ```
+        Don Quixote: Oho! Behold, hither is a rather useful-
+        ```
+        ```
+        Don Quixote: ......
+        ```
+
+        ---
+
+        ```
+        Heathcliff: What? Finish your sentence!
+        ```
+
+        ---
+
+        ```
+        Don Quixote: ...It moved.
+        ```
+
+        ---
+
+        ```
+        Heathcliff: What?
+        ```
+
+        ---
+
+        ```
+        Don Quixote: This radio... it moved! Do the radios of District 21 scamper about?
+        ```
+
+        ---
+
+        ```
+        Heathcliff: Wha... What are you on abou- Woah?!
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            At Heathcliff's cry, everyone turned towards a certain pile of trash.
+            ```
+            ```
+            And there it was, all of a sudden... a monster.
+            ```
+        
+        ---
 ---
 
 ### เพิ่มเติม

@@ -538,7 +538,7 @@
 
             ```
             The formerly-on-track bus suddenly swerved, and everyone was thrown around the bus as is often the case.
-            <*ถึงนี้>
+            อยู่ ๆ บัส-ที่เคยวิ่งอยู่บนทางก็หักเลี้ยวอย่างกระทันหัน ก่อนที่ทุกคน-จะถูกเหวี่ยงไปมาภายในบัสเหมือนทุกครั้ง
             ```
 
         ---
@@ -546,8 +546,8 @@
         <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        Don Quixote: Owowow… What treachery is this? An ambush?!
-        ดอน กิโฆเต้: 
+        Don Quixote: Owowow... What treachery is this? An ambush?!
+        ดอน กิโฆเต้: โอ้วอึก-โอ้วอะ-อะหะเยี้ย-หื้อ... *ถอนหายใจ* นี้มันอะไกัน? การซุ้มโจมตีงั้นหรอ?!  
         ```
 
         ---
@@ -556,7 +556,7 @@
 
         ```
         Vergilius: No. This is our stop.
-        วอร์จิลิอุส: 
+        วอร์จิลิอุส: ไม่หรอก หื้อ... *ถอนหายใจแบบได้ใจ* นี้คือที่ ๆ เรา จะหยุดรถกัน ตรงนี้ยังไงล่ะพวกแก
         ```
 
         ---
@@ -566,7 +566,8 @@
         * เสียงในหัว
 
             ```
-            The Sinners got to their feet one by one, groaning with pain…
+            The Sinners got to their feet one by one, groaning with pain...
+            คนบาปค่อย ๆ ลุกขึ้นมาทีละคน พร้อมกับเสียงคร่ำครวญของความเจ็บปวด...
             ```
 
         ---
@@ -574,13 +575,13 @@
         <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        Rodion: W-what the…
+        Rodion: W-what the...
+        โรเดียน: อ-อะไรเนี้ย...
         ```
 
         ---
 
         **Location: ??? | ที่ไหนสักแห่ง**
-
 
         ---
 
@@ -588,7 +589,7 @@
 
         ```
         Don Quixote: WHAT IN THE NAME OF THE WINGS?!!!!
-        ดอน กิโฆเต้: 
+        ดอน กิโฆเต้: นี้มันบ้าอะไรวะเนี้ย?!!!!
         ```
 
         ---
@@ -599,6 +600,8 @@
 
             ```
             Only the despairing cries of Sinners echoed in the dark and damp view outside the windows.
+            มีเพียงเสียงกรีดร้องอันหดหู่ของคนบาป-ที่ดังก้องไปทั่วทัศนียภาพอันมืดมิด และอับชื้นนอกหน้าต่าง
+            ```
 
         ---
         

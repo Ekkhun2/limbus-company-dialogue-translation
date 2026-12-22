@@ -920,6 +920,289 @@
             ```
         
         ---
+
+    * **Episode: 3 | ตอนที่ 3<br>Location: Backstreets of District 21 | เบลคสตรีท ในเขต 21**
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Heathcliff: Haah... So what are these bug-crab-things?!
+        ฮิธคลิฟฟ์: ฮาา... *ถอนหายใจด้วยความเหนื่อย* แล้วไอพวกแมลงปูพวกนี้มันคืออะไรวะ   เนี้ย?!
+        ```
+
+        ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Gregor: Hey now... What are you looking at me for? What makes you think I’d know?
+        เกรกอร์:  หือ *ถอนหายใจด้วยความไม่พอใจ* เดี๋ยวสิ *ถอนหายใจ*... นายจะมองฉันหาอะไร? นายคิดว่าฉันจะรู้หรอ? 
+        ```
+
+        ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Heathcliff: I wasn’t even gawking at you! You’re paranoid, that’s what! Can't even talk about bugs around this guy...
+        ฮิธคลิฟฟ์: ฉันไม่ได้จ้องแกเลยด้วยซ้ำ! แกแค่หลอนไปเองทั้งหมดก็แค่นั้น! พูดถึงแมลงไม่ได้เลย... 
+        ```
+
+        ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Gregor: Ugh...
+        เกรกอร์: *ฉุน*... 
+        ```
+
+        ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Ishmael: ...They're trash crabs.
+        อิชมาเอล: ...มันคือปูขยะ
+        ```
+
+        ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Dante: <They're what?>
+        ดันเต้: <มัน-คือ'ไรนะ?>
+        ```
+
+        * เสียงในหัว
+
+            ```
+            Ishmael interjected all of a sudden.
+            อิชมาเอลแทรกขึ้นมาอย่างกระทันหัน
+            ```
+
+        ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Ishmael: Trash crabs. They collect trash or scrap like that on their shells, and use them as their homes and weapons.
+        อิชมาเอล: เห่อ *ถอนหายใจ* ปูขยะ พวกมันเก็บขยะหรือเศษสักอย่างอะไรสักอย่างมารวมที่กระดองมัน และใช้มันเป็นอาวุธและที่อยู่
+        ```
+        ```
+        Ishmael: They’re a tiresome lot... They ambush people working by the waters, attack those wandering in the area, and their numbers grow by the day...
+        อิชมาเอล: พวกมันเป็นตัวน่ารำคาญมาก... พวกมันจู่โจมคนที่ทำงานบนน้ำ คนที่ผ่านไปผ่านมา และจำนวนของพวกมันนับวันก็ยิ่งเพิ่มมากขึ้น-เป็นตัวปัญหาที่ไม่มีทางแก้ได้...
+        ```
+        ```
+        Ishmael: But they're just one of the innumerable small fries of the Great Lake. What's more important, and more treacherous, is...
+        อิชมาเอล: แต่พวกมัน ก็เป็นแค่เฟรนฟราย-ก้อนหนึ่งจากทะเลสาบยักษ์แห่งนี้ สิ่งที่สำคัญและอันตรายกว่า...
+        ```
+
+        ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Dante: <I-Ishmael?>
+        ดันเต้: <อ-อิชมาเอล?>
+        ```
+
+        * เสียงในหัว
+
+            ```
+            I was about to check in with Ishmael, as I probably shouldn't let this go on for any longer, but...
+            ในขณะที่ฉันกำลังจะเข้าไปหาอิชมาเอล เพราะฉันรู้ตัวอยู่แล้วว่าไม่ควรที่ปล่อยให้เรื่องนี้บานปลายไปมากกว่านี้ แต่จู่ ๆ...
+            ```
+
+        ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Mika: Hey guys~ Already hard at work, huh?
+        มิกะ: สวัสดีค่ะ~ ดูเหมือนจะเจองานหนักกันอยู่สินะคะ?
+        ```
+
+        ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
+        * เสียงในหัว
+
+            ```
+            A couple of people in work overalls seemed to be approaching from a distance.
+            <*ถีงนี้>
+            ```
+
+        ---
+
+        ```
+        Rain: Mika, Mika! They’re our valued customers. Watch your manners…
+        ```
+
+        ---
+
+        ```
+        Mika: Oh… Okay, I guess?
+        ```
+
+        ---
+
+        ```
+        Ryoshu: What’re those R&Ts?
+        ```
+
+        ---
+
+        ```
+        Sinclair: I think she’s calling them Rags and Tags…
+        ```
+
+        ---
+
+        ```
+        Mika: Rain, they’re calling us ragtags… Do I really have to watch my manners?
+        ```
+
+        ---
+
+        ```
+        Rain: Shh, shh…
+        ```
+
+        ---
+
+        ```
+        Outis: They could be enemies. You two! Identify yourselves!
+        ```
+
+        ---
+
+        ```
+        Rain: Have you not been informed about us at all…?
+        ```
+
+        ---
+
+        ```
+        Outis: No, not at all. That's why I'm suspicious of you two—coming up with seemingly plausible yet unverifiable identities... Like spies.
+        ```
+
+        ---
+
+        ```
+        Mika: I’m sorry, wouldn’t real spies come up with a more structured approach…?
+        ```
+
+        ---
+
+        ```
+        Faust: Indeed. Outis, they are our cooperators who will be assisting us this time.
+        ```
+
+        ---
+
+        ```
+        Outis: Khm… Then speak sooner next time.
+        ```
+
+        ---
+
+        ```
+        Faust: Pleased to meet you, Mika, Rain. We are LCB, also known as the Limbus Company Bus Department.
+        ```
+
+        ---
+
+        ```
+        Mika: Bus… Right. That’s what that person said, too—you guys are the bus blokes.
+        ```
+
+        ---
+
+        ```
+        Faust: I was informed that the LCC Before Team was here first. By "that person", do you mean…
+        ```
+
+        ---
+
+        ```
+        Rain: Sorry, let me check the business card again… LCC…B. Right, all accounted for.
+        ```
+
+        ---
+
+        ```
+        Mika: Now that we’re clear, why don’t we continue this conversation back at the shop? Let’s take a look at that bus, too.
+        ```
+        ```
+        Mika: This is an awkward place to talk, you know?
+        ```
+
+        ---
+
+        ```
+        Dante: <We're... their customers?>
+        ```
+
+        ---
+
+        ```
+        Gregor: Okay... Care to tell us what we're doing here?
+        ```
+
+        ---
+
+        ```
+        Faust: Our destination, U Corp, is a Nest composed of various nautical structures. Therefore, Mephistopheles in its current form cannot reach there.
+        ```
+
+        ---
+
+        ```
+        Ishmael: And… the Great Lake’s environs are unpredictable.
+        ```
+        ```
+        Ishmael: You’re going to need a ship… that can withstand such capriciousness.
+        ```
+
+        ---
+
+        ```
+        Vergilius: That's right. Which is why we sought out a contract with an adequate shop to modify the bus.
+        ```
+
+        ---
+
+        ```
+        Gregor: Huh… Adequate, you say...?
+        ```
+
+        ---
+
+        ```
+        Vergilius: …Hmph. Let’s go in.
+        ```
+
+        ---
+
+        ```
+        Rodion: Umm… Did our last staff dinner really hit the budget that hard? I thought we were allowed to eat as much as we wanted.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Like Rodya said, looking at the somewhat dilapidated shop made me curious about the company’s finances…
+            ```
+            ```
+            But nothing good could ever come out of this conversation, so I decided to table the thought.
+            ```
+
+    ---
 ---
 
 ### เพิ่มเติม

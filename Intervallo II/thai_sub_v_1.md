@@ -656,11 +656,11 @@
 
         ```
         Don Quixote: Hark! Right thither is the afreseen beach!
-        ดอน กิโฆเต้: ฟังสิ! เบื้องหน้าตรงนั้น-มีทะเลอันยิ่งใหญ่ที่ถูกกล่าวขานในนิทานอยู่ด้วยอ้ะ!
+        ดอน กิโฆเต้: ฟังสิ! ที่ตรงโน้นน่ะ-มีทะเลอันยิ่งใหญ่ที่ถูกกล่าวขานอยู่ด้วยอ้ะ!
         ```
         ```
         Don Quixote: Wherefore art we not journeying in that direction?! Its air appears pristine, its skies clear!
-        ดอน กิโฆเต้: <*ถีงนี้>
+        ดอน กิโฆเต้: แล้วเหตุไฉนเราไม่ผจญภัยที่นั้น?! อากาศก็ดูบริสุทธิ์ ท้องฟ้าก็ปล่อยโปร่งเป็นสีฟ้าคราม!
         ```
 
         ---
@@ -669,7 +669,7 @@
 
         ```
         Faust: Because that's not our destination.
-        เฟาสท์: 
+        เฟาสท์: เพราะนั้นไม่ใช่-ที่หมายของเรา
         ```
 
         ---
@@ -678,179 +678,245 @@
 
         ```
         Don Quixote: This cannot be...
-        ดอน กิโฆเต้: 
+        ดอน กิโฆเต้: ไม่จริง-น่า...
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             The Sinners' faces grew dark with disappointment.
+            หน้าของเหล่าคนบาปดำมืด-ไปด้วยความรู้สึกผิดหวัง
             ```
             ```
             Can’t say that I wasn’t a little excited to have some proper rest myself, but...
+            ปฎิเสธไม่ได้เหมือนกันว่าฉันเอง ตอนแรกก็รู้สึกตื่นเต้นนิดหน่อย-ที่จะได้พัก-เป็นกิจลักษณะสักทีหลังทำงานมานาน แต่ว่า...
             ```
-
-        ---
 
         ```
         Dante: <I had a feeling this was going to happen...>
+        ดันเต้: <ฉันว่าแล้วว่ามันต้องเป็นแบบนี้...>
         ```
         ```
         Dante: <S-so, where is this, exactly?>
+        ดันเต้: <ว-ว่าแต่ ตอนนี้เราอยู่ที่ไหนกัน?>
         ```
-
-        ---
 
         * เสียงในหัว
 
             ```
             It’d be in everyone’s interest to focus on what's next.
+            มันคงดีกว่าถ้าทุกคน-โฟกัสสิ่งที่จะมาถึง
             ```
 
         ---
 
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Faust: This is...
+        เฟาสท์: ที่นี้คือ...
         ```
 
         ---
 
-        ```
-        Location:Backstreets of District 21
-        ```
-
+        **Location: Backstreets of District 21 | เบลคสตรีท ในเขต 21**
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: ...District 21. Backstreets of U Corp... Haah... Dammit, we're really not ready for this.
+        อิชมาเอล: ...เขต 21. เบลคสตรีท... ของยูคอร์ป...
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: ...Yes.
+        เฟาสท์: ...ใช่แล้วค่ะ 
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <So that’s why there hasn’t been congestion since the tunnel? Because we’re not in a Nest?>
+        ดันเต้: <เพราะแบบนั้นเราถึงไม่เจอรถติดตอนที่ออกจากอุโมงค์หรอ? เพราะเราไม่ได้อยู่ในเนสแล้ว?>
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: That depends on the Nest and their Backstreets, so such generalizations are not encouraged.
+        เฟาสท์: เรื่องนั้นก็ขึ้นอยู่กับเนส และเบลคสตรีทของพวกเขาด้วยค่ะ จึงไม่สามารถเหมารวมได้
         ```
         ```
         Faust: That seems to be the case this time, however.
+        เฟาสท์: แต่ยังไงซะ ครั้งนี้ ก็ดูเหมือนจะเป็นแบบนั้นนะคะ
         ```
 
         ---
+
+        <img src="../images/HongLu.png" alt="HongLu" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Hong Lu: Is that a private beach over there? The water... its colors are very different from this side's.
+        ฮงหลู่: ตรงนั้นคือ หาดส่วนตัวหรือขอรับ...? น้ำนั้น-สีของมันดูต่างจากฝั่งนี้มากเลยนะขอรับ
         ```
 
         ---
+
+        <img src="../images/Outis.png" alt="Outis" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Outis: I see. A boundary, as though hewn by a blade. Those are telltale signs of the place's nature...
+        เอาทิส: อ้อ... งี้เอง อณาเขตแบ่งแยกสินะ ถึงจะเจ็บเหมือนมีดบาด แต่ก็คงเป็นสัญญะของที่นี้... 
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: Indeed, this is...
+        เฟาสท์: ใช่ค่ะ ที่นี้...
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: ...The Great Lake. That’s just how it has always been. You can assume that a well-maintained vacation spot like that... is usually Nest territory.
+        อิชมาเอล: ...ทะเลสาปยักษ์ เป็นแบบนั้นมาตั้งนานแล้ว พวกนายก็น่าจะรู้ ว่าจุดพักผ่อนที่ได้รับการดูแลขนาดนั้น... ยังไงก็ต้องเป็นของเนสอยู่แล้ว 
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: My explanations keep getting hijacked.
+        เฟาสท์: การอธิบายของฉัน ถูกขัดไม่หยุดเลย
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <Does this place count as the Backstreets when it's so open?>
+        ดันเต้: <ที่นี้-ถือเป็นส่วนหนึ่งของเบลคสตรีทหรือเปล่า ในเมื่อมันเปิดถึงขนาดนั้น?>
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: The definition of Backstreets isn't limited to literal streets between buildings. It refers to all territories within districts not embraced by the Nests.
+        เฟาสท์: นิยามของเบลคสตรีท ไม่ได้จำกัดความอยู่แค่ถนนจริง ๆ ระหว่างอาคาร-เท่านั้นค่ะ มันหมายถึงทุกเขตแดนภายในเขตที่ไม่ใช่เนส   
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <Right...>
+        ดันเต้: <อ้า-งั้นเองสินะ...>
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: Look at all this minging rubbish, the place is in shambles. I’d be gobsmacked if this weren’t the Backstreets.
+        ฮิธคลิฟฟ์: ดู-ไอพวกขยะเหม็นเน่าพวกนี้สิ-ที่นี้มันยุ่งเยิงชะมัด ฉันคงจะตกใจถ้านี้ไม่ใช่เบลคสตรีท
         ```
 
         ---
+
+        <img src="../images/DonWuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: Oho! Behold, hither is a rather useful-
+        ดอน กิโฆเต้: อุโห้ว! ดูเจ้านี้สิ ที่นี้อาจจะมีประ(โยชน์)- 
         ```
         ```
         Don Quixote: ......
+        ดอน กิโฆเต้: อ้ะ......
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: What? Finish your sentence!
+        ฮิธคลิฟฟ์: อะไร? พูดออกมาให้จบสิ...!
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: ...It moved.
+        ดอน กิโฆเต้: ...มัน-มันขยับ
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: What?
+        ฮิธคลิฟฟ์: ไงนะ?
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: This radio... it moved! Do the radios of District 21 scamper about?
+        ดอน กิโฆเต้: วิทยุนี้... มันขยับด้วยอะ! วิทยุในเขต 21 มันวิ่งไปมาแบบด้วยอ้อ?
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: Wha... What are you on abou- Woah?!
+        ฮิธคลิฟฟ์: หะ... หมายความว่าไง- โว้ว?!
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             At Heathcliff's cry, everyone turned towards a certain pile of trash.
+            ฮิธคลิฟฟ์ร้องออกมา ก่อนที่ทุกคนจะหันไปยังกองขยะที่อยู่ทางเขา
             ```
             ```
             And there it was, all of a sudden... a monster.
+            และจู่ ๆ มันก็มี... ปีศาจออกมา
             ```
         
         ---

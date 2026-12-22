@@ -1021,7 +1021,7 @@
 
         ```
         Mika: Hey guys~ Already hard at work, huh?
-        มิกะ: สวัสดีค่ะ~ ดูเหมือนจะเจองานหนักกันอยู่สินะคะ?
+        มิกะ: ว่างาย~ เจอแค่นี้ก็หืดขึ้นคอกันแล้วงั้นหรอ?
         ```
 
         ---
@@ -1032,67 +1032,97 @@
 
             ```
             A couple of people in work overalls seemed to be approaching from a distance.
-            <*ถีงนี้>
+            สองคนที่ดูเหมือนจะทำงานที่นี้ค่อย ๆ เดินเข้ามาจากระยะไกล
             ```
 
         ---
 
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Rain: Mika, Mika! They’re our valued customers. Watch your manners…
+        Rain: Mika, Mika! They’re our valued customers. Watch your manners...
+        เรน: มิกะ มิกะ! พวกเขาเป็นลูกค้าของเรานะ มีมารยาทหน่อยสิ... 
+        ```
+
+        ---
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
+
+
+        ```
+        Mika: Oh... Okay, I guess?
+        มิกะ: อ้า... งั้นหรอ?
         ```
 
         ---
 
-        ```
-        Mika: Oh… Okay, I guess?
-        ```
-
-        ---
+        <img src="../images/Ryoshu.png" alt="Ryoshu" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ryoshu: What’re those R&Ts?
+        เรียวชู: ผ้าริ้ว? 
         ```
 
         ---
 
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Sinclair: I think she’s calling them Rags and Tags…
+        Sinclair: I think she’s calling them Rags and Tags...
+        ซินแคร์: เหมือนเธอจะเรียกพวกเขา-ว่าผ้าขี้ริ้วน่ะครับ...
         ```
 
         ---
 
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Mika: Rain, they’re calling us ragtags… Do I really have to watch my manners?
+        Mika: Rain, they’re calling us ragtags... Do I really have to watch my manners?
+        มิกะ: เรน พวกมันเรียกเรา-ว่าเป็นผ้าขี้ริ้วเลยนะ... แล้วฉันต้องสนด้วยหรือไง?
         ```
 
         ---
 
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Rain: Shh, shh…
+        Rain: Shh, shh... 
+        เรน: ชู่ ชู่...
         ```
 
         ---
+
+        <img src="../images/Outis.png" alt="Outis" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Outis: They could be enemies. You two! Identify yourselves!
+        เอาทิส: พวกมันอาจเป็นศัตรู เอ้ย! แสดงตัวออกมาซะ! 
         ```
 
         ---
 
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Rain: Have you not been informed about us at all…?
+        Rain: Have you not been informed about us at all...?
+        เรน: คุณไม่ได้รับแจ้งเกี่ยวกับพวกเราเลยหรอครับ...?
         ```
 
         ---
+
+        <img src="../images/Outis.png" alt="Outis" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Outis: No, not at all. That's why I'm suspicious of you two—coming up with seemingly plausible yet unverifiable identities... Like spies.
+        เอาทิส: ไม่ ไม่เลย เพราะงั้นฉันเลยสงสัยพวกเธอสองคน-ที่จู่ ๆ ก็โผล่มาด้วยท่าทีที่ดูน่าเชื่อถือ แต่กลับยืนยันตัวตนไม่ได้... เหมือนสปาย <*ถีงนี้,ยังไม่เสร็จ>
         ```
 
         ---
 
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Mika: I’m sorry, wouldn’t real spies come up with a more structured approach…?
+        มิกะ: 
         ```
 
         ---

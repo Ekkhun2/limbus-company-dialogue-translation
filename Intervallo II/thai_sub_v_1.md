@@ -927,7 +927,7 @@
 
         ```
         Heathcliff: Haah... So what are these bug-crab-things?!
-        ฮิธคลิฟฟ์: ฮาา... *ถอนหายใจด้วยความเหนื่อย* แล้วไอพวกแมลงปูพวกนี้มันคืออะไรวะ   เนี้ย?!
+        ฮิธคลิฟฟ์: ฮาา... *ถอนหายใจด้วยความเหนื่อย* แล้วไอพวกแมลงปูพวกนี้มันคืออะไรวะ เนี้ย?!
         ```
 
         ---
@@ -1284,6 +1284,737 @@
             ```
 
     ---
+
+    * **Episode: 4 | ตอนที่ 4<br>Location: Inside Molar Boatworks | ในร้านโมลาร์ ช่างต่อเรือ**
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Mika: Rain~ I’m going to take a look at this bus, so why don’t you get them to recepti— I mean, entertain the guests?
+        มิกะ: เรน~ เดี๋ยวฉันขอตัวจะไปดูบัสก่อนน้า เพราะงั้นทำไมนายถึงไม่พาพวกเขาไปเอาใบเสร็— ฉันหมายถึงความเพลิดเพลินสำหรับแขกน่ะ? <*ถีงนี้,ยังไม่เสร็จ>
+        ```
+
+        ---
+
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Rain: ...Okay.
+        เรน: ...โอเค
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            The Sinners were led into what appeared to be a workshop packed with tools and various mechanical apparatus.
+            ```
+
+        ---
+
+        ```
+        Outis: Hm. It seems to me that this workshop is capable of making more sophisticated modifications than it initially appeared.
+        ```
+
+        ---
+
+        ```
+        Rain: Ah, you recognize these?
+        ```
+
+        ---
+
+        ```
+        Outis: During the war, it was of utmost importance to have a general understanding of arms and gear workshops.
+        ```
+
+        ---
+
+        ```
+        Rain: Aha…
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            This awkward conversation was cut short by a sudden and deafening noise.
+            ```
+
+        ---
+
+        ```
+        Rain: W-what's that sound?
+        ```
+
+        ---
+
+        ```
+        Faust: ...That was Mephistopheles' scream... or the alarm, rather.
+        ```
+
+        ---
+
+        ```
+        Mika: I'm sorry! I think I did something wrong!
+        ```
+
+        ---
+
+        ```
+        Rain: Are those stomping noises also you, Mika?
+        ```
+
+        ---
+
+        ```
+        Sinclair: Look, outside!
+        ```
+
+        ---
+
+        ```
+        Meursault: They appear to be of the same species as the one we encountered earlier.
+        ```
+
+        ---
+
+        ```
+        Sinclair: T-they do look pretty similar.
+        ```
+
+        ---
+
+        ```
+        Meursault: Hm, they are not "pretty similar", they are indeed of the same species.
+        ```
+
+        ---
+
+        ```
+        Dante: <E-everyone, outside, now!>
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Outside...
+            ```
+
+        ---
+
+        ```
+        Location:Molar Boatworks Entrance
+        ```
+
+
+        ---
+
+            ```
+            A giant enemy crab with a massive shipping container on its back loomed over us.
+            ```
+            ```
+            Well, at least for a brief moment.
+            ```
+            ```
+            We were soon overwhelmed by the sound of heavy metal scraping against the floor.
+            ```
+
+        ---
+
+        ```
+        Outis: Men, spread out!
+        ```
+
+        ---
+
+        ```
+        Heathcliff: Where do we have to get crackin' this time?!
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Just as we were all collectively losing our minds...
+            ```
+
+        ---
+
+        ```
+        Olga: Its noggin, of course.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            A dark figure leapt down from somewhere onto the creature's head.
+            ```
+
+        ---
+
+        ```
+        King Trash Crab: Screeech!
+        ```
+
+        ---
+
+        ```
+        Olga: Sit still... Quit strugglin'!
+        ```
+        ```
+        Olga: Hup!
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            A blinding light and a deafening explosion assault the crab's shell.
+            ```
+
+        ---
+
+        ```
+        GUOOOOOOOOHHHH: GUOOOOOOOOHHHH!
+        ```
+
+        ---
+
+        ```
+        Olga: Hmph.
+        ```
+
+        ---
+
+        ```
+        Sinclair: I-is it fleeing...?
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            The figure leaped gracefully from the back of the fleeing creature and slowly approached us...
+            ```
+
+        ---
+
+        ```
+        Olga: Ha!
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            She squelched over the depressing mudflat in her swim fins and stood before us, a colossal harpoon resting on her shoulder.
+            ```
+
+        ---
+
+        ```
+        Olga: Right, so you lot are... the bus people that fella mentioned?
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            After some time passed...
+            ```
+
+        ---
+
+        ```
+        Location:Inside Molar Boatworks
+        ```
+
+
+        ---
+
+        ```
+        Faust: Allow me to formally introduce them, with Olga this time.
+        ```
+        ```
+        Faust: They are from the Molar Boatworks, here to help us with 'modifications' for Mephistopheles.
+        ```
+
+        ---
+
+        ```
+        Olga: Woah... We're getting a whole intro and everything? Color me flattered.
+        ```
+
+        ---
+
+        ```
+        Rain: Big Sis, they're still our dear customers! We should watch our...
+        ```
+
+        ---
+
+        ```
+        Olga: Aw, come on! I didn't do nothing wrong, did I? Bugger, I didn't even do anything yet!
+        ```
+
+        ---
+
+        ```
+        Rain: Sigh… 'Yet' being the keyword here...
+        ```
+        ```
+        Rain: Our business just opened, so there's nothing wrong with being a little careful.
+        ```
+
+        ---
+
+        ```
+        Vergilius: ...I'd imagine the sudden switch in your career path couldn't have been easy. Was it manageable...
+        ```
+        ```
+        Vergilius: ...Olga, Grade 5 Fixer.
+        ```
+
+        ---
+
+        ```
+        Olga: Well~
+        ```
+
+        ---
+
+        ```
+        Don Quixote: F I X E R ? !
+        ```
+
+        ---
+
+        ```
+        Olga: W-wha?
+        ```
+
+        ---
+
+        ```
+        Don Quixote: Thou'rt a Fixer?! I thought I had caught scent of a noble one! Wherefore hast thou strayed from the path of a Fixer? The life of a Fixer must have been a grueling one, surely? Where was thy most prolific district?! Which Association and which test hast thou taken to rise to become a Grade 5 Fixer? A workshop exam at Tres Association, indeed? Hmm? Hmm?
+        ```
+
+        ---
+
+        ```
+        Vergilius: …….
+        ```
+
+        ---
+
+        ```
+        Don Quixote: Fine, yes I understand...!
+        ```
+
+        ---
+
+        ```
+        Vergilius: I apologize, Olga. Soon there will be peace and quiet.
+        ```
+
+        ---
+
+        ```
+        Olga: The Red Gaze...
+        ```
+        ```
+        Olga: Gree...tings? I guess? Blimey, it's been so long since I had to be so polite!
+        ```
+
+        ---
+
+        ```
+        Vergilius: Well, that's polite enough.
+        ```
+        ```
+        Vergilius: It seems that people have been returning one by one from the books since the incident at the 'Library'.
+        ```
+        ```
+        Vergilius: How was it for you?
+        ```
+
+        ---
+
+        ```
+        Olga: Same story here~ One moment I was like 'Huhn? Am I dead?' And next, I'm suddenly waking up somewhere around here!
+        ```
+        ```
+        Olga: No Mika, no Rain, stomach hankerin', thought I should grab myself a nosh, so~
+        ```
+        ```
+        Olga: ...And uh... how'd it go again?
+        ```
+
+        ---
+
+        ```
+        Rain: A trash crab appeared, you fashioned a few things around you into a weapon, smashed its head in, turned it into a barbecue, Bob's your uncle.
+        ```
+
+        ---
+
+        ```
+        Olga: And Fanny's your aunt~ Tasted like arse, though.
+        ```
+
+        ---
+
+        ```
+        Rain: Then you started selling scrap metal from the back of those crabs.
+        ```
+
+        ---
+
+        ```
+        Olga: Haah~ Okay, Rain. How about I leave the storytelling to you, yeah?
+        ```
+
+        ---
+
+        ```
+        Rodion: Hm~ That Olga lady's got a pretty flippant personality, huh?
+        ```
+
+        ---
+
+        ```
+        Dante: <Yeah, Rodya. Like someone else I know.>
+        ```
+
+        ---
+
+        ```
+        Rodion: Uhuhu, I have no idea who you're talking about~
+        ```
+
+        ---
+
+        ```
+        Olga: Ohoho? What's this? That's a... prosthetic head, innit?
+        ```
+
+        ---
+
+        ```
+        Rain: Big Sis, we'll be here all day if you keep derailing...
+        ```
+
+        ---
+
+        ```
+        Olga: Tsk, okay. I gotcha, I gotcha.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            The woman they called Olga fell back, clicking her tongue...
+            ```
+            ```
+            ...And a man they called Rain came forward, bringing us up to speed.
+            ```
+            ```
+            He was a Fixer, working alongside Olga and Mika until they were all sucked into the Library, getting wrapped up in these things called receptions...
+            ```
+            ```
+            And just when he thought he was a goner, he suddenly came to, began wandering, and found Olga...
+            ```
+            ```
+            They began collecting scrap metal together, with Mika joining along the way, and ended up running a workshop almost like they used to run the office back in the old days.
+            ```
+
+        ---
+
+        ```
+        Vergilius: ...Hm. So there wasn't any particular order in which they were returned from the book.
+        ```
+        ```
+        Vergilius: ...The patterns have yet to reveal themselves to me.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Vergilius muttered something to himself, looking at Faust who stood near him...
+            ```
+
+        ---
+
+        ```
+        Faust: ......
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Faust nodded silently.
+            ```
+
+        ---
+
+        ```
+        Ishmael: ......
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            I knew that there was something between the two of them, but it was always about something apocryphal that I couldn't even begin to understand...
+            ```
+            ```
+            ...Besides, I was starting to get worried about Ishmael, who was growing increasingly distraught. It was about time I talked to her about her sudden change.
+            ```
+
+        ---
+
+        ```
+        Dante: <I-Ishmael, so you've been here before? It looked like you recognized those crabs from earlier.>
+        ```
+
+        ---
+
+        ```
+        Ishmael: ...Yes. Is that a problem?
+        ```
+
+        ---
+
+        ```
+        Dante: <Huh? No... not really.>
+        ```
+        ```
+        Dante: <I'm just wondering how they taste. It sounds like people eat those crabs.>
+        ```
+
+        ---
+
+        ```
+        Ishmael: I can see plain as day what you're trying to do with that inane question, but...
+        ```
+        ```
+        Ishmael: I'll entertain it anyway. Yes. I've had it more than a few times as crab chowder.
+        ```
+        ```
+        Ishmael: It was a pretty digestible flavor, once I got past the vomit traveling back up my esophagus.
+        ```
+        ```
+        Ishmael: Does that answer your question?
+        ```
+
+        ---
+
+        ```
+        Dante: <Uh... yeah. T-thanks?>
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Yeah, I didn't think that was the best question I could've come up with, but... her reception was much colder than I'd expected...
+            ```
+
+        ---
+
+        ```
+        Sinclair: So... that thing is edible, huh... Eugh, it almost looks like an A-Abnormality or a Distortion.
+        ```
+
+        ---
+
+        ```
+        Dante: <No, I don't think that's an Abnormality or a Distortion.>
+        ```
+
+        ---
+
+        ```
+        Sinclair: Really? Then...
+        ```
+
+        ---
+
+        ```
+        Faust: Since Dante can distinguish between an Abnormality and a Distortion, they were able to tell without me explaining.
+        ```
+        ```
+        Faust: They are living organisms. Mutants, if you will. Theoretically speaking, there shouldn't be any problem with ingesting them.
+        ```
+
+        ---
+
+        ```
+        Hong Lu: Grandmother used to collect mutated animals, too. I've never seen anything like this one, though—what a priceless experience!
+        ```
+
+        ---
+
+        ```
+        Mika: Yep, so they're pretty much our daily grub!
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            The woman they called Mika was walking over from inside the boat workshop, an inscrutable look on her face.
+            ```
+
+        ---
+
+        ```
+        Olga: Mika! So how much of it do we gotta work on 'ere?
+        ```
+
+        ---
+
+        ```
+        Mika: You know, there's this thing that my father who worked in a workshop used to say.
+        ```
+        ```
+        Mika: The whole shebang.
+        ```
+
+        ---
+
+        ```
+        Heathcliff: What, all the way down to the engines, or something like that?
+        ```
+
+        ---
+
+        ```
+        Mika: No, not that far. ...I won't dare go tinkering with that thing, either.
+        ```
+        ```
+        Mika: I saw the internals of the bus, and... it's on a whole 'nother level of complexity.
+        ```
+        ```
+        Mika: But yeah, pretty much everything else has to be changed. No floatation device, no propellers, no steering gear, nothing.
+        ```
+
+        ---
+
+        ```
+        Dante: <So... what do we do now?>
+        ```
+
+        ---
+
+        ```
+        Faust: This was to be expected. Please present us with a solution.
+        ```
+
+        ---
+
+        ```
+        Mika: Did the manager say something? Or do they just tick-tock sometimes? Well, anyway.
+        ```
+        ```
+        Mika: We do have a plan to fix it. What we lack are the parts.
+        ```
+
+        ---
+
+        ```
+        Gregor: Parts for the bus... What, do you need us to collect scrap or something?
+        ```
+
+        ---
+
+        ```
+        Mika: Yep, exactly. And from what I've seen so far, I'm certain you and your company are... cut out for the job.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            With that, Mika pointed away...
+            ```
+            ```
+            Toward where the trash crabs were.
+            ```
+
+        ---
+
+        ```
+        Mika: Defeat the trash crabs, and you should be able to collect the scrap they're carrying.
+        ```
+
+        ---
+
+        ```
+        Gregor: ...How many do we need to kill?
+        ```
+
+        ---
+
+        ```
+        Mika: Uh... a lot?
+        ```
+
+        ---
+
+        ```
+        Gregor: Haah... Of course. That's what we're here for, isn't it?
+        ```
+
+        ---
+
+        ```
+        Vergilius: Precisely.
+        ```
+        ```
+        Vergilius: Your job at this stop is to collect parts to modify the bus. It's a far simpler and easier job than retrieving a Golden Bough.
+        ```
+        ```
+        Vergilius: Now then, while I converse with our cooperators...
+        ```
+        ```
+        Vergilius: Everyone, to the beach.
+        ```
+
+        ---
+
+        ```
+        Don Quixote: That is no beach...
+        ```
+
+        ---
+
+        ```
+        Ishmael: ...Yes, it is. Even that mudflat is a part of the Great Lake... also known as the sea.
+        ```
+
 ---
 
 ### เพิ่มเติม

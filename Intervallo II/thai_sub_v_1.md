@@ -1291,7 +1291,7 @@
 
         ```
         Mika: Rain~ I’m going to take a look at this bus, so why don’t you get them to recepti— I mean, entertain the guests?
-        มิกะ: เรน~ เดี๋ยวฉันขอตัวจะไปดูบัสก่อนน้า เพราะงั้นทำไมนายถึงไม่พาพวกเขาไปเอาใบเสร็— ฉันหมายถึงความเพลิดเพลินสำหรับแขกน่ะ? <*ถีงนี้,ยังไม่เสร็จ>
+        มิกะ: เรน~ เดี๋ยวฉันจะขอตัวไปดูบัสก่อนน้า เพราะงั้นนายช่วยต้อน(รับ)— อืม... หมายถึง เอนเตอร์เทนพวกแขก?
         ```
 
         ---
@@ -1300,273 +1300,380 @@
 
         ```
         Rain: ...Okay.
-        เรน: ...โอเค
+        เรน: ...อา งั้นก็ได้
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             The Sinners were led into what appeared to be a workshop packed with tools and various mechanical apparatus.
+            พวกคนบาป-ถูกพาตัวเข้าไปในสถานที่ที่ดูเหมือนห้องทำงาน-ที่เต็มไปด้วยเครื่องไม้เครื่องมือ และอุปกรณ์เชิงกลหลายชิ้น
             ```
 
         ---
 
+        <img src="../images/Outis.png" alt="Outis" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Outis: Hm. It seems to me that this workshop is capable of making more sophisticated modifications than it initially appeared.
+        เอาทิส: ฮา... *ถอนหายใจด้วยความตกตะลึง* ดูเหมือนว่าที่นี้ จะสามารถปรับเปลี่ยนแก้ไขได้ซับซ้อนกว่าที่มันเห็นแฮะ 
         ```
 
         ---
+
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rain: Ah, you recognize these?
+        เรน: อ้า คุณรู้จัก(พวกนี้)ด้วยหรอครับ? 
         ```
 
         ---
+
+        <img src="../images/Outis.png" alt="Outis" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Outis: During the war, it was of utmost importance to have a general understanding of arms and gear workshops.
+        เอาทิส: ระหว่างสงคราม-มันเป็นเรื่องสำคัญที่สุดที่ต้องมีความเข้าใจ เกี่ยวกับสถานซ่อมอาวุธ และอุปกรณ์
         ```
 
         ---
 
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Rain: Aha…
+        Rain: Aha...
+        เรน: อ้า...
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             This awkward conversation was cut short by a sudden and deafening noise.
+            บนสนทนานี้-ที่กระอักกระอ่วนถูกตัดจบ-ด้วยเสียงดังที่จู่ ๆ ก็ดังขึ้น
             ```
 
         ---
 
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Rain: W-what's that sound?
+        เรน: น-นี้มันเสียงอะไรอะ?
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: ...That was Mephistopheles' scream... or the alarm, rather.
+        เฟาสท์: ...เป็นเสียงร้องของเมฟิสโตเฟเลสน่ะ... หรือไม่ ก็เสียงเตือนภัยอะไรแบบนั้น 
         ```
 
         ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: I'm sorry! I think I did something wrong!
+        มิกะ: ขอโทษค่ะ! หนูคิดว่าน่าจะทำอะไรผิดไป!
         ```
 
         ---
+
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rain: Are those stomping noises also you, Mika?
+        เรน: แล้วไอเสียงกระทืบนี้ ก็เป็นของเธอหรือไง มิกะ?
         ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sinclair: Look, outside!
+        ซินแคร์: นี้ทุกคน มองไปข้างนอก!
         ```
 
         ---
+
+        <img src="../images/Meursault.png" alt="Meursault" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Meursault: They appear to be of the same species as the one we encountered earlier.
+        เมอร์โซลท์: ดูเหมือนจะเป็นชนิดเดียวกัน-กับที่สู้เมื่อกี้นะครับ
         ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sinclair: T-they do look pretty similar.
+        ซินแคร์: พ-พวกมันดูเหมือนกันมากเลย
         ```
 
         ---
+
+        <img src="../images/Meursault.png" alt="Meursault" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Meursault: Hm, they are not "pretty similar", they are indeed of the same species.
+        เมอร์โซลท์: หืม พวกมันไม่ใช่แค่ "เหมือน" แต่พวกมันคือสปีชีส์เดียวกันเลยต่างหากครับ
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <E-everyone, outside, now!>
+        ดันเต้: <ท-ทุกคน ออกไปข้างนอก เดี๋ยวนี้!>
         ```
-
-        ---
 
         * เสียงในหัว
 
             ```
             Outside...
+            ข้างนอก...
             ```
 
         ---
 
-        ```
-        Location:Molar Boatworks Entrance
-        ```
-
+        **Location: Molar Boatworks Entrance | ทางเข้าอู่ซ่อมโมลาร์**
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
+        * เสียงในหัว
 
             ```
             A giant enemy crab with a massive shipping container on its back loomed over us.
+            ปูศัตรูบิ๊กเบิ้ม-ที่มีคอนเทนเนอร์อยู่บนหลัง-ตั้งตระหง่านอยู่เหนือเรา
             ```
             ```
             Well, at least for a brief moment.
+            แต่อย่างน้อย-ก็เป็นแค่ช่วงเวลาสั้น ๆ
             ```
             ```
             We were soon overwhelmed by the sound of heavy metal scraping against the floor.
+            ก่อนที่พวกเราจะปวดหู-จนทนไม่ได้กับเสียงเหล็กขนาดใหญ่ที่ลากไปกับพื้น
             ```
 
         ---
 
+        <img src="../images/Outis.png" alt="Outis" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Outis: Men, spread out!
+        เอาทิส: ทหารแยกตัวออกไป!
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: Where do we have to get crackin' this time?!
+        ฮิธคลิฟฟ์: อือ... *หายใจด้วยความตื่นตระหนก* แล้วรอบนี้เราต้องซัดมันตรงไหนกันล่ะ?!
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             Just as we were all collectively losing our minds...
+            ในขณะที่พวกเรากำลังค่อย ๆ เสียสติ...
             ```
 
         ---
 
+        <img src="../images/None_Extra.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Olga: Its noggin, of course.
+        โอก้า: หัวของมัน ก็แน่อยู่แล้วไม่ใช่หรือไง
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             A dark figure leapt down from somewhere onto the creature's head.
+            ร่างสีดำกระระโจนลงมาจากที่ไหนสักแห่งลงบนหัวของเจ้าสัตว์ประหลาด
             ```
 
         ---
 
+        <img src="../images/None_Extra.png" alt="KingTrash" width="100" style="display: block; margin: 0 auto;">
+
         ```
         King Trash Crab: Screeech!
+        ราชาขยะเปียก: เกี๊ยดดดด!
         ```
 
         ---
+
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: Sit still... Quit strugglin'!
+        โอก้า: เห้อ... *ถอนหายใจลำคอ* อยู่นิ่ง ๆ ซะทีสิ... แล้วก็หยุดขัดขืนได้แล้ว!
         ```
-        ```
+        ``` 
         Olga: Hup!
+        โอก้า: ฮึด!
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             A blinding light and a deafening explosion assault the crab's shell.
-            ```
+            แสงสว่าง และระเบิดที่ดังจนแทบหูดับ-โจมตีไปที่เปลือกของเจ้าหนองน้ำอย่างจัง ๆ
+            ``` 
 
         ---
 
+        <img src="../images/์None_Extra.png" alt="KingTrash" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        GUOOOOOOOOHHHH: GUOOOOOOOOHHHH!
+        King Trash Crab: GUOOOOOOOOHHHH!
+        ราชาขยะเปียก: กุ๊กกกกกกกกกกกกก!
         ```
 
         ---
+
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: Hmph.
+        โอก้า: หื้มอือ
         ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sinclair: I-is it fleeing...?
+        ซินแคร์: ม-มันกำลังหนีไป...?
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             The figure leaped gracefully from the back of the fleeing creature and slowly approached us...
+            ร่างนั้นกระโจนลงมา-จากหลังของสัตว์ประหลาดที่วิ่งไป และค่อย ๆ เดินมาหาพวกเรา...
             ```
 
         ---
 
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Olga: Ha!
+        โอก้า: อึก-ฉื้ออาา! *เสียงเหมือนโยนอะไรสักอย่าง คาดว่าน่าจะเป็นอวนจับปลา*
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             She squelched over the depressing mudflat in her swim fins and stood before us, a colossal harpoon resting on her shoulder.
+            เธอเดินย่ำไปบนหาดโคลนที่ดูหดหู่ด้วยตื่นกบที่สวมอยู่ ก่อนจะหยุดยืน และมองตรงมาที่หน้าเรา พร้อมกับปืนยิงฉมวกที่ประทับอยู่บนบ่าเธอ   
             ```
 
         ---
 
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Olga: Right, so you lot are... the bus people that fella mentioned?
+        โอก้า: ถ้าอย่างงั้น พวกนายทั้งหมดก็คือ... คนจากบัสที่ว่า?
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             After some time passed...
+            หลังจากผ่านไปสักพัก...
             ```
 
         ---
 
-        ```
-        Location:Inside Molar Boatworks
-        ```
-
+        **Location: Inside Molar Boatworks | ในร้านโมลาร์ ช่างต่อเรือ**
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: Allow me to formally introduce them, with Olga this time.
+        เฟาสท์: ขอแนะนำให้รู้จัก โอก้าผู้ร่วมงานของเรานะคะ
         ```
         ```
         Faust: They are from the Molar Boatworks, here to help us with 'modifications' for Mephistopheles.
+        เฟาสท์: เธอเป็นคนจากโมลาร์อู่ซ่อมเรือ และมาที่นี้เพื่อช่วยเรา 'ปรับแต่' เมฟิสโตเฟเลส-ให้สามารถใช้เป็นเรือได้
         ```
 
         ---
+
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: Woah... We're getting a whole intro and everything? Color me flattered.
+        โอก้า: แหมแหม... นี้พวกเราได้รับการแนะนำตัวด้วยหรอ? ฮาฮา *ขำ* อ้า-รู้สึกเป็นเกียรติจังเลย/ทำเอาเขินเลยนะเนี้ย  
         ```
 
         ---
+
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rain: Big Sis, they're still our dear customers! We should watch our...
+        เรน: พี่ครับ ยังไงพวกเขาก็ยังเป้นลูกค้าของเรานะ! ต้องระวังคำพูดหน่อย...
         ```
 
         ---
 
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Olga: Aw, come on! I didn't do nothing wrong, did I? Bugger, I didn't even do anything yet!
+        โอก้า: อู้ว เอาน่า! 
         ```
 
         ---

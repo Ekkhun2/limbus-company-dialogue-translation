@@ -1673,25 +1673,33 @@
 
         ```
         Olga: Aw, come on! I didn't do nothing wrong, did I? Bugger, I didn't even do anything yet!
-        โอก้า: อู้ว เอาน่า! 
+        โอก้า: อู้ว เอาน่า! พี่ก็ยังไม่ได้ทำอะไรผิดเลย? พูดให้ถูกคือยังไม่ทำอะไรเลยด้วยซ้ำ! 
         ```
 
         ---
 
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Rain: Sigh… 'Yet' being the keyword here...
+        Rain: Sigh... 'Yet' being the keyword here...
+        เรน: เห้อ... *ถอนหายใจ* 'ด้วยซ้ำ' ก็พูดไปแล้วไงครับ...
         ```
         ```
         Rain: Our business just opened, so there's nothing wrong with being a little careful.
+        เรน: ธุกิจของเราพึ่งจะเปิดได้ไม่นาน เพราะงั้นจะระวังไว้หน่อยก็ไม่เสียหายนี้ครับ
         ```
 
         ---
 
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Vergilius: ...I'd imagine the sudden switch in your career path couldn't have been easy. Was it manageable...
+        วอร์จิลิอุส: ...<*ถีงนี้>
         ```
         ```
         Vergilius: ...Olga, Grade 5 Fixer.
+        วอร์จิลิอุส: 
         ```
 
         ---
@@ -1721,11 +1729,11 @@
         ---
 
         ```
-        Vergilius: …….
+        Vergilius: .......
         ```
 
         ---
-
+ 'ด้วยซ้ำ'
         ```
         Don Quixote: Fine, yes I understand...!
         ```

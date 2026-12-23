@@ -848,7 +848,7 @@
 
         ---
 
-        <img src="../images/DonWuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: Oho! Behold, hither is a rather useful-
@@ -1113,7 +1113,7 @@
 
         ```
         Outis: No, not at all. That's why I'm suspicious of you two—coming up with seemingly plausible yet unverifiable identities... Like spies.
-        เอาทิส: ไม่ ไม่เลย เพราะงั้นฉันเลยสงสัยพวกเธอสองคน-ที่จู่ ๆ ก็โผล่มาด้วยท่าทีที่ดูน่าเชื่อถือ แต่กลับยืนยันตัวตนไม่ได้... เหมือนสปาย <*ถีงนี้,ยังไม่เสร็จ>
+        เอาทิส: ไม่ ไม่เลยสักนิด เหมือนกับสายลับที่ปลอมแปลงตัวตนให้น่าเชื่อถือ แล้วแฝงตัวเข้ามาซะมากกว่า
         ```
 
         ---
@@ -1121,115 +1121,166 @@
         <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
-        Mika: I’m sorry, wouldn’t real spies come up with a more structured approach…?
-        มิกะ: 
+        Mika: I’m sorry, wouldn’t real spies come up with a more structured approach...?
+        มิกะ: ประทานโทษ ไม่ใช่ว่าสปายจริง ๆ จะเข้าหาด้วยวิธีที่มีระบบกว่านี้หรอคะ...?
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: Indeed. Outis, they are our cooperators who will be assisting us this time.
+        เฟาสท์: ใช่แล้วล่ะเอาทิส พวกเขาทั้งสอง-เป็นผู้ร่วมงานของเราที่จะช่วยเหลือในครั้งนี้
         ```
 
         ---
 
+        <img src="../images/Outis.png" alt="Outis" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Outis: Khm… Then speak sooner next time.
+        Outis: Khm... Then speak sooner next time.
+        เอาทิส: อะ-อืม... ถ้างั้น ก็พูดให้เร็วกว่านี้สิ
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: Pleased to meet you, Mika, Rain. We are LCB, also known as the Limbus Company Bus Department.
+        เฟาสท์: ยินดีที่ได้พบ คุณมิกะ คุณเรน พวกเราคือเอล-ซี-บี หรือแผนก-ลิมบัสคอมเพนี
         ```
 
         ---
 
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Mika: Bus… Right. That’s what that person said, too—you guys are the bus blokes.
+        Mika: Bus... Right. That’s what that person said, too—you guys are the bus blokes.
+        มิกะ: รถบัส... งั้นสินะ เขาก็ว่ามาอย่างงั้น—แล้วก็บอกว่าคุณเป็นพวกรถบัส
         ```
 
         ---
 
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Faust: I was informed that the LCC Before Team was here first. By "that person", do you mean…
+        Faust: I was informed that the LCC Before Team was here first. By "that person", do you mean...
+        เฟาสท์: ฉันได้รับแจ้งมาว่าทีมสำรสวจ เอล-ซี-ซี มาถึงที่นี้ก่อน "เขา" ที่เธอว่าหมายถึง...
         ```
 
         ---
 
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Rain: Sorry, let me check the business card again… LCC…B. Right, all accounted for.
+        Rain: Sorry, let me check the business card again... LCC...B. Right, all accounted for.
+        เรน: โอ้ ขอโทษด้วยนะครับขอผมเช็คนามบัตรสักครู่... เอล-ซี-ซี...บี ใช่ครับ เป็นพวกเขา
         ```
 
         ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: Now that we’re clear, why don’t we continue this conversation back at the shop? Let’s take a look at that bus, too.
+        มิกะ: ทีนี้พวกเราก็บริสุทธิ์แล้วนะ ถ้างั้นทำไมเราถึงไม่ไปคุยกันต่อที่ร้าน? แล้วก็ไปดูบัสนั้นด้วยกันดีล่ะ
         ```
         ```
         Mika: This is an awkward place to talk, you know?
+        มิกะ: ตรงนี้ออกจะอึดอัดไปหน่อยนะที่จะคุยคุณว่าไหม?
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <We're... their customers?>
+        ดันเต้: <นี้เรา... เป็นลูกค้าพวกเขาหรอ?>
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Okay... Care to tell us what we're doing here?
+        เกรกอร์: โอเค... ทีนี้บอกเราสักทีได้ไหม?
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: Our destination, U Corp, is a Nest composed of various nautical structures. Therefore, Mephistopheles in its current form cannot reach there.
+        เฟาสท์: จุดมุ่งหมายของเราในครั้งนี้ คือเนสติดชายทะเลยูคอร์ป ที่    ประกอบไปด้วยโครงสร้างทางทะเลหลายรูปแบบ เพราะอย่างนั้น เมฟิสโตเฟเลสในสภาพปัจจุบัน จึงไม่สามารถไปที่นั้นได้
         ```
 
         ---
 
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Ishmael: And… the Great Lake’s environs are unpredictable.
+        Ishmael: And... the Great Lake’s environs are unpredictable.
+        อิชมาเอล: แล้วก็... พื้นที่โดยรอบ ของทะเลสาปยักษ์ก็ไม่อาจคาดเดา
         ```
         ```
-        Ishmael: You’re going to need a ship… that can withstand such capriciousness.
+        Ishmael: You’re going to need a ship... that can withstand such capriciousness.
+        อิชมาเอล: เธอต้องมีเรือ... ที่สามารถทนความแปรปรวน-แบบนั้นได้
         ```
 
         ---
+
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Vergilius: That's right. Which is why we sought out a contract with an adequate shop to modify the bus.
+        วอร์จิลิอุส: ใช่แล้ว เพราะงั้นเรา-ถึงได้-เสาะหาร้านที่มีฝีมือเพียงพอ มาเป็นคู่สัญญาที่สามารถดัดแปลงรถบัสตามที่ต้องการได้
         ```
 
         ---
 
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Gregor: Huh… Adequate, you say...?
+        Gregor: Huh... Adequate, you say...?
+        เกรกอร์: อ้อ-อออ... พูดว่า เพียงพอหรอ...?
         ```
 
         ---
 
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Vergilius: …Hmph. Let’s go in.
+        Vergilius: ...Hmph. Let’s go in.
+        วอร์จิลิอุส: ...เห่อเออ *เริ่มฉุน* พวกเราไปกันได้แล้ว
         ```
 
         ---
 
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Rodion: Umm… Did our last staff dinner really hit the budget that hard? I thought we were allowed to eat as much as we wanted.
+        Rodion: Umm... Did our last staff dinner really hit the budget that hard? I thought we were allowed to eat as much as we wanted.
+        โรเดียน: อืมอื้ออ... นี้ค่าดินเนอร์ครั้งที่แล้วของเราแรงขนาดนั้นเลยหรอ? ฉันก็นึกว่าเราจะกินเท่าไหร่ก็ได้ตามที่เราอยากกินซะอีก
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
-            Like Rodya said, looking at the somewhat dilapidated shop made me curious about the company’s finances…
+            Like Rodya said, looking at the somewhat dilapidated shop made me curious about the company’s finances...
+            อย่างที่โรดย่าพูดไม่มีผิด พอมองร้านที่ทรุดโทรม และจะพังแหล่ไม่พังแล่แล้ว ก็ทำเอาฉันเริ่มสงสัย-เกียวกับทุนบริษัทที่ให้มาเลย...
             ```
             ```
             But nothing good could ever come out of this conversation, so I decided to table the thought.
+            แต่ถึงพูดไปก็ไม่มีอะไรดีขึ้น ฉันเลยตัดสินใจที่พับเก็บความคิดนั้นเอาไว้ก่อน 
             ```
 
     ---

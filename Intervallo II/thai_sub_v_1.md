@@ -1695,95 +1695,135 @@
 
         ```
         Vergilius: ...I'd imagine the sudden switch in your career path couldn't have been easy. Was it manageable...
-        วอร์จิลิอุส: ...<*ถีงนี้>
+        วอร์จิลิอุส: ...หือ *หายใจในลำคอ* การที่จู่ ๆ ก็ต้องเปลี่ยนงานอย่างกระทันหันคงไม่ง่ายเลยใช่ไหมล่ะ จัดการได้หรือเปล่า...
         ```
         ```
         Vergilius: ...Olga, Grade 5 Fixer.
-        วอร์จิลิอุส: 
+        วอร์จิลิอุส: ...โอก้า-ฟิกเซอร์ระดับ 5
         ```
 
         ---
+
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: Well~
+        โอก้า: ก็~
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: F I X E R ? !
+        ดอน กิโฆเต้: เห้! ฟิ ก เ ซ อ ร์ ? !
         ```
 
         ---
+
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: W-wha?
+        โอก้า: อ-อะ-อะไรหรอ?
         ```
 
         ---
+
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: Thou'rt a Fixer?! I thought I had caught scent of a noble one! Wherefore hast thou strayed from the path of a Fixer? The life of a Fixer must have been a grueling one, surely? Where was thy most prolific district?! Which Association and which test hast thou taken to rise to become a Grade 5 Fixer? A workshop exam at Tres Association, indeed? Hmm? Hmm?
+        ดอน กิโฆเต้: ท่านคือฟิกเซอร์ตัวจริง?! ดมหน่อย! ฟุดฟิด *ดม* ฮาฮาฮาฮา! ข้าได้ดมกลิ่นของผู้ทรงเกียรติด้วยล่ะ! *พักสูดหายใจ* ชีวิตการเป็นฟิกเซอร์ของท่านคงจะทรหดมาก? ต้องไปเจอกับปัญหามากมายกับเหล่าศัตรูที่สุดแสนจะแข็งแกร่งและยากจะต้านทานใช่ไหมขอรับ?! แอสโซซิเอชันไหน และแบบทดสอบอะไรที่ท่านทำเพื่อเป็นฟิกเซอร์ระดับ 5? ยังไงก็ต้องเป็นของเทรสแอสโซซิเอชันที่แสนเลื่องชื่ออยู่แล้วใช่ไหมขอรับ? <*ไม่แน่ใจ,ดอนในพากย์ต้นฉบับพูดรัวมากจนไม่แน่ใจเรื่อง.pacing>
         ```
 
         ---
+
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Vergilius: .......
+        วอร์จิลิอุส: อืม *ตาแดงก่ำ*......
         ```
 
         ---
- 'ด้วยซ้ำ'
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Don Quixote: Fine, yes I understand...!
+        ดอน กิโฆเต้: เห้อ หือ... ข-ข-ข-ข-ข-ข-ข-ข้าเข้าใจ แล้วล่ะขอรับ...!
         ```
 
         ---
+
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Vergilius: I apologize, Olga. Soon there will be peace and quiet.
+        วอร์จิลิอุส: ฉันขออภัยที่เสียมารยาท แต่อีกเดี๋ยวก็คง-จะสงบและเงี่ยบกันได้แล้วล่ะ 
         ```
 
         ---
+
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: The Red Gaze...
+        โอก้า: คุณเนตรสีแดง... 
         ```
         ```
         Olga: Gree...tings? I guess? Blimey, it's been so long since I had to be so polite!
+        โอก้า: สวัสดี...นะคะ? อ-อืม? อ้าให้ตายสิ มันก็นานแล้วที่ฉัน...!
         ```
 
         ---
+
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Vergilius: Well, that's polite enough.
+        วอร์จิลิอุส: อืม ไม่มีปัญหาหรอก
         ```
         ```
         Vergilius: It seems that people have been returning one by one from the books since the incident at the 'Library'.
+        วอร์จิลิอุส: ดูเหมือนว่าคนจะเริ่มทยอยกลับมา หลังจากเหตุการณ์การล้มสลาย   ที่เกิดขึ้นที่ 'ห้องสมุด'
         ```
         ```
         Vergilius: How was it for you?
+        วอร์จิลิอุส: แล้วสำหรับเธอ เป็นไงบ้างล่ะ? 
         ```
 
         ---
+
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: Same story here~ One moment I was like 'Huhn? Am I dead?' And next, I'm suddenly waking up somewhere around here!
+        โอก้า: ทางฝั่งนี้-ก็เหมือนกันค่ะ~ ตอนแรกฉันก็นึกว่า 'ฮะ? นี้ฉันตายแล้วหรอ' แล้วต่อมา จู่ ๆ ฉันก็ตื่นขึ้นมาแถวนี้น่ะ!  
         ```
         ```
         Olga: No Mika, no Rain, stomach hankerin', thought I should grab myself a nosh, so~
+        โอก้า: ตอนนั้นไม่มีมิกะ ไม่มีเรน มีเพียงท้องที่หิวโซ เลยคิดว่าต้องหาอะไรกินสักหน่อย~
         ```
         ```
         Olga: ...And uh... how'd it go again?
+        โอก้า: ...เออ... แล้วมันเป็นยังไงต่อนะ?
         ```
 
         ---
+
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rain: A trash crab appeared, you fashioned a few things around you into a weapon, smashed its head in, turned it into a barbecue, Bob's your uncle.
+        เรน: ปูขยะก็ปรากฎตัวขึ้นมา พี่หยิบจับของรอบตัวมาใช้เป็นอาวุธ ตีมันจนหัวแบะ แล้วก็เอามันมาย่างกินเป็นบาร์บีคิว เรื่องก็มีแค่นั้นแหละ
         ```
 
         ---
+
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: And Fanny's your aunt~ Tasted like arse, though.

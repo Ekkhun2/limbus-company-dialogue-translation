@@ -1818,7 +1818,7 @@
 
         ```
         Rain: A trash crab appeared, you fashioned a few things around you into a weapon, smashed its head in, turned it into a barbecue, Bob's your uncle.
-        เรน: ปูขยะก็ปรากฎตัวขึ้นมา พี่หยิบจับของรอบตัวมาใช้เป็นอาวุธ ตีมันจนหัวแบะ แล้วก็เอามันมาย่างกินเป็นบาร์บีคิว เรื่องก็มีแค่นั้นแหละ
+        เรน: ปูขยะก็ปรากฎตัวขึ้นมา พี่หยิบจับของรอบตัวมาใช้เป็นอาวุธ ตีมันจนหัวแบะ แล้วก็เอามันมาย่างกินเป็นบาร์บีคิว
         ```
 
         ---
@@ -1827,62 +1827,90 @@
 
         ```
         Olga: And Fanny's your aunt~ Tasted like arse, though.
+        โอก้า: แล้วมัน-ก็รสชาติห่วยมากเลย
         ```
 
         ---
+
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rain: Then you started selling scrap metal from the back of those crabs.
+        เรน: จากนั้น-พี่ก็เริ่มขายเศษเหล็ก-ที่อยู่บนหลังของพวกปู
         ```
 
         ---
+
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: Haah~ Okay, Rain. How about I leave the storytelling to you, yeah?
+        โอก้า: ห้ะะ~ โอเคเรน งั้นช่วยเล่าเรื่องแทนฉันทีนะ?
         ```
 
         ---
+
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rodion: Hm~ That Olga lady's got a pretty flippant personality, huh?
+        โรเดียน: หืม~ ยัยโอก้าคนนั้น-ดูจะเป็นคนที่ทะเล้นพอตัวเลยนะ?
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <Yeah, Rodya. Like someone else I know.>
+        ดันเต้: <ช่าย-โรดย่า เหมือนกับคนที่ฉันรู้จักไม่มีผิดเลย>
         ```
 
         ---
+
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rodion: Uhuhu, I have no idea who you're talking about~
+        โรเดียน: ใครเหรอ ฉันไม่เห็นจะรู้เรื่องเลย~
         ```
 
         ---
+
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: Ohoho? What's this? That's a... prosthetic head, innit?
+        โอก้า: เดี๋ยวนะ? นั้นมันอะไรอะ? หัวเทียม... อย่างงั้นหรอ?
         ```
 
         ---
+
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rain: Big Sis, we'll be here all day if you keep derailing...
+        เรน: พี่ครับ เราคงไม่ได้ไปไหนแน่ถ้ายังมัวพูดไร้สาระแบบนี้...
         ```
 
         ---
+
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: Tsk, okay. I gotcha, I gotcha.
+        โอก้า: ชิ อ-อ-เจ้าใจแล้วน่า เข้าใจแล้ว
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             The woman they called Olga fell back, clicking her tongue...
+            <*ถีงนี้>
             ```
             ```
             ...And a man they called Rain came forward, bringing us up to speed.

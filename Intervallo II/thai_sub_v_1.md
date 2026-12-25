@@ -2318,9 +2318,406 @@
 
         ```
         Ishmael: ...Yes, it is. Even that mudflat is a part of the Great Lake... also known as the sea.
-        อิชมาเอล: ...หือ หือ *หายใจไม่ทั่วท้อง* ไม่ มันเป็นทะเล หาดโคลนที่เธอเห็นก็เป็นส่วนหนึ่งของทะเลสาปยักษ์... ที่รู้จักกันในนามท้องทะเล (เดอะซี)
+        อิชมาเอล: ...หือ หือ *หายใจไม่ทั่วท้อง* ไม่ มันเป็นทะเล หาดโคลนที่เธอเห็นก็เป็นส่วนหนึ่งของทะเลสาปยักษ์... ที่รู้จักกันในนามมหาสมุทรแห่งท้องทะเล (เดอะซี)
         ```
 
+        ---
+
+    * **Episode: 5 | ตอนที่ 5<br>Location: Backstreets of District 21 | เบลคสตรีทแห่งเขต 21**
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
+        * เสียงในหัว
+
+            ```
+            We've been at it for about two days, perhaps.
+            พวกเราอยู่ที่นี้มาได้ประมาณสองวันแล้ว
+            ```
+            ```
+            We were able to defeat a considerable number of trash crabs and collect enough scrap to fill a whole wagon and then some.
+            พวกเรากำจัดปูขยะไปเป็นเบือ และเก็บรวบรวบเศษเหล็กมามากพอ-ที่จะถมเกวียนทั้งเกวียนได้ แถมยังเหลืออีกต่างหาก
+            ```
+
+        ---
+
+        **Location: Molar Boatworks Entrance | หน้าร้านโมลาร์ ช่างประกอบเรือ**
+
+        ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Mika: Right, I think this'll be enough for us to get started.
+        มิกะ: อืม เท่านี้ ก็น่าจะจะพอสำหรับที่จะเริ่มแล้ว
+        ```
+
+        ---
+
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Rodion: Phew~ Can we rest now? Listen, I can hear my shoulders creaking with every move~
+        โรเดียน: <*ถีงนี้>
+        ```
+
+        ---
+
+        ```
+        Sinclair: Rodion, can you stop that? It looks like you're flexing at them...
+        ```
+
+        ---
+
+        ```
+        Gregor: Well, it'll take some time to modify the bus, so we'll at least have a few days to enjoy.
+        ```
+        ```
+        Gregor: Though... this place doesn't exactly resemble a tourist attraction.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            The Sinners were all busy stretching and chattering, relieved that the work was finally over...
+            ```
+            ```
+            But I had a terrible feeling that this was probably not the end of our toil.
+            ```
+
+        ---
+
+        ```
+        Mika: Hm? Enjoy what?
+        ```
+
+        ---
+
+        ```
+        Rodion: Huh...?
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Of course. I knew it.
+            ```
+
+        ---
+
+        ```
+        Mika: I said it was enough to 'get started'.
+        ```
+
+        ---
+
+        ```
+        Gregor: Which... means...?
+        ```
+
+        ---
+
+        ```
+        Mika: Which means you'll have to go collect more scrap, of course.
+        ```
+
+        ---
+
+        ```
+        Gregor: How much... more, to be exact?
+        ```
+
+        ---
+
+        ```
+        Mika: Umm... about... five times the amount you've collected so far?
+        ```
+
+        ---
+
+        ```
+        Rain: Mika, we're going to have to work on the rear wheels too.
+        ```
+
+        ---
+
+        ```
+        Mika: Sorry, seven times.
+        ```
+
+        ---
+
+        ```
+        Meursault: Considering our current productivity rate, it seems that we will not be provided with adequate rest.
+        ```
+        ```
+        Meursault: Perhaps reducing the time dedicated to sleep would be contributive to our collective effort.
+        ```
+
+        ---
+
+        ```
+        Don Quixote: N-no. This cannot be! We simply cannot!!!
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Don Quixote looked as though she was about to collapse, a woeful look on her face.
+            ```
+
+        ---
+
+        ```
+        Rodion: Hang on a sec, though~ How does collecting these pieces of scrap even help modify the bus?
+        ```
+
+        ---
+
+        ```
+        Mika: Of course, if we were simply bolting these scraps onto the bus willy-nilly, it wouldn't amount to much...
+        ```
+        ```
+        Mika: But using U Corp's Singularity to fuse the parts, we can make them work as though they were tailor-made for this bus.
+        ```
+
+        ---
+
+        ```
+        Rodion: U Corp...? I thought their deal was some kind of a food packaging tech?
+        ```
+        ```
+        Rodion: You know, stuff that stops the contents inside from spoiling or changing in any way until you open the packaging? I used to eat a bunch of their canned food...
+        ```
+
+        ---
+
+        ```
+        Rain: Funny, Big Sis said the exact same thing. Some Nests have more than one way of using their Singularity, in case you didn't know.
+        ```
+
+        ---
+
+        ```
+        Faust: ...If the working principle is the same, one can always utilize the Singularity's fundamentals to patent a Singularity-based technology at A Corp. U Corp is not only known for its stasis preservation packaging but also for its resonance tuning fork.
+        ```
+
+        ---
+
+        ```
+        Ishmael: Resonance tuning fork...
+        ```
+        ```
+        Ishmael: Just like that bastard...
+        ```
+        ```
+        Ishmael: Entwined, fused with... things...
+        ```
+        ```
+        Ishmael: And eventually devour them all... as though they've never even existed...
+        ```
+
+        ---
+
+        ```
+        Dante: <Ishmael... What's the problem?>
+        ```
+
+        ---
+
+        ```
+        Ishmael: Dante. You have to tell Vergilius immediately.
+        ```
+        ```
+        Ishmael: Tell him that we have to collect the Golden Boughs of other branches first.
+        ```
+
+        ---
+
+        ```
+        Dante: <Give me a moment, Ishmael... Are you okay?>
+        ```
+
+        ---
+
+        ```
+        Ishmael: No, no. We are not ready. We're inexperienced, we don't know enough about the Great Lake, nor about the whale...
+        ```
+        ```
+        Ishmael: I know, I'll help you out. I'll help you make Vergilius understand. We shouldn't go there, not yet. I'm telling you, that place is...!
+        ```
+
+        ---
+
+        ```
+        Heathcliff: Blimey, what's gotten you goin' mardy, eh? What, gettin' collywobbles from the crab chowder or something?
+        ```
+
+        ---
+
+        ```
+        Ishmael: We all scraped through the same crab guts, but I'm totally fine.
+        ```
+
+        ---
+
+        ```
+        Heathcliff: So what's got you throwin' a wobbly? This ain't the first time we're going in not knowing a nit about what we're doing. We've been dead enough times to get used to it!
+        ```
+
+        ---
+
+        ```
+        Ishmael: Dying your way through a mission isn't really something to be proud of, Heathcliff.
+        ```
+        ```
+        Ishmael: If we were your average Fixers, we would've been dead and gone on our very first mission, our names scraped clean from whatever Association's registry.
+        ```
+
+        ---
+
+        ```
+        Heathcliff: You think me daft? I've had enough years toilin' and brushing with death for the Syndicates of the Backstreets to know that I've got but one life!
+        ```
+        ```
+        Heathcliff: But it's different now! Clockface's here to bring us back every time!
+        ```
+
+        ---
+
+        ```
+        Ishmael: Don't you think we've simply been lucky that Dante was able to bring us back intact?
+        ```
+
+        ---
+
+        ```
+        Heathcliff: What-what's up with this attitude? If an Abnormality cracks my skull, turn the clock and I'll let it crack my leg next time. We can keep crawlin' back until they're smashed to pieces, no?
+        ```
+
+        ---
+
+        ```
+        Ishmael: Oh, so you think we've seen everything there is to see at this point? You know that's not true.
+        ```
+        ```
+        Ishmael: In the worst case scenario, Dante could turn the clock all day and not be able to bring us back!
+        ```
+        ```
+        Ishmael: ...What if we encounter something we can never come back right from.
+        ```
+        ```
+        Ishmael: Especially that monstrous whale... Hah, nevermind.
+        ```
+
+        ---
+
+        ```
+        Heathcliff: Oh, don't do that. Like I won't understand a thing.
+        ```
+        ```
+        Heathcliff: It narks me when you treat me like a stupid sod.
+        ```
+
+        ---
+
+        ```
+        Ishmael: ...Ha.
+        ```
+
+        ---
+
+        ```
+        Heathcliff: You-!
+        ```
+
+        ---
+
+        ```
+        Yi Sang: Now, if you will allow me to inquire!
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            It was perhaps because he was never the type to do such a thing...
+            ```
+            ```
+            But the crowd immediately fell silent when Yi Sang suddenly, loudly, and uncharacteristically intruded upon their argument.
+            ```
+
+        ---
+
+        ```
+        Yi Sang: Let us call to mind the various desires of ours that we so enthusiastically proclaimed on our journey here.
+        ```
+        ```
+        Yi Sang: It is true, there is still significant toil to be had. Yet it can also be said that we have accomplished a certain milestone. Perhaps a momentary respite is warranted.
+        ```
+        ```
+        Yi Sang: Isn't that true, Dante?
+        ```
+
+        ---
+
+        ```
+        Dante: <Yi Sang...!>
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            This is the first time Yi Sang appeared so dependable since we started our bus journey...!
+            ```
+            ```
+            I nodded emphatically.
+            ```
+
+        ---
+
+        ```
+        Dante: <Yeah, I agree with Yi Sang. I think we can slow down for a bit and do some team-building activities together, how's that sound?>
+        ```
+
+        ---
+
+        ```
+        Rain: Sure, I think you guys can take some time off.
+        ```
+        ```
+        Rain: We'll let you know once we're ready.
+        ```
+
+        ---
+
+        ```
+        Don Quixote: Excelsior! In that case!
+        ```
+        ```
+        Don Quixote: I say that we partake in a game of beach volleyball!
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            With Don Quixote's well-timed assist...
+            ```
+            ```
+            The almost icy mood seemed to defrost slightly.
+            ```
+    
+    ---
 ---
 
 ### เพิ่มเติม

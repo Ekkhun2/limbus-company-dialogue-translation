@@ -2034,19 +2034,19 @@
 
         ```
         Ishmael: I can see plain as day what you're trying to do with that inane question, but...
-        อิชมาเอล: <*ถีงนี้>
+        อิชมาเอล: แค่ฟังก็รู้แล้วว่านายต้องการอะไรจากคำถามโง่เง่านั้น แต่ว่า...
         ```
         ```
         Ishmael: I'll entertain it anyway. Yes. I've had it more than a few times as crab chowder.
-        อิชมาเอล: 
+        อิชมาเอล: ฉันจะตามน้ำให้ก็ได้ ใช่ ฉันเคยกินมัน อยู่สองสามครั้ง
         ```
         ```
         Ishmael: It was a pretty digestible flavor, once I got past the vomit traveling back up my esophagus.
-        อิชมาเอล: 
+        อิชมาเอล: เป็นรสชาติที่พอกินได้ ถ้าไม่นับตอนที่อ้วกย้อนขึ้นมาจากหลอดอาหารแล้วก็นะ 
         ```
         ```
         Ishmael: Does that answer your question?
-        อิชมาเอล: 
+        อิชมาเอล: พอจะตอบคำถาม ของคุณได้ไหม?
         ```
 
         ---
@@ -2055,128 +2055,180 @@
 
         ```
         Dante: <Uh... yeah. T-thanks?>
-        ดันเต้: 
+        ดันเต้: <เออ... ได้สิ ข-ขอบคุณนะ?>
         ```
-
-        ---
 
         * เสียงในหัว
 
             ```
             Yeah, I didn't think that was the best question I could've come up with, but... her reception was much colder than I'd expected...
+            ก็แหงล่ะ ว่านี้ไม่ใช่สิ่งที่ควรถามออกไป... แต่ท่าทีของเธอกลับดูเย็นชากว่าที่คิดไว้อีก...
             ```
 
         ---
 
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Sinclair: So... that thing is edible, huh... Eugh, it almost looks like an A-Abnormality or a Distortion.
+        ซินแคร์: งั้นก็แปลว่า... เจ้าตัวนั้นมันกินได้ หรอครับ...? เออ... ม-มันเหมือนสิ่งแปลกปลอม หรือผู้บิดเบี้ยว-ไม่มีผิดเลยนะครับ
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <No, I don't think that's an Abnormality or a Distortion.>
+        ดันเต้: <ไม่หรอก ฉันไม่คิดว่ามันจะเป็นทั้งสองอย่างนั่นนะ>
         ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sinclair: Really? Then...
+        ซินแคร์: หรอครับ? เออ ถ้าอย่างงั้น...
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: Since Dante can distinguish between an Abnormality and a Distortion, they were able to tell without me explaining.
+        เฟาสท์: เพราะดันเต้สามารถที่จะแยกได้ระหว่างสิ่งแปลกปลอมกับผู้บิดเบี้ยว เขาจึงสามารถบอกได้ โดยไม่ต้องพึ่งพาฉัน
         ```
         ```
         Faust: They are living organisms. Mutants, if you will. Theoretically speaking, there shouldn't be any problem with ingesting them.
+        เฟาสท์: พวกมันเป็นสิ่งมีชีวิต ที่จะเรียกว่ากลายพันธ์ก็ได้ ในทางทฤษฏี พวกมันไม่น่าจะมีปัญหาอะไรกับกับการย่อยพวกมัน
         ```
 
         ---
+
+        <img src="../images/HongLu.png" alt="HongLu" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Hong Lu: Grandmother used to collect mutated animals, too. I've never seen anything like this one, though—what a priceless experience!
+        ฮงหลู่: คุณย่าของข้าเอง ก็เคยสะสมสัตว์กลายพันธ์แบบนี้ด้วยเหมือนกันนะขอรับ แต่ข้ากลับยังไม่เคยเห็นอะไรที่เหมือนกับเจ้าตัวนี้มาก่อน เพราะงั้นนี้ถือเป็นประสบการณ์ที่ล้ำค่ามาก!
         ```
 
         ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: Yep, so they're pretty much our daily grub!
+        มิกะ: ก็นะ แต่สำหรับเราพวกมันก็เหมือนกับอาหารประจำวันนั่นแหละ! 
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             The woman they called Mika was walking over from inside the boat workshop, an inscrutable look on her face.
+            ผู้หญิงที่ชื่อว่ามิกะ-เดินออกมาจากห้องทำงาน พร้อมกับสีหน้างุยงงและยากจะเข้าใจ
             ```
 
         ---
 
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Olga: Mika! So how much of it do we gotta work on 'ere?
+        โอก้า: มิกะ! แล้วเรา-ต้องแก้ตรงไหนบ้างล่ะ? 
         ```
 
         ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: You know, there's this thing that my father who worked in a workshop used to say.
+        มิกะ: รู้ไหมว่ามันมีคำพูดหนึ่งที่พ่อของฉันมักพูดเวลาทำงาน
         ```
         ```
         Mika: The whole shebang.
+        มิกะ: โละทิ้งมันให้หมดนั้นแหละ
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: What, all the way down to the engines, or something like that?
+        ฮิธคลิฟฟ์: หะ-หมายถึงโละทิ้งจนถึงเครื่องยนต์เลยหรอ?
         ```
 
         ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: No, not that far. ...I won't dare go tinkering with that thing, either.
+        มิกะ: ไม่หรอก ไม่โละทิ้งถึงขนาดนั้นสักหน่อย ...อีกอย่างฉันก็ไม่กล้าที่จะแตะเจ้านั้น
         ```
         ```
         Mika: I saw the internals of the bus, and... it's on a whole 'nother level of complexity.
+        มิกะ: ฉันเห็นภายในของบัสแล้ว... และมัน-ก็เป็นอะไรอยู่เหนือความเข้าใจฉันไปมากเลย 
         ```
         ```
         Mika: But yeah, pretty much everything else has to be changed. No floatation device, no propellers, no steering gear, nothing.
+        มิกะ: แต่ใช่ ทุกอย่างนอกเหนือจากนั้นจะต้องถูกเปลี่ยน ทั้งอุปกรณ์ลอยน้ำ โพรเพลเลอร์(ใบพัด) พวงมาลัย และก็อย่างอื่นอีกมากมายที่ขาด
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <So... what do we do now?>
+        ดันเต้ซ <แล้ว... เราจะต้องทำยังไงล่ะ?>
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: This was to be expected. Please present us with a solution.
+        เฟาสท์: เป็นอย่างที่คาดการไว้ ถ้าเช่นนั้นโปรดบอกวิธีกับพวกเรา
         ```
 
         ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: Did the manager say something? Or do they just tick-tock sometimes? Well, anyway.
+        มิกะ: เมื่อกี้คุณผู้จัดการของพวกคุณพูดอะไรหรือเปล่าคะ? หรือว่าแค่ส่งเสียงเฉย ๆ? *เสียงจิ๊ปาก* อืม-ช่างเถอะคืองี้คะ
         ```
         ```
         Mika: We do have a plan to fix it. What we lack are the parts.
+        มิกะ: พวกเรารู้ว่าจะซ่อมยังไง แต่สิ่งที่ขาดตอนนี้-คือชิ้นส่วนที่เอามาใช้ซ่อม 
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Parts for the bus... What, do you need us to collect scrap or something?
+        เกรกอร์: ชิ้นส่วนสำหรับเอามาซ่อมแซมบัส... *ถอนหายใจ* งั้นเธอ ต้องการให้พวกเราเก็บเศษเหล็กหรือไง?
         ```
 
         ---
 
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Mika: Yep, exactly. And from what I've seen so far, I'm certain you and your company are... cut out for the job.
+        มิกะ: ใช่ ตามนั้นแหละ <*ถีงนี้>
         ```
 
         ---

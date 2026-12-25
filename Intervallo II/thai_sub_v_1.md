@@ -2228,69 +2228,97 @@
 
         ```
         Mika: Yep, exactly. And from what I've seen so far, I'm certain you and your company are... cut out for the job.
-        มิกะ: ใช่ ตามนั้นแหละ <*ถีงนี้>
+        มิกะ: ใช่ ตามนั้นแหละ และจากที่ฉัน-เห็นมาตลอด ฉันค่อนข้างมั่นใจเลยว่าพวกนาย-กับบริษัทค่อนข้างจะเหมาะสมกับงานนี้มาก
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             With that, Mika pointed away...
+            หลังจากนั้น มิกะก็ชี้ออกไป...
             ```
             ```
             Toward where the trash crabs were.
+            ยังที่ ๆ ปูขยะอยู่
             ```
 
         ---
 
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Mika: Defeat the trash crabs, and you should be able to collect the scrap they're carrying.
+        มิกะ: จัดการพวกปูขยะ และก็เก็บเศษเหล็กที่อยู่บนตัวมัน
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: ...How many do we need to kill?
+        เกรกอร์: ...หืม *ถอนหายใจ* *จิ๊ปาก* กี่ตัวล่ะ?
         ```
 
         ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: Uh... a lot?
+        มิกะ: อืม... เยอะมากล่ะมั้ง?
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Haah... Of course. That's what we're here for, isn't it?
+        เกรกอร์: ฮาาา... *ถอนหายใจ* ก็แหงล่ะ เพราะงั้นเราถึงอยู่นี้ ใช่ไหม?  
         ```
 
         ---
+
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Vergilius: Precisely.
+        วอร์จิลิอุส: ถูกเพ้งเลย
         ```
         ```
         Vergilius: Your job at this stop is to collect parts to modify the bus. It's a far simpler and easier job than retrieving a Golden Bough.
+        วอร์จิลิอุส: งานของพวกแกในครั้งนี้ ก็คือการเก็บรวบรวมชิ้นส่วนเพื่อปรับแต่งบัสสำหรับภารกิจต่อไป เป็นงานที่เรียบ ง่ายและง่ายซะยิ่งกว่าการเก็บกู้กิ่งทองซะอีก 
         ```
         ```
         Vergilius: Now then, while I converse with our cooperators...
+        วอร์จิลิอุส: เอาล่ะ-ทีนี้ ในระหว่างที่ฉันคุยกับเพื่อนร่วมงานของเราข้างในนี้...
         ```
         ```
         Vergilius: Everyone, to the beach.
+        วอร์จิลิอุส: พวกแก ก็ไสหัวไปที่ทะเลได้แล้ว
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: That is no beach...
+        ดอน กิโฆเต้: นั่นไม่ใช่ทะเล สักหน่อยนะ...
         ```
 
         ---
 
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Ishmael: ...Yes, it is. Even that mudflat is a part of the Great Lake... also known as the sea.
+        อิชมาเอล: ...หือ หือ *หายใจไม่ทั่วท้อง* ไม่ มันเป็นทะเล หาดโคลนที่เธอเห็นก็เป็นส่วนหนึ่งของทะเลสาปยักษ์... ที่รู้จักกันในนามท้องทะเล (เดอะซี)
         ```
 
 ---

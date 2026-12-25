@@ -1877,7 +1877,7 @@
 
         ---
 
-        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+        <img src="../images/Olga.png" alt="Olga" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Olga: Ohoho? What's this? That's a... prosthetic head, innit?
@@ -1899,7 +1899,7 @@
 
         ```
         Olga: Tsk, okay. I gotcha, I gotcha.
-        โอก้า: ชิ อ-อ-เจ้าใจแล้วน่า เข้าใจแล้ว
+        โอก้า: ชิ อ-อ-เข้าใจแล้วน่า เข้าใจแล้ว
         ```
 
         ---
@@ -1910,109 +1910,152 @@
 
             ```
             The woman they called Olga fell back, clicking her tongue...
-            <*ถีงนี้>
+            ผู้หญิงที่ชื่อว่าโอก้าวออกไป พร้อมกับเดาะลิ้นไปด้วย...
             ```
             ```
             ...And a man they called Rain came forward, bringing us up to speed.
+            ...ก่อนที่ชายทีชื่อว่าเรนจะก้าวขึ้นมาข้างหน้า และอธิบายหลาย ๆ อย่างให้กับเราด้วยสปีดไวจี้ 
             ```
             ```
             He was a Fixer, working alongside Olga and Mika until they were all sucked into the Library, getting wrapped up in these things called receptions...
+            เขาเป็นฟิกเซอร์ ที่เคยทำงานร่วมกับโอก้าและมิกะ ก่อนที่พวกเขาจะถูกดูดเข้าไปในห้องสมุด และต้องไปพัวพันกับสิ่งที่เรียกว่า "การต้อนรับ"...
             ```
             ```
             And just when he thought he was a goner, he suddenly came to, began wandering, and found Olga...
+            และในตอนที่เขาคิดว่าตัวเองกำลังจะหายไป เขาก็รู้สึกตัวขึ้นมาอีกครั้ง และเริ่มที่จะร่อนเร่ไปมาจนพบกับโอก้า...
             ```
             ```
             They began collecting scrap metal together, with Mika joining along the way, and ended up running a workshop almost like they used to run the office back in the old days.
+            พวกเขาเริ่มเก็บรวบรวมเศษเหล็ก พร้อมกับมิกะที่สมทบระหว่างทาง จนท้ายที่สุดก็สามารถเปิดร้าน เหมือนในวันวานที่พวกเขาเคยทำในอดีต
             ```
 
         ---
 
+        <img src="../images/Vergilius.png" alt="Vergilius" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Vergilius: ...Hm. So there wasn't any particular order in which they were returned from the book.
+        วอร์จิลิอุส: ...หืม *ถอนหายใจ* แปลว่ามันก็ไม่มีลำดับชัดเจน ว่าพวกเขาจะกลับออกมาจากหนังสือ ได้ตอนไหน
         ```
         ```
         Vergilius: ...The patterns have yet to reveal themselves to me.
+        วอร์จิลิอุส: ...หือ *ถอนหายใจ* ดูเหมือนว่ารูปแบบจะยังไม่แน่ชัด
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             Vergilius muttered something to himself, looking at Faust who stood near him...
+            วอร์จิลิอุสบ่นอะไรสักอย่างกับตัวเอง ก่อนที่จะมองไปที่เฟาสท์ที่ยืนอยู่ข้างเขา...
             ```
 
         ---
 
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Faust: ......
+        เฟาสท์: อืม...
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             Faust nodded silently.
+            และเฟาสท์ก็พยักหน้าอย่างเงียบ ๆ
             ```
 
         ---
 
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Ishmael: ......
+        อิชมาเอล: เห่อ *หายใจอย่างตื่นตระหนก/หวาดกลัว*
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             I knew that there was something between the two of them, but it was always about something apocryphal that I couldn't even begin to understand...
+            ฉันรู้ว่ามันต้องมีอะไรบางอย่างเกี่ยวกับสองคนนี้ แต่มันก็มักจะเป็นอะไรบางอย่างที่เกินกว่าที่ฉันจะเข้าใจ... 
             ```
             ```
             ...Besides, I was starting to get worried about Ishmael, who was growing increasingly distraught. It was about time I talked to her about her sudden change.
+            ...อีกอย่าง ฉันก็เริ่มที่จะเป็นห่วงอิชมาเอล ที่ดูจะใจลอยขึ้นอย่างผิดวิสัย มันคงถึงเวลาแล้วที่ฉันจะต้องคุยกับเธอให้รู้เรื่อง เกี่ยวกับความเปลี่ยนแปลงที่เกิดขึ้น
             ```
 
         ---
 
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Dante: <I-Ishmael, so you've been here before? It looked like you recognized those crabs from earlier.>
+        ดันเต้: <อ-อิชมาเอล เธอเคยอยู่ที่นี้มาก่อนหรอ? ดูเหมือนว่าเธอ-จะรู้เรื่องเกี่ยวกับปูก่อนหน้านี้ด้วย>
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: ...Yes. Is that a problem?
+        อิชมาเอล: ...อือ *เสียงครวญในลำคอ* ใช่ มีอะไรหรือเปล่าคะ?
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <Huh? No... not really.>
+        ดันเต้: <หะ-ก็เปล่านี้? ไม่... ไม่มีอะไรหรอก>
         ```
         ```
         Dante: <I'm just wondering how they taste. It sounds like people eat those crabs.>
+        ดันเต้: <ฉันแค่สงสัยเฉย ๆ น่ะ-ว่าพวกมันรสชาติเป็นยังไง เพราะดูเหมือนว่าคนแถวนี้เอง-ก็จะกินมัน-เป็นประจำใช่มะ>
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: I can see plain as day what you're trying to do with that inane question, but...
+        อิชมาเอล: <*ถีงนี้>
         ```
         ```
         Ishmael: I'll entertain it anyway. Yes. I've had it more than a few times as crab chowder.
+        อิชมาเอล: 
         ```
         ```
         Ishmael: It was a pretty digestible flavor, once I got past the vomit traveling back up my esophagus.
+        อิชมาเอล: 
         ```
         ```
         Ishmael: Does that answer your question?
+        อิชมาเอล: 
         ```
 
         ---
 
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Dante: <Uh... yeah. T-thanks?>
+        ดันเต้: 
         ```
 
         ---

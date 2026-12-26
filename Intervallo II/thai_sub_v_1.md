@@ -2459,72 +2459,102 @@
 
         ```
         Gregor: How much... more, to be exact?
-        เกรกอร์: หืม *ถอนหายใจ* แล้วอีกมาก... แค่ไหนกันล่ะ? <*ถีงนี้>
+        เกรกอร์: หืม *ถอนหายใจ* แล้วอีกมาก... แค่ไหนกันล่ะ?
         ```
 
         ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: Umm... about... five times the amount you've collected so far?
+        มิกะ: อืม... *จิ๊ปาก* ก็ประมาณ... สี่ห้าเท่าล่ะมั้ง?
         ```
 
         ---
+
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rain: Mika, we're going to have to work on the rear wheels too.
+        เรน: มิกะ เราต้องทำล้อข้างด้วยนะ
         ```
 
         ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: Sorry, seven times.
+        มิกะ: อ้า คิดดูอีกทีน่าจะเจ็ดเท่ามากกว่า
         ```
 
         ---
+
+        <img src="../images/Meursault.png" alt="Meursault" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Meursault: Considering our current productivity rate, it seems that we will not be provided with adequate rest.
+        เมอร์โซลท์: เมื่ออ้างอิงจากผลลัพธ์การทำงานแล้ว มีแนวโน้มสูงว่าเราจะพักผ่อนไม่พอ
         ```
         ```
         Meursault: Perhaps reducing the time dedicated to sleep would be contributive to our collective effort.
+        เมอร์โซลท์: และหากต้องลดเวลานอนไปอีก เกรงว่าประสิทธิภาพการทำงานก็ตกต่ำลงไปด้วย
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: N-no. This cannot be! We simply cannot!!!
+        ดอน กิโฆเต้: ม-ไม่ไหวหรอกพวกเราน่ะ! ยังไงพวกเราก็ทำไม่ได้แน่!!! 
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             Don Quixote looked as though she was about to collapse, a woeful look on her face.
+            ดอนกิโฆเต้ดูเหมือนจะทรุดได้ทุกเมื่อ พร้อมกับใบหน้าเหยเกที่แสดงออกมา
             ```
 
         ---
 
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Rodion: Hang on a sec, though~ How does collecting these pieces of scrap even help modify the bus?
+        โรเดียน: รอเดี๋ยว-ก่อนสิ~ การที่เรามานั่งเก็บเศษขยะแบบนี้มันจะช่วยในการปรับแต่งบัสได้ยังไง?
         ```
 
         ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: Of course, if we were simply bolting these scraps onto the bus willy-nilly, it wouldn't amount to much...
+        มิกะ: แน่นอน ว่าถ้าพวกเราแค่เชื่อมเศษเหล็กพวกนี้เข้ากับบัสโดยตรง คงจะทำอะไรไม่ได้มาก
         ```
         ```
         Mika: But using U Corp's Singularity to fuse the parts, we can make them work as though they were tailor-made for this bus.
+        มิกะ: แต่ถ้าใช้ซิงกูลาริตี้ของยูคอร์ปเพื่อหลอมรวมชิ้นส่วนแล้วล่ะก็ พวกเราก็จะทำให้มัน-สามารถใช้งานได้จริง ๆ กับรถบัสคันนี้ได้อย่างแน่นอน <*ถีงนี้,ยังไม่เสร็จ>
         ```
 
         ---
 
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Rodion: U Corp...? I thought their deal was some kind of a food packaging tech?
+        โรเดียน: 
         ```
         ```
         Rodion: You know, stuff that stops the contents inside from spoiling or changing in any way until you open the packaging? I used to eat a bunch of their canned food...
+        โรเดียน: 
         ```
 
         ---

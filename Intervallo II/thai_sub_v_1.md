@@ -2348,7 +2348,7 @@
 
         ```
         Mika: Right, I think this'll be enough for us to get started.
-        มิกะ: อืม เท่านี้ ก็น่าจะจะพอสำหรับที่จะเริ่มแล้ว
+        มิกะ: อืม เท่านี้ ก็น่าจะพอสำหรับที่จะเริ่มงานแล้ว
         ```
 
         ---
@@ -2357,77 +2357,109 @@
 
         ```
         Rodion: Phew~ Can we rest now? Listen, I can hear my shoulders creaking with every move~
-        โรเดียน: <*ถีงนี้>
+        โรเดียน: พิ้ว~ ขอพวกเราพักได้หรือยังล่ะ? ฉันรู้สึก ว่าได้ยินเสียงไหล่ตัวเองดังเอี๊ยดอ๊าดทุกครั้งที่ขยับเลย~
         ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sinclair: Rodion, can you stop that? It looks like you're flexing at them...
+        ซินแคร์: คุณโรเดียน หยุดทำแบบนั้นทีเถอะนะครับถือว่าผมขอ? มันเหมือนกับว่าคุณกำลังอวด...   
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Well, it'll take some time to modify the bus, so we'll at least have a few days to enjoy.
+        เกรกอร์: เอ้ย... ก็ กว่าจะปรับแต่งเสร็จก็คงต้องใช้เวลาอีกนาน ระหว่างนั้นเราก็น่าจะได้พัก 
         ```
         ```
         Gregor: Though... this place doesn't exactly resemble a tourist attraction.
+        เกรกอร์: แต่ติดอยู่อย่างเดียวเลย... คือทีนี้ดูจะไม่เหมือนกับที่เที่ยวสักเท่าไหร่
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             The Sinners were all busy stretching and chattering, relieved that the work was finally over...
+            คนบาปยุ่งอยู่กับการคุยและยืดเส้นยืดสาย โดยคิดอยู่ในใจว่า "ดีจังเลยน่าที่เสร็จงานทุกอย่างแล้ว แบบนี้ก็สบายตัว-ไปเที่ยวที่ไหนก็ได้แล้วสิ..." 
             ```
             ```
             But I had a terrible feeling that this was probably not the end of our toil.
+            แต่ฉันกลับมีความรู้สึกอันเลวร้าย-ว่านี้-จะไม่ใช่การตรากตร่ำครั้งสุดท้ายของพวกเรา
             ```
 
         ---
 
+        <img src="../images/Mika.png" alt="" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Mika: Hm? Enjoy what?
+        มิกะ: เห๋? เที่ยวอะไรหรอ?
         ```
 
         ---
+
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rodion: Huh...?
+        โรเดียน: อู้ว...?
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             Of course. I knew it.
+            นั่นไง ว่าแล้วเชียว
             ```
 
         ---
 
+        <img src="../images/.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Mika: I said it was enough to 'get started'.
+        มิกะ: ที่ฉันบอกว่าพอแล้วหมายถึงพอสำหรับ 'ที่จะเริ่ม' น่ะ
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Which... means...?
+        เกรกอร์: ซึ่ง... ก็หมายความว่า...?
         ```
 
         ---
+
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: Which means you'll have to go collect more scrap, of course.
+        มิกะ: ก็หมายความว่าพวกคุณต้องไปหาเพิ่มมายังไงล่ะ
         ```
 
         ---
 
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Gregor: How much... more, to be exact?
+        เกรกอร์: หืม *ถอนหายใจ* แล้วอีกมาก... แค่ไหนกันล่ะ? <*ถีงนี้>
         ```
 
         ---

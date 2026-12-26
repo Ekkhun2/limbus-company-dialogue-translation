@@ -2541,7 +2541,7 @@
         ```
         ```
         Mika: But using U Corp's Singularity to fuse the parts, we can make them work as though they were tailor-made for this bus.
-        มิกะ: แต่ถ้าใช้ซิงกูลาริตี้ของยูคอร์ปเพื่อหลอมรวมชิ้นส่วนแล้วล่ะก็ พวกเราก็จะทำให้มัน-สามารถใช้งานได้จริง ๆ กับรถบัสคันนี้ได้อย่างแน่นอน <*ถีงนี้,ยังไม่เสร็จ>
+        มิกะ: แต่ถ้าใช้ซิงกูลาริตี้ของยูคอร์ปเพื่อหลอมรวมชิ้นส่วนแล้วล่ะก็ พวกเราก็จะสามารถ-ทำให้มัน-ทำงานได้เหมือนกับของที่ถูกสร้างขึ้นมาสำหรับบัสคันนี้เลยล่ะ
         ```
 
         ---
@@ -2550,38 +2550,50 @@
 
         ```
         Rodion: U Corp...? I thought their deal was some kind of a food packaging tech?
-        โรเดียน: 
+        โรเดียน: ยูคอร์ปหรอ...? ฉันก็นึกว่าของที่พวกเขาทำ จะเป็นนวัตกรรมแพ็คอาหารอะไรพวกนั้นซะอีกนะ?
         ```
         ```
         Rodion: You know, stuff that stops the contents inside from spoiling or changing in any way until you open the packaging? I used to eat a bunch of their canned food...
-        โรเดียน: 
+        โรเดียน: แบบว่าอันนั้นน่ะ ที่เอาไว้สตาฟของไม่ให้เน่าเสีย หรือเปลี่ยนไป? ฉันก็เคยกินอาหารกระป๋องของพวกเขาอยู่สองสามครั้งด้วยนะ...
         ```
 
         ---
+
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rain: Funny, Big Sis said the exact same thing. Some Nests have more than one way of using their Singularity, in case you didn't know.
+        เรน: ตลกดี ที่พี่ของผมก็เคยพูดอะไรแบบนั้น แต่เผื่อคุณไม่รู้ เนสบางเนสเองก็มีวิธีการใช้งานซิงกูลาริตี้มากกว่าหนึ่งแบบ
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: ...If the working principle is the same, one can always utilize the Singularity's fundamentals to patent a Singularity-based technology at A Corp. U Corp is not only known for its stasis preservation packaging but also for its resonance tuning fork.
+        เฟาสท์: ...อืม ถ้า <*ถีงนี้>
         ```
 
         ---
 
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Ishmael: Resonance tuning fork...
+        อิชมาเอล: 
         ```
         ```
         Ishmael: Just like that bastard...
+        อิชาเอล: 
         ```
         ```
         Ishmael: Entwined, fused with... things...
+        อิชมาเอล: 
         ```
         ```
         Ishmael: And eventually devour them all... as though they've never even existed...
+        อิชมาเอล: 
         ```
 
         ---

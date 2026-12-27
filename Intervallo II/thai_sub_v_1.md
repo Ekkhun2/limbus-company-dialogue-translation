@@ -2572,7 +2572,8 @@
 
         ```
         Faust: ...If the working principle is the same, one can always utilize the Singularity's fundamentals to patent a Singularity-based technology at A Corp. U Corp is not only known for its stasis preservation packaging but also for its resonance tuning fork.
-        เฟาสท์: ...อืม ถ้า <*ถีงนี้>
+        เฟาสท์: ...อืม ถ้าหลักการยังคงเดิม ใครจะสร้างเทคโนโลยีจากซิงกูลาริตี้ขึ้นมาได้-ก็ไม่แปลก ยูคอร์ปไม่ได้เป็นที่รู้จักแค่ในนามผู้สร้างแพคถนอมอาหาร-เพียงอย่างเดียว
+        แต่ยังรวมถึงอุปกรณ์ปรับจูน-ด้วยการสั่นพ้องอีกด้วย
         ```
 
         ---
@@ -2581,61 +2582,81 @@
 
         ```
         Ishmael: Resonance tuning fork...
-        อิชมาเอล: 
+        อิชมาเอล: อุปกรณ์ปรับจูนด้วยการสั่นพ้อง... 
         ```
         ```
         Ishmael: Just like that bastard...
-        อิชาเอล: 
+        อิชาเอล: เห่อ-หืม *หายใจด้วยความไม่พอใจ* เหมือนกับไอสารเลวนั่น...
         ```
         ```
         Ishmael: Entwined, fused with... things...
-        อิชมาเอล: 
+        อิชมาเอล: ผูกพันเป็นหนึ่งเดียว หลอมรวมกับหลายสิ่ง...
         ```
         ```
         Ishmael: And eventually devour them all... as though they've never even existed...
-        อิชมาเอล: 
+        อิชมาเอล: จนสุดท้ายก็กลืนกินทุกอย่าง... ราวกับพวกเขาไม่เคยมีอยู่...
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <Ishmael... What's the problem?>
+        ดันเต้: <อิชมาเอล... เป็นไรหรือเปล่า?>
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: Dante. You have to tell Vergilius immediately.
+        อิชมาเอล: ดันเต้ นายต้องบอกวอร์จิลิอุส เดี๋ยวนี้เลย
         ```
         ```
         Ishmael: Tell him that we have to collect the Golden Boughs of other branches first.
+        อิชมาเอล: บอกเขาว่าเรา ต้องเก็บกิ่งทองจากที่อื่นก่อน
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <Give me a moment, Ishmael... Are you okay?>
+        ดันเต้: <เดี๋ยวก่อนสิอิชมาเอล... นี้เธอ ไม่เป็นไรใช่ไหม?>
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: No, no. We are not ready. We're inexperienced, we don't know enough about the Great Lake, nor about the whale...
+        อิชมาเอล: ไม่ ไม่ พวกเรายังไม่พร้อม พวกเรายังอ่อนประสบการณ์ เรายังไม่รู้มากพอเกี่ยวกับทะเลสาป หรือวาฬนั่นเลยสักนิด...
         ```
         ```
         Ishmael: I know, I'll help you out. I'll help you make Vergilius understand. We shouldn't go there, not yet. I'm telling you, that place is...!
+        อิชมาเอล: ฉันรู้ ฉันจะช่วยนายเอง ฉันจะช่วยนายอธิบายกับวอร์จิลิอุสให้เข้าใจ พวกเราไม่ควรไปที่นั่น-ยังไม่ใช่ตอนนี้-ได้โปรดล่ะ ฉันบอกได้เลยว่าที่นั่นมัน...! 
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: Blimey, what's gotten you goin' mardy, eh? What, gettin' collywobbles from the crab chowder or something?
+        ฮิธคลิฟฟ์: <*ถีงนี้>
         ```
 
         ---
 
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Ishmael: We all scraped through the same crab guts, but I'm totally fine.
+        อิชมาเอล: 
         ```
 
         ---

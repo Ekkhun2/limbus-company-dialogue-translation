@@ -2647,7 +2647,7 @@
 
         ```
         Heathcliff: Blimey, what's gotten you goin' mardy, eh? What, gettin' collywobbles from the crab chowder or something?
-        ฮิธคลิฟฟ์: <*ถีงนี้>
+        ฮิธคลิฟฟ์: นี้ จะโวยวายไรนักหนาเนี้ย? กินซุปปูแล้วท้องเสียขึ้นมาหรือไง?
         ```
 
         ---
@@ -2656,31 +2656,42 @@
 
         ```
         Ishmael: We all scraped through the same crab guts, but I'm totally fine.
-        อิชมาเอล: 
+        อิชมาเอล: ถึงพวกเราจะผ่านไส้ผ่านพุงของปูมาเหมือนกัน แต่ฉันก็สบายมาก    
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: So what's got you throwin' a wobbly? This ain't the first time we're going in not knowing a nit about what we're doing. We've been dead enough times to get used to it!
+        ฮิธคลิฟฟ์: แล้วเธอจะสติแตกหาอะไร? นี้ไม่ใช่ครั้งแรกสักหน่อยที่เราต้องทำอะไรโดยที่ไม่รู้เรื่อง ตายมาขนาดนี้แล้วเธอยังไม่ชินอีกหรือไง!
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: Dying your way through a mission isn't really something to be proud of, Heathcliff.
+        อิชมาเอล: จะบอกให้ว่าการตายในหน้าที่ไม่ใช่เรื่อง-ที่ต้องมาภูมิใจนักภูมิหนานะ เจ้าทึ่ม
         ```
         ```
         Ishmael: If we were your average Fixers, we would've been dead and gone on our very first mission, our names scraped clean from whatever Association's registry.
+        อิชมาเอล: ถ้าเกิดว่าเราเป็นแค่ฟิกเซอร์ระดับนาย ก็คงตายในหน้าที่-ตั้งแต่ภารกิจครั้งแรกแล้ว พวกเขาก็จะลบชื่อเราออกจากทะเบียนของสมาพันธ์
         ```
 
         ---
 
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Heathcliff: You think me daft? I've had enough years toilin' and brushing with death for the Syndicates of the Backstreets to know that I've got but one life!
+        ฮิธคลิฟฟ์: <*ถีงนี้>
         ```
         ```
         Heathcliff: But it's different now! Clockface's here to bring us back every time!
+        ฮิธคลิฟฟ์: 
         ```
 
         ---

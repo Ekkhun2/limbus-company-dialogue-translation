@@ -723,7 +723,7 @@
 
         ---
 
-        **Location: Backstreets of District 21 | เบลคสตรีท ในเขต 21**
+        **Location: Backstreets of District 21 | เบลคสตรีท แห่งเขต 21**
 
         ---
 
@@ -921,7 +921,7 @@
         
         ---
 
-    * **Episode: 3 | ตอนที่ 3<br>Location: Backstreets of District 21 | เบลคสตรีท ในเขต 21**
+    * **Episode: 3 | ตอนที่ 3<br>Location: Backstreets of District 21 | เบลคสตรีท แห่งเขต 21**
 
         <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
@@ -2323,7 +2323,7 @@
 
         ---
 
-    * **Episode: 5 | ตอนที่ 5<br>Location: Backstreets of District 21 | เบลคสตรีทแห่งเขต 21**
+    * **Episode: 5 | ตอนที่ 5<br>Location: Backstreets of District 21 | เบลคสตรีท ในเขต 21**
 
         <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
@@ -2428,7 +2428,7 @@
 
         ---
 
-        <img src="../images/.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+        <img src="../images/Mika.png" alt="Mika" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Mika: I said it was enough to 'get started'.
@@ -2875,6 +2875,402 @@
             อารมณ์ที่เกือบเยือกเย็น-จึงค่อย ๆ ละลายลงทีละนิด
             ```
     
+    ---
+
+    * **Episode: 6 | ตอนที่ 6<br>Location: Backstreets of District 21 | เบลคสตรีท แห่งเขต 21**
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
+
+        ```
+        Don Quixote: I have witnessed it myself!
+        ดอน กิโฆเต้: ข้าเห็นมันกับตาตัวเอง! 
+        ```
+        ```
+        Don Quixote: There was, and I speak with certainty, what hath appeared to be a ball of sorts amongst the stranded trash!
+        ดอน กิโฆเต้: มันมี และข้าพูดด้วยความมั่นอกมั่นใจตัวเองมาก สิ่งที่ดูเหมือนกับลูกบอลในบรรดาทั่วไปที่ถูกทิ้งไว้!
+        ```
+        ```
+        Don Quixote: 'Twould be no puffery to say that 'tis true injustice to deny ourselves merriment when a ball, able bodies, and beach all await us!
+        ดอน กิโฆเต้: <*ถีงนี้>
+        ```
+
+        ---
+
+        ```
+        Sinclair: Can we... really call this a beach, though?
+        ```
+
+        ---
+
+        ```
+        Gregor: Don Quixote, I told you. We're not here for a vacation.
+        ```
+
+        ---
+
+        ```
+        Don Quixote: That I am well aware, Dear Gregor! I appreciate thine advice, yet I simply do not have it within mine heart to deny such a proposal when an opportunity to bring us together presents itself!
+        ```
+
+        ---
+
+        ```
+        Gregor: Yeah, okay. At least hold back that big grin next time, why don't you?
+        ```
+
+        ---
+
+        ```
+        Yi Sang: Yes, I am in agreement with Don Quixote.
+        ```
+
+        ---
+
+        ```
+        Gregor: ...Yi Sang?
+        ```
+
+        ---
+
+        ```
+        Yi Sang: Upon reflection, I have no memory of engaging in such a sport with my fellows.
+        ```
+        ```
+        Yi Sang: I cannot say that I am particularly talented in games of the ball variety... but this appears to be as good a time as any to experience it for once.
+        ```
+        ```
+        Yi Sang: So let us partake in this game of volleyed balls.
+        ```
+
+        ---
+
+        ```
+        Gregor: Sheesh...
+        ```
+
+        ---
+
+        ```
+        Ishmael: We're so not ready...
+        ```
+
+        ---
+
+        ```
+        Heathcliff: ...Hah.
+        ```
+
+        ---
+
+        ```
+        Ishmael: This isn't the time to play ball games... We've been slacking too much as of late... Yeah, we were too lucky last time.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Ishmael was starting to practically ooze all over with an ominous aura.
+            ```
+            ```
+            ...It might be a good idea to divert her attention for a bit.
+            ```
+
+        ---
+
+        ```
+        Dante: <...Let's play beach volleyball.>
+        ```
+
+        ---
+
+        ```
+        Don Quixote: A wise decision! I shall retrieve el balón~!
+        ```
+
+        ---
+
+        ```
+        Gregor: Oh boy...
+        ```
+
+        ---
+
+        ```
+        Outis: This is a downtime activity designated by none other than our Executive Manager. Everyone, quit grimacing and accept it with gratitude!
+        ```
+
+        ---
+
+        ```
+        Gregor: Okay, okay... Haah, I just hope I don't pull my back playing this game.
+        ```
+
+        ---
+
+        ```
+        Meursault: I am aware of the rules and the specifications of this game. Allow me to draw the arena.
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            There were grumbling Sinners, beaming Sinners, reticent Sinners...
+            ```
+            ```
+            Their reactions were all varied, but everyone eventually moseyed out to an empty lot to play beach volleyball.
+            ```
+            ```
+            I stretched, hoping that this activity would help break up the tense atmosphere...
+            ```
+            ```
+            Some time later...
+            ```
+
+        ---
+
+        ```
+        Don Quixote: Now, let us commence!
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            The field was drawn over a squelchy mudflat.
+            ```
+            ```
+            The worn ball rocketed into the air with Don Quixote's serve...
+            ```
+
+        ---
+
+        ```
+        Yi Sang: I-is this how the game is played?
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            With Yi Sang's nice recieve, it was starting to look like we had a proper game going.
+            ```
+
+        ---
+
+        ```
+        Rodion: Yup, yup~ Ahaha, you're pretty good!
+        ```
+
+        ---
+
+        ```
+        Hong Lu: Hup!
+        ```
+
+        ---
+
+        ```
+        Gregor: Oof.
+        ```
+
+        ---
+
+        ```
+        Ishmael: Meaningless, all of this...
+        ```
+
+        ---
+
+        ```
+        Outis: Khm... hah!
+        ```
+
+        ---
+
+        ```
+        Sinclair: Outis, I think that serve would've killed me if I hadn't dodged it in time...
+        ```
+
+        ---
+
+        ```
+        Outis: Consider this a part of our training.
+        ```
+
+        ---
+
+        ```
+        Ryoshu: ……
+        ```
+
+        ---
+
+        ```
+        Dante: <Ryōshū, you're not supposed to hit the ball with your sword...!>
+        ```
+
+        ---
+
+        ```
+        Don Quixote: Aha~! Forsooth!! I have received thy ball!
+        ```
+
+        ---
+
+        ```
+        Sinclair: Uh, uhh... hup!
+        ```
+
+        ---
+
+        ```
+        Ishmael: Haah, we're wasting time we could be using to study the whales' characteristics...
+        ```
+
+        ---
+
+        ```
+        Heathcliff: ...Ugh!
+        ```
+
+        ---
+
+        ```
+        Ishmael: Sigh... And we don't even have a compass to guide us through the Great Lake...
+        ```
+
+        ---
+
+        ```
+        Meursault: Hm.
+        ```
+
+        ---
+
+        ```
+        Ishmael: Damn it... and that bastard has still got to be alive, somehow...
+        ```
+
+        ---
+
+        ```
+        Heathcliff: …For fuck’s sake, woman!
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            Heathcliff, unable to stand Ishmael's attitude any longer, kicked the ball with enough force that it just might burst...
+            ```
+
+        ---
+
+        ```
+        Heathcliff: Haah...?
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            ...And the ball flew way over the mark, and toward the boundary separating us from the pristine beach we saw a few days ago.
+            ```
+
+        ---
+
+        ```
+        Dante: <Did the ball just... pop?>
+        ```
+
+        ---
+
+        ```
+        Faust: It most certainly has. There appears to be a field of plasma invisible to our eyes.
+        ```
+
+        ---
+
+        ```
+        Dante: <A field of plasma...? Who put a field of plasma on a beach...?!>
+        ```
+
+        ---
+
+        ```
+        Faust: A barrier of sorts, installed to separate the Nest from the Backstreets. Along the borders of every Nest are installations that serve the same function, though their specific methods may vary.
+        ```
+
+        ---
+
+        ```
+        Rodion: Of course. There are always fences and whatnot to stop Backstreets residents from crawling into their precious Nests.
+        ```
+        ```
+        Rodion: But with that technology, they could've simply made the ball disappear without a trace, instead of leaving the torn mess. Which gotta mean...
+        ```
+        ```
+        Rodion: They want to enjoy watching clueless souls be ripped to pieces, I bet. Huh, glad the rich folk are having so much 'fun' with our lives.
+        ```
+
+        ---
+
+        ```
+        Faust: ...I have no comment to make regarding the device's particular purpose or its sadistic nature.
+        ```
+
+        ---
+
+        ```
+        Don Quixote: I-it took me a whole hour of my time to procure us the ball...
+        ```
+
+        ---
+
+        ```
+        Gregor: Brace yourselves. The sound of the ball popping attracted the trash crabs.
+        ```
+
+        ---
+
+        ```
+        Heathcliff: ...We'll have a chat after this.
+        ```
+
+        ---
+
+        ```
+        Ishmael: ......
+        ```
+
+        ---
+
+        * เสียงในหัว
+
+            ```
+            I... really thought that this could be the activity to dramatically bring us all together.
+            ```
+
+        ---
+
+        ```
+        Dante: <It's all gone to hell... Why does this keep happening...?>
+        ```
+
+        ---
+
+        ```
+        Gregor: Isn't it about time you got used to this, manager bud? Come on, let's first take care of business.
+        ```
+
     ---
 ---
 

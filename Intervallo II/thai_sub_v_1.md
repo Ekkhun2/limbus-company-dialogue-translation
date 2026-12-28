@@ -2665,7 +2665,7 @@
 
         ```
         Heathcliff: So what's got you throwin' a wobbly? This ain't the first time we're going in not knowing a nit about what we're doing. We've been dead enough times to get used to it!
-        ฮิธคลิฟฟ์: แล้วเธอจะสติแตกหาอะไร? นี้ไม่ใช่ครั้งแรกสักหน่อยที่เราต้องทำอะไรโดยที่ไม่รู้เรื่อง ตายมาขนาดนี้แล้วเธอยังไม่ชินอีกหรือไง!
+        ฮิธคลิฟฟ์: แล้วเธอจะสติแตกหาอะไร? นี้ไม่ใช่ครั้งแรกสักหน่อยที่เราต้องทำอะไรโดยที่ไม่รู้เรื่อง ตายมาขนาดนี้ก็หัดชินได้แล้วไหม!
         ```
 
         ---
@@ -2678,7 +2678,7 @@
         ```
         ```
         Ishmael: If we were your average Fixers, we would've been dead and gone on our very first mission, our names scraped clean from whatever Association's registry.
-        อิชมาเอล: ถ้าเกิดว่าเราเป็นแค่ฟิกเซอร์ระดับนาย ก็คงตายในหน้าที่-ตั้งแต่ภารกิจครั้งแรกแล้ว พวกเขาก็จะลบชื่อเราออกจากทะเบียนของสมาพันธ์
+        อิชมาเอล: ถ้าเกิดว่าเราเป็นแค่ฟิกเซอร์ระดับนาย ก็คงตายในหน้าที่-ตั้งแต่ภารกิจครั้งแรกแล้ว พวกเขาก็จะลบชื่อของเราออกจากทะเบียนของสมาพันธ์
         ```
 
         ---
@@ -2687,140 +2687,192 @@
 
         ```
         Heathcliff: You think me daft? I've had enough years toilin' and brushing with death for the Syndicates of the Backstreets to know that I've got but one life!
-        ฮิธคลิฟฟ์: <*ถีงนี้>
+        ฮิธคลิฟฟ์: หา นี้คิดว่าฉันโง่หรอ? ฉันอยู่มานานเกินพอกับความตายในฐานะซินดิเคทแห่งเบลคสตรีท มากพอที่จะรู้ได้ว่าตัวเองมีแค่ขีวิตเดียว!
         ```
         ```
         Heathcliff: But it's different now! Clockface's here to bring us back every time!
-        ฮิธคลิฟฟ์: 
+        ฮิธคลิฟฟ์: แต่ตอนนี้มันต่างออกไปแล้ว! ไอเจ้าหน้านาฬิกาอยู่นี้เพื่อดึงพวกเรากลับมาทุกครั้ง!
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: Don't you think we've simply been lucky that Dante was able to bring us back intact?
+        อิชมาเอล: นายไม่คิดบ้างหรอว่าเราอาจจะแค่โชคดี-ที่ดันเต้สามารถดึงเรากลับมาได้-ครบสามสิบสอง?
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: What-what's up with this attitude? If an Abnormality cracks my skull, turn the clock and I'll let it crack my leg next time. We can keep crawlin' back until they're smashed to pieces, no?
+        อิชมาเอล: เcี้ยไรวะ แล้วเรื่องนั้นมันจะสำคัญด้วยหรือไง? ถ้าสิ่งแปลกปลอมทุบกะโหลกฉันก็แค่หมุนนาฬิกานั้นและฉันก็จะกลับมาเขกกะโหลกมัน พวกเราจะกลับมากี่ครั้งก็ได้ไม่ใช่หรอ? 
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: Oh, so you think we've seen everything there is to see at this point? You know that's not true.
+        อิชมาเอล: แปลว่านายก็คิดว่าตัวเอง เข้าใจทุกอย่างแล้วอย่างงั้นหรอ? ทั้ง ๆ ที่นายก็รู้ดีว่ามันไม่ได้เป็นแบบนั้น
         ```
         ```
         Ishmael: In the worst case scenario, Dante could turn the clock all day and not be able to bring us back!
+        อิชมาเอล: ในกรณีที่เลวร้ายที่สุด ก็คือดันเต้เอาแต่หมุนนาฬิกาทั้งวัน แต่ก็ยังดึงเรากลับมาไม่ได้สักที
         ```
         ```
         Ishmael: ...What if we encounter something we can never come back right from.
+        อิชมาเอล: ...หืม *ถอนหายใจ* จะเกิดอะไรขึ้นถ้าพวกเราต้องเผชิญหน้ากับสิ่งที่กลับมาไม่ได้อีก
         ```
         ```
         Ishmael: Especially that monstrous whale... Hah, nevermind.
+        อิชมาเอล: โดยเฉพาะ เจ้าวาฬปีศาจตัวนั้น...
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: Oh, don't do that. Like I won't understand a thing.
+        ฮิธคลิฟฟ์: ช่วยอย่าทำเหมือนกับว่าฉันไม่เข้าอะไรเลยได้ไหม
         ```
         ```
         Heathcliff: It narks me when you treat me like a stupid sod.
+        ฮิธคลิฟฟ์: มันทำให้ฉันหงุดหงิดที่ได้ยินเธอพูดถึงฉันอย่างกับเป็นไอโง่คนหนึ่ง
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: ...Ha.
+        อิชมาเอล: ...ฮา *ถอนหายใจด้วยใบหน้ายิ้มเยาะ*
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: You-!
+        ฮิธคลิฟฟ์: แก-!
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: Now, if you will allow me to inquire!
+        ยี่ซัง: เอาล่ะ หยุดแค่นั้นแหละ ขอผมพูดอะไรหน่อยได้ไหม!
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             It was perhaps because he was never the type to do such a thing...
+            มันอาจจะเพราะเขาไม่ใช่คนที่จะทำอะไรแบบนี้... 
             ```
             ```
             But the crowd immediately fell silent when Yi Sang suddenly, loudly, and uncharacteristically intruded upon their argument.
+            พอทันทีที่เขาพูดออกมา ฝูงชนก็พาเงียบในทันที
             ```
 
         ---
 
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Yi Sang: Let us call to mind the various desires of ours that we so enthusiastically proclaimed on our journey here.
+        ยี่ซัง: เออ... ผมอยากให้เรา-หวนคิดถึงความปราถนาอันแตกต่างที่ขับเคลื่อนเรามาถึงจุดนี้
         ```
         ```
         Yi Sang: It is true, there is still significant toil to be had. Yet it can also be said that we have accomplished a certain milestone. Perhaps a momentary respite is warranted.
+        ยี่ซัง: มันก็ยังเป็นความจริงที่ว่าเรา ยังมีอีกหลายอย่างที่ต้องตรากตร่ำ แต่ถึงอย่างนั้น เราก็บรรลุหมุดหมายสำคัญไปได้หนึ่งอย่างแล้ว พักสักหน่อยคงไม่เสียหาย
         ```
         ```
         Yi Sang: Isn't that true, Dante?
+        ยี่ซัง: เป็นแบบนั้นใช่หรือเปล่าล่ะ ดันเต้?
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <Yi Sang...!>
+        ดันเต้: <ยี่ซัง...!>
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             This is the first time Yi Sang appeared so dependable since we started our bus journey...!
+            นี้เป็นครั้งแรกเลยที่ยี่ซังดูจะพึ่งพาได้ขนาดนี้ ตั้งแต่ที่เราออกเดินทางมาได้ตั้งหลายเดือน...!
             ```
             ```
             I nodded emphatically.
+            ฉันพงักหน้าด้วยความหนักแน่น
             ```
-
-        ---
 
         ```
         Dante: <Yeah, I agree with Yi Sang. I think we can slow down for a bit and do some team-building activities together, how's that sound?>
+        ดันเต้: <ใช่-ฉันเห็นด้วยกับยี่ซัง ฉันว่าพวกเราน่าจะพักกันสักเดี๋ยว แล้วก็ทำกิจกรรม-เสริมสร้างการทำงานเป็นทีมดีไหม?>
         ```
 
         ---
+
+        <img src="../images/Rain.png" alt="Rain" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rain: Sure, I think you guys can take some time off.
+        เรน: ได้สิครับ ผมว่าพวกคุณก็น่าจะพักกันสักหน่อย
         ```
         ```
         Rain: We'll let you know once we're ready.
+        เรน: แล้วไว้เดี๋ยวพร้อมเมื่อไหร่พวกเราจะบอกนะครับ 
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: Excelsior! In that case!
+        ดอน กิโฆเต้: สุดยอด! ถ้าอย่างนั้น! 
         ```
         ```
         Don Quixote: I say that we partake in a game of beach volleyball!
+        ดอน กิโฆเต้: ข้าขอเสนอ-ให้พวกเรามาเล่นเกมบีชวอลเลย์บอล!
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             With Don Quixote's well-timed assist...
+            ด้วยการพูดเสริมของดอนกิโฆเต้ที่ถูกจังหวะ...
             ```
             ```
             The almost icy mood seemed to defrost slightly.
+            อารมณ์ที่เกือบเยือกเย็น-จึงค่อย ๆ ละลายลงทีละนิด
             ```
     
     ---

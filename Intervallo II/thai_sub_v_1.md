@@ -2887,161 +2887,234 @@
         ```
         ```
         Don Quixote: There was, and I speak with certainty, what hath appeared to be a ball of sorts amongst the stranded trash!
-        ดอน กิโฆเต้: มันมี และข้าพูดด้วยความมั่นอกมั่นใจตัวเองมาก สิ่งที่ดูเหมือนกับลูกบอลในบรรดาทั่วไปที่ถูกทิ้งไว้!
+        ดอน กิโฆเต้: มันมี และข้าพูดด้วยความมั่นอกมั่นใจตัวเองมาก สิ่งที่กลมเหมือนกับลูกบอล!
         ```
         ```
         Don Quixote: 'Twould be no puffery to say that 'tis true injustice to deny ourselves merriment when a ball, able bodies, and beach all await us!
-        ดอน กิโฆเต้: <*ถีงนี้>
+        ดอน กิโฆเต้: มันไม่เกินจริงเลยที่พูดว่าไม่ยุติธรรม หากเราจะเมินเฉยต่อความสนุกสนานที่อยู่ตรงหน้า ที่มีทั้งบอล ผู้คน และก็ชายหาดรอเราอยู่! 
         ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sinclair: Can we... really call this a beach, though?
+        ซินแคร์: พวกเรา... เรียกที่นี้ว่าชายหาด-ได้ด้วยหรอครับ?
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Don Quixote, I told you. We're not here for a vacation.
+        เกรกอร์: ดอนกิโฆเต้ ฉันก็บอกเธอไปแล้วไง
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: That I am well aware, Dear Gregor! I appreciate thine advice, yet I simply do not have it within mine heart to deny such a proposal when an opportunity to bring us together presents itself!
+        ดอน กิโฆเต้: อะ-เรื่องนั้นข้ารู้ตัวน่า! ข้ารู้สึกปลาบปลื้มใจอย่างมาก-ที่ได้รับคำแนะนำจากท่าน-ถึงข้าจะยังไม่อาจตัดใจได้ก็เถอะ แต่โอกาศที่เราจะได้เล่นด้วยกันมันก็อุตสาห์ลอยมาตรงหน้าแล้ว! ช่างน่าตื่นเต้นจริง ๆ
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Yeah, okay. At least hold back that big grin next time, why don't you?
+        ดอน กิโฆเต้: เออ-ก็ได้ ทีหลังก็หัดเก็บยิ้มกว้าง ๆ ของเธอไว้หน่อยสิะ?
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: Yes, I am in agreement with Don Quixote.
+        ยี่ซัง: คือว่า ผมสัญญากับดอนกิโฆเต้ไว้แล้วน่ะครับ
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: ...Yi Sang?
+        เกรกอร์: ...ไงนะยี่ซัง?
         ```
 
         ---
+
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Yi Sang: Upon reflection, I have no memory of engaging in such a sport with my fellows.
+        ยี่ซัง: พอมานึกดูแล้ว ผมไม่มีความทรงจำของการได้เล่นกีฬากับสหายเลยสักครั้ง
         ```
         ```
         Yi Sang: I cannot say that I am particularly talented in games of the ball variety... but this appears to be as good a time as any to experience it for once.
+        ยี่ซัง: เพราะงั้นผมถึงไม่รู้เลยว่าผมเล่นเกมจำพวกบอลเก่งหรือเปล่า... แต่นี้ดูจะเป็นโอกาศสำคัญที่ผมจะได้ลองทำมัน
         ```
         ```
         Yi Sang: So let us partake in this game of volleyed balls.
+        ยี่ซัง: เพราะงั้นเรา มาเล่นเกมวอลเลย์บอลนี้ กันเถอะนะครับ
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Sheesh...
+        เกรกอร์: ให้ตายสิ...
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: We're so not ready...
+        อิชมาเอล: พวกเรายังไม่พร้อม...
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: ...Hah.
+        ฮิธคลิฟฟ์: ...ฮา *ถอนหายใจด้วยความฉุน*
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: This isn't the time to play ball games... We've been slacking too much as of late... Yeah, we were too lucky last time.
+        อิชมาเอล: นี้ไม่ใช่เวลามาเล่นบอลนะ... เราอู้งานมามากเกินไปแล้ว... ใช่ ครั้งที่แล้วเราแค่โชคดี
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             Ishmael was starting to practically ooze all over with an ominous aura.
+            อิชมาเอลเริ่มสำรอกบรรยกาศชวนขนลุกออกมาอีกแล้ว
             ```
             ```
             ...It might be a good idea to divert her attention for a bit.
+            ...มันคงเป็นการที่กว่า-ที่เรา-จะเบี่ยงเบนความสนใจของเธอไปสักนิด
             ```
 
         ---
 
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Dante: <...Let's play beach volleyball.>
+        ดันเต้: <...พวกเราไปเล่นบิชวอลเลย์บอลกัน>
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: A wise decision! I shall retrieve el balón~!
+        ดอน กิโฆเต้: เป็นการตัดสินใจที่ชาญฉลาด-ยิ่งนัก! งั้นข้าจะไปเอาบอลนะขอรับ~! 
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Oh boy...
+        เกรกอร์: โอ้ ไรเนี้ย...
         ```
 
         ---
+
+        <img src="../images/Outis.png" alt="Outis" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Outis: This is a downtime activity designated by none other than our Executive Manager. Everyone, quit grimacing and accept it with gratitude!
+        เอาทิส: นี้เป็นกิจกรรมพักผ่อนที่ถูกคิดขึ้นจากท่านผู้จัดการของพวกเรา เพราะฉะนั้นพวกแก-ก็หยุดทำหน้าบิ้งตึงแล้วยอมรับมันด้วยความปลื้มปิติซะ! 
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Okay, okay... Haah, I just hope I don't pull my back playing this game.
+        เกรกอร์: เออ รู้แล้วน่า... ฮาาา *อารมณ์แบบเซ็ง ๆ ไม่อยากเล่น* อย่ามาลากฉันไปเล่นด้วยก็แล้วกัน
         ```
 
         ---
+
+        <img src="../images/Meursault.png" alt="Meursault" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Meursault: I am aware of the rules and the specifications of this game. Allow me to draw the arena.
+        เมอร์โซลท์: ผมรู้กฎและข้อกำหนดของเกมนี้เป็นอย่างดี เพราะงั้นโปรดให้ผมเป็นคนวาดเส้นสนามด้วยเถอะครับ
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             There were grumbling Sinners, beaming Sinners, reticent Sinners...
+            มีทั้งคนบาปที่พึมพำ ยิ้มแย้ม แล้วก็เก็บตัว...
             ```
             ```
             Their reactions were all varied, but everyone eventually moseyed out to an empty lot to play beach volleyball.
+            ถึงแม้ปฎิกิริยาของพวกเขาจะต่างกัน แต่สุดท้ายทุกคน-ก็ร่วมด้วยช่วยกันจนค้นหาพื้นที่ที่สามารถเล่นวอลเลย์บอลได้สำเร็จ
             ```
             ```
             I stretched, hoping that this activity would help break up the tense atmosphere...
-            ```
-            ```
-            Some time later...
+            ฉันเหยียดตัวไปมา แล้วหวังว่ากิจกรรมนี้จะสามารถช่วยทำให้บรรยากาศดีขึ้นได้...
             ```
 
         ---
+
+
+        ```
+        Some time later...
+        ต่อมาไม่นานนัก...
+        ```
+
+        ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: Now, let us commence!
+        ดอน กิโฆเต้: เอาล่ะ ถ้างั้นเรามาเริ่มกันเถอะ!
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             The field was drawn over a squelchy mudflat.
+            <*ถึงนี้>
             ```
             ```
             The worn ball rocketed into the air with Don Quixote's serve...

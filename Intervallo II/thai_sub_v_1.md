@@ -3114,163 +3114,234 @@
 
             ```
             The field was drawn over a squelchy mudflat.
-            <*ถึงนี้>
+            สนามถูกวาดขึ้นบนหาดโครนแฉะ ๆ
             ```
             ```
             The worn ball rocketed into the air with Don Quixote's serve...
+            พร้อมกับบอลที่เสื่อมสภาพ-ที่พุ่งไปในอากาศด้วยลูกเสริฟของดอนกิโฆเต้
             ```
 
         ---
 
+        <img src="../images/YiSang.png" alt="YiSang" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Yi Sang: I-is this how the game is played?
+        ยี่ซัง: ล-เล่นแบบนี้หรือเปล่า?
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             With Yi Sang's nice recieve, it was starting to look like we had a proper game going.
+            ด้วยการตั้งรับที่เยี่ยมยอดของยี่ซัง จึงทำให้เกมสามารถที่จะดำเนินต่อไปได้อย่างที่มันควรจะเป็น
             ```
 
         ---
 
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Rodion: Yup, yup~ Ahaha, you're pretty good!
+        โรเดียน: แบบนั้นแหละ~ อะฮาฮา เก่งใช่ได้นี้! 
         ```
 
         ---
+
+        <img src="../images/HongLu.png" alt="HongLu" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Hong Lu: Hup!
+        ฮงหลู่: อึบ-ชะ!
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Oof.
+        เกรกอร์: อะไรนักหนาเนี้ย
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: Meaningless, all of this...
+        อิชมาเอล: อึก... เปล่าประโยชน์...
         ```
 
         ---
+
+        <img src="../images/Outis.png" alt="Outis" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Outis: Khm... hah!
+        เอาทิส: อึก-อืม...
         ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sinclair: Outis, I think that serve would've killed me if I hadn't dodged it in time...
+        ซินแคร์: *เสียงน้ำกระจายจากบอลที่กระทบพื้น* คุณเอาทิส ลูกเสริฟนั่นเกือบฆ่าผมแล้ว ถ-ถ้าเกิดผมหลบขึ้นมาไม่ทัน... 
         ```
 
         ---
+
+        <img src="../images/Outis.png" alt="Outis" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Outis: Consider this a part of our training.
+        เอาทิส: ถือว่านี้เป็นส่วนหนึ่งของการฝึก
         ```
 
         ---
 
+        <img src="../images/Ryoshu.png" alt="Ryoshu" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Ryoshu: ……
+        Ryoshu: ......
+        เรียวชู: หืม... *เสียงฟันดาบ*
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <Ryōshū, you're not supposed to hit the ball with your sword...!>
+        ดันเต้: <เรียวชู เธอไม่ควรที่จะตีบอลด้วยดาบของเธอนะ...!>
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: Aha~! Forsooth!! I have received thy ball!
+        ดอน กิโฆเต้: ซ่ะย์~! ใช่เลย!! ได้บอลของเจ้ามาแล้ว! 
         ```
 
         ---
+
+        <img src="../images/Sinclair.png" alt="Sinclair" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Sinclair: Uh, uhh... hup!
+        ซินแคร์: อา เออ... อึบ!
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: Haah, we're wasting time we could be using to study the whales' characteristics...
+        อิชมาเอล: อึก... ฮาาา... เราเสียเวลาเปล่า อย่างน้อยศึกษานิสัยของมันตอนนี้...
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: ...Ugh!
+        ฮิธคลิฟฟ์: ...อั่ก!
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: Sigh... And we don't even have a compass to guide us through the Great Lake...
+        อิชมาเอล: เห้อ... *ถอนหายใจ* แล้วเราก็ไม่มีเช็มทิศเพื่อนำทาง ในทะเลสาป...
         ```
 
         ---
+
+        <img src="../images/Meursault.png" alt="Meursault" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Meursault: Hm.
+        เมอร์โซลท์: หืม
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: Damn it... and that bastard has still got to be alive, somehow...
+        อิชมาเอล: อึก! เวรเอ้ย... และไอสารเลวนั่น ก็ยังคงมีชีวิตอยู่...
         ```
 
         ---
 
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
+
         ```
-        Heathcliff: …For fuck’s sake, woman!
+        Heathcliff: ...For fuck’s sake, woman!
+        ฮิธคลิฟฟ์: ...หุบปากกก! ได้แล้วเว้ย! 
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             Heathcliff, unable to stand Ishmael's attitude any longer, kicked the ball with enough force that it just might burst...
+            ฮิธคลิฟฟ์แสดงออกว่าจะไม่ทนท่าทีของอิชมาเอลอีกต่อไป ก่อนแตะลูกบอลตรงหน้าอย่างรุนแรง-จนทำให้ลูกปริออกมาราวกับจะแตกเป็นเสี่ยง ๆ 
             ```
 
         ---
 
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Heathcliff: Haah...?
+        ฮิธคลิฟฟ์: หะ...?
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
             ```
             ...And the ball flew way over the mark, and toward the boundary separating us from the pristine beach we saw a few days ago.
+            ...บอลปลิวข้ามเส้น และชนเข้ากับเชตแดนที่แบ่งแยกพวกเรากับทะเลบริสุทธิ์ก่อนหน้านี้
             ```
-
-        ---
 
         ```
         Dante: <Did the ball just... pop?>
+        ดันเต้: <มันพึ่งจะ... แตกไปหรอ?>
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: It most certainly has. There appears to be a field of plasma invisible to our eyes.
+        เฟาสท์: <*ถีงนี้>
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Dante: <A field of plasma...? Who put a field of plasma on a beach...?!>

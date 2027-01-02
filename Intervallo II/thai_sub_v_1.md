@@ -3389,7 +3389,7 @@
 
         ```
         Don Quixote: I-it took me a whole hour of my time to procure us the ball...
-        ดอน กิโฆเต้: อ-มันใช้เวลาตั้งชั่วโมงหนึ่งเลยนะ(กว่าข้าจะหาบอลมาได้)...
+        ดอน กิโฆเต้: อ-มันใช้เวลาตั้งชั่วโมงหนึ่งเลยนะ...
         ```
 
         ---
@@ -3427,10 +3427,12 @@
 
             ```
             I... really thought that this could be the activity to dramatically bring us all together.
+            ฉัน... คิดจริง ๆ นะว่ากิจกรรมนี้ จะสามารถช่วยให้เรา-เข้ากันได้มากขึ้น
             ```
 
         ```
         Dante: <It's all gone to hell... Why does this keep happening...?>
+        ดันเต้: <แต่สุดท้าย มันก็ลงเหวไปหมด... ทำไมกัน มันถึงต้องเกิดเรื่องพวกนี้อยู่เรื่อยเลย...?>
         ```
 
         ---
@@ -3439,7 +3441,7 @@
 
         ```
         Gregor: Isn't it about time you got used to this, manager bud? Come on, let's first take care of business.
-        เกรกอร์: 
+        เกรกอร์: ก็ ไม่ใช่ว่านายควรจะชินได้แล้วหรอ สหายผู้จัดการ? เอาน่า ยังไงพวกเราก็มาจัดการเรื่องนี้กันก่อนเถอะ
         ```
 
     ---

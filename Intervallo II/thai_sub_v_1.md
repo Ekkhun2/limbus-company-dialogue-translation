@@ -3118,7 +3118,7 @@
             ```
             ```
             The worn ball rocketed into the air with Don Quixote's serve...
-            พร้อมกับบอลที่เสื่อมสภาพ-ที่พุ่งไปในอากาศด้วยลูกเสริฟของดอนกิโฆเต้
+            พร้อมกับบอลเสื่อมสภาพที่พุ่งไปมาในอากาศ-ด้วยลูกเสริฟของดอนกิโฆเต้...
             ```
 
         ---
@@ -3138,7 +3138,7 @@
 
             ```
             With Yi Sang's nice recieve, it was starting to look like we had a proper game going.
-            ด้วยการตั้งรับที่เยี่ยมยอดของยี่ซัง จึงทำให้เกมสามารถที่จะดำเนินต่อไปได้อย่างที่มันควรจะเป็น
+            ด้วยการตั้งรับที่ยอดเยี่ยมของยี่ซัง จึงทำให้เกมสามารถที่จะดำเนินต่อไปได้อย่างที่ควรจะเป็น
             ```
 
         ---
@@ -3302,7 +3302,7 @@
 
             ```
             Heathcliff, unable to stand Ishmael's attitude any longer, kicked the ball with enough force that it just might burst...
-            ฮิธคลิฟฟ์แสดงออกว่าจะไม่ทนท่าทีของอิชมาเอลอีกต่อไป ก่อนแตะลูกบอลตรงหน้าอย่างรุนแรง-จนทำให้ลูกปริออกมาราวกับจะแตกเป็นเสี่ยง ๆ 
+            ฮิธคลิฟฟ์แสดงออกว่าจะไม่ทนท่าทีของอิชมาเอลอีกต่อไป ก่อนแตะลูกบอลตรงหน้าอย่างรุนแรง-จนทำให้ลูกปริออกมา-ราวกับว่ามันกำลังจะแตกเป็นเสี่ยง ๆ 
             ```
 
         ---
@@ -3327,7 +3327,7 @@
 
         ```
         Dante: <Did the ball just... pop?>
-        ดันเต้: <มันพึ่งจะ... แตกไปหรอ?>
+        ดันเต้: <เมื่อกี้ลูกบอล... มันพึ่งจะแตกไปหรอ?>
         ```
 
         ---
@@ -3336,7 +3336,7 @@
 
         ```
         Faust: It most certainly has. There appears to be a field of plasma invisible to our eyes.
-        เฟาสท์: <*ถีงนี้>
+        เฟาสท์: อืม ดูเหมือนว่าจะเป็นแบบนั้นนะคะ ดูเหมือนว่าใครบางคนจะเอาสนามพลาสม่ามาวางเอาไว้  
         ```
 
         ---
@@ -3345,57 +3345,83 @@
 
         ```
         Dante: <A field of plasma...? Who put a field of plasma on a beach...?!>
+        ดันเต้: <สนามพลาสม่า...? แล้วใครกันที่เอาสนามพลาสม่ามาวางไว้ตรงนี้...?!>
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: A barrier of sorts, installed to separate the Nest from the Backstreets. Along the borders of every Nest are installations that serve the same function, though their specific methods may vary.
+        เฟาสท์: อาจจะวางไว้เป็นบาเรีย เพื่อแยกเนสกับเบลคสตรีท ออกจากกันเหมือนกับ เขตแดนของเนสอื่น ๆ ที่ก็ทำแบบเดียวกันเพื่อวัตถุประสงค์นั้นก็ได้
         ```
 
         ---
+
+        <img src="../images/Rodion.png" alt="Rodion" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Rodion: Of course. There are always fences and whatnot to stop Backstreets residents from crawling into their precious Nests.
+        โรเดียน: ก็แหงล่ะ มันก็ต้องมีรั่วหรือไม่ก็สักอย่างที่ห้ามไม่ให้พวกนอกคอก เข้าไปในเนสที่ล้ำค่าของพวกเขา
         ```
         ```
         Rodion: But with that technology, they could've simply made the ball disappear without a trace, instead of leaving the torn mess. Which gotta mean...
+        โรเดียน: แต่ด้วยเทคโนโลยีนั่นแล้ว พวกเขาก็น่าจะทำให้บอลหายไปได้โดยไม่ทิ้งร่องรอยเอาไว้ แต่แทนที่จะเป็นแบบนั้น... 
         ```
         ```
         Rodion: They want to enjoy watching clueless souls be ripped to pieces, I bet. Huh, glad the rich folk are having so much 'fun' with our lives.
+        โรเดียน: มันเหมือนกับว่าพวกเขา-ต้องการที่จะดูดวงวิญญาณอันไสซื่อถูกฉีกเป็นชิ้น ๆ เห่อ... *ถอนหายใจ* ฉันพนันได้เลย ว่าพวกคนรวยพวกนั้นคงจะมี'ความสุข'มาก-บนชีวิตของเรา 
         ```
 
         ---
+
+        <img src="../images/Faust.png" alt="Faust" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Faust: ...I have no comment to make regarding the device's particular purpose or its sadistic nature.
+        เฟาสท์: ...ฉันไม่มีความเห็นเกี่ยวกับจุดประสงค์ของอุปกรณ์ หรือ ธรรมชาติที่ซาดิสม์ของมัน
         ```
 
         ---
+
+        <img src="../images/DonQuixote.png" alt="DonQuixote" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Don Quixote: I-it took me a whole hour of my time to procure us the ball...
+        ดอน กิโฆเต้: อ-มันใช้เวลาตั้งชั่วโมงหนึ่งเลยนะ(กว่าข้าจะหาบอลมาได้)...
         ```
 
         ---
+
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Gregor: Brace yourselves. The sound of the ball popping attracted the trash crabs.
+        เกรกอร์: เตรียมตัวให้พร้อม ดูเหมือนว่าเสียงแตกของบอล จะล่อพวกปูมาทางนี้
         ```
 
         ---
+
+        <img src="../images/Heathcliff.png" alt="Heathcliff" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Heathcliff: ...We'll have a chat after this.
+        ฮิธคลิฟฟ์: ...เห้อ *ถอนหายใจ* ไว้เรามาคุยกัน
         ```
 
         ---
+
+        <img src="../images/Ishmael.png" alt="Ishmael" width="100" style="display: block; margin: 0 auto;">
 
         ```
         Ishmael: ......
+        อิชมาเอล: หือ-ฮือ *ถอนหายใจแบบมีแค่ลม*
         ```
 
         ---
+
+        <img src="../images/Dante.png" alt="Dante" width="100" style="display: block; margin: 0 auto;">
 
         * เสียงในหัว
 
@@ -3403,16 +3429,17 @@
             I... really thought that this could be the activity to dramatically bring us all together.
             ```
 
-        ---
-
         ```
         Dante: <It's all gone to hell... Why does this keep happening...?>
         ```
 
         ---
 
+        <img src="../images/Gregor.png" alt="Gregor" width="100" style="display: block; margin: 0 auto;">
+
         ```
         Gregor: Isn't it about time you got used to this, manager bud? Come on, let's first take care of business.
+        เกรกอร์: 
         ```
 
     ---
